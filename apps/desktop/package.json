@@ -3,6 +3,7 @@
   "productName": "DivBelt",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Free, open-source overlay toolkit for Path of Exile 2",
   "main": "out/main/index.cjs",

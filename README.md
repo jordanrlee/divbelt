@@ -70,6 +70,8 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md). To write a new tool, read [docs/plugin-
 Read [SECURITY.md](SECURITY.md) to report a problem.
 
 ## License
-All rights reserved.
+DivBelt is free and open source under the [MIT License](LICENSE).
+
+One exception: `plugins/well-of-souls/data/well-of-souls.json` holds PoE2DB data and is under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). See [Data sources](#data-sources).
 
 Path of Exile is a trademark of Grinding Gear Games.
