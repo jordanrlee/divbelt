@@ -8,6 +8,7 @@
   "description": "Free, open-source overlay toolkit for Path of Exile 2",
   "main": "out/main/index.cjs",
   "scripts": {
+    "postinstall": "install-electron",
     "dev": "electron-vite dev",
     "build": "electron-vite build && node scripts/build-bridge.mjs",
     "preview": "electron-vite preview",
