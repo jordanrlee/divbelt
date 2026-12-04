@@ -1,0 +1,194 @@
+[
+  {
+    "name": "Tabula Rasa",
+    "file": "tabula-rasa.png",
+    "width": 2,
+    "height": 3,
+    "category": "Unique",
+    "source": "94x141"
+  },
+  {
+    "name": "Death Articulated",
+    "file": "death-articulated.png",
+    "width": 2,
+    "height": 2,
+    "category": "Unique",
+    "source": "94x94"
+  },
+  {
+    "name": "Rathpith Globe",
+    "file": "rathpith-globe.png",
+    "width": 2,
+    "height": 2,
+    "category": "Unique",
+    "source": "94x94"
+  },
+  {
+    "name": "Mageblood",
+    "file": "mageblood.png",
+    "width": 2,
+    "height": 1,
+    "category": "Unique",
+    "source": "94x47"
+  },
+  {
+    "name": "Headhunter",
+    "file": "headhunter.png",
+    "width": 2,
+    "height": 1,
+    "category": "Unique",
+    "source": "94x47"
+  },
+  {
+    "name": "Bursting Decay",
+    "file": "bursting-decay.png",
+    "width": 1,
+    "height": 1,
+    "category": "Unique",
+    "source": "47x47"
+  },
+  {
+    "name": "The Taming",
+    "file": "the-taming.png",
+    "width": 1,
+    "height": 1,
+    "category": "Unique",
+    "source": "47x47"
+  },
+  {
+    "name": "Kalandra's Touch",
+    "file": "kalandra-s-touch.png",
+    "width": 1,
+    "height": 1,
+    "category": "Unique",
+    "source": "47x47"
+  },
+  {
+    "name": "Quill Rain",
+    "file": "quill-rain.png",
+    "width": 2,
+    "height": 4,
+    "category": "Unique",
+    "source": "94x188"
+  },
+  {
+    "name": "The Ordained",
+    "file": "the-ordained.png",
+    "width": 1,
+    "height": 4,
+    "category": "Unique",
+    "source": "47x188"
+  },
+  {
+    "name": "Runeseeker's Call",
+    "file": "runeseeker-s-call.png",
+    "width": 1,
+    "height": 3,
+    "category": "Unique",
+    "source": "47x142"
+  },
+  {
+    "name": "Omen of Light",
+    "file": "omen-of-light.png",
+    "width": 1,
+    "height": 1,
+    "category": "Omen",
+    "source": "64x64"
+  },
+  {
+    "name": "Omen of Chance",
+    "file": "omen-of-chance.png",
+    "width": 1,
+    "height": 1,
+    "category": "Omen",
+    "source": "64x64"
+  },
+  {
+    "name": "Omen of Refreshment",
+    "file": "omen-of-refreshment.png",
+    "width": 1,
+    "height": 1,
+    "category": "Omen",
+    "source": "64x64"
+  },
+  {
+    "name": "Omen of Sinistral Exaltation",
+    "file": "omen-of-sinistral-exaltation.png",
+    "width": 1,
+    "height": 1,
+    "category": "Omen",
+    "source": "64x64"
+  },
+  {
+    "name": "Brynhand's Mark",
+    "file": "brynhand-s-mark.png",
+    "width": 2,
+    "height": 3,
+    "category": "Unique",
+    "source": "94x141"
+  },
+  {
+    "name": "Feathered Fortress",
+    "file": "feathered-fortress.png",
+    "width": 2,
+    "height": 3,
+    "category": "Unique",
+    "source": "94x141"
+  },
+  {
+    "name": "Rondel de Ezo",
+    "file": "rondel-de-ezo.png",
+    "width": 2,
+    "height": 2,
+    "category": "Unique",
+    "source": "94x94"
+  },
+  {
+    "name": "Sire of Shards",
+    "file": "sire-of-shards.png",
+    "width": 1,
+    "height": 4,
+    "category": "Unique",
+    "source": "47x188"
+  },
+  {
+    "name": "Idol of the Sycophant",
+    "file": "idol-of-the-sycophant.png",
+    "width": 1,
+    "height": 1,
+    "category": "Ritual",
+    "source": "64x64"
+  },
+  {
+    "name": "Omen of Chaotic Quantity",
+    "file": "omen-of-chaotic-quantity.png",
+    "width": 1,
+    "height": 1,
+    "category": "Omen",
+    "source": "64x64"
+  },
+  {
+    "name": "Omen of Chaotic Effectiveness",
+    "file": "omen-of-chaotic-effectiveness.png",
+    "width": 1,
+    "height": 1,
+    "category": "Omen",
+    "source": "64x64"
+  },
+  {
+    "name": "Omen of Chaotic Monsters",
+    "file": "omen-of-chaotic-monsters.png",
+    "width": 1,
+    "height": 1,
+    "category": "Omen",
+    "source": "64x64"
+  },
+  {
+    "name": "Omen of the Ancients",
+    "file": "omen-of-the-ancients.png",
+    "width": 1,
+    "height": 1,
+    "category": "Omen",
+    "source": "64x64"
+  }
+]

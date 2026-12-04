@@ -1,0 +1,24 @@
+{
+  "name": "@divbelt/plugin-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./ui": "./src/ui.ts",
+    "./testing": "./src/testing.ts"
+  },
+  "dependencies": {
+    "@divbelt/build": "workspace:*",
+    "@divbelt/core": "workspace:*",
+    "@divbelt/data": "workspace:*",
+    "@divbelt/economy": "workspace:*",
+    "@divbelt/net": "workspace:*",
+    "@divbelt/storage": "workspace:*",
+    "@divbelt/tree": "workspace:*",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3"
+  }
+}

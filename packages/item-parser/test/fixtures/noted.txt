@@ -1,0 +1,13 @@
+Item Class: Rings
+Rarity: Rare
+Plague Band
+Amethyst Ring
+--------
+Item Level: 70
+--------
++13% to Chaos Resistance (implicit)
+--------
++51 to maximum Life
++33% to Lightning Resistance
+--------
+Note: ~price 3 divine

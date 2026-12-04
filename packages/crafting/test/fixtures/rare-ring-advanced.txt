@@ -1,0 +1,21 @@
+Item Class: Rings
+Rarity: Rare
+Grim Coil
+Iron Ring
+--------
+Requires: Level 12
+--------
+Item Level: 20
+--------
+{ Implicit Modifier }
+Adds 1 to 4 Physical Damage to Attacks (implicit)
+--------
+{ Prefix Modifier "Healthy" (Tier: 3) }
++24(20-29) to maximum Life
+{ Prefix Modifier "Buzzing" (Tier: 2) }
+Adds 1 to 12(10-15) Lightning damage to Attacks
+{ Suffix Modifier "of the Salamander" (Tier: 3) }
++13(11-15)% to Fire Resistance
+{ Suffix Modifier "of Warmth" (Tier: 1) }
+5% increased Light Radius
+10(8-12)% increased Mana Regeneration Rate

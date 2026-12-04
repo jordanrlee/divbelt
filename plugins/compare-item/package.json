@@ -1,0 +1,25 @@
+{
+  "name": "@divbelt/plugin-compare-item",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./main": "./src/main/index.ts",
+    "./ui": "./src/ui/index.tsx"
+  },
+  "dependencies": {
+    "@divbelt/build": "workspace:*",
+    "@divbelt/core": "workspace:*",
+    "@divbelt/data": "workspace:*",
+    "@divbelt/item-parser": "workspace:*",
+    "@divbelt/plugin-api": "workspace:*",
+    "@divbelt/ui": "workspace:*"
+  },
+  "devDependencies": {
+    "@mui/icons-material": "9.6.0",
+    "@mui/material": "9.6.0",
+    "@testing-library/react": "16.3.3",
+    "@types/react": "19.3.3",
+    "react": "19.3.1"
+  }
+}

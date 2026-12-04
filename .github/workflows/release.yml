@@ -1,0 +1,43 @@
+name: Release
+
+# A pushed tag vX.Y.Z builds the Windows installer and publishes it as a GitHub release.
+# Installed apps find it through latest.yml and update themselves.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.34.9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Tag matches the app version
+        shell: bash
+        run: |
+          want="v$(node -p "require('./apps/desktop/package.json').version")"
+          if [ "$GITHUB_REF_NAME" != "$want" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match apps/desktop/package.json version $want"
+            exit 1
+          fi
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm format:check
+      - run: pnpm test
+      - run: pnpm build
+      - name: End-to-end tests
+        run: npx playwright test
+      - name: Build and publish the installer
+        run: pnpm --filter @divbelt/desktop release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

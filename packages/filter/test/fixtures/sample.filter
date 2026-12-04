@@ -1,0 +1,61 @@
+#===============================================================
+# DivBelt test filter: written for tests, covers the syntax
+#===============================================================
+
+# Divine and other top currency
+Show # $type->currency $tier->t1
+	Class == "Stackable Currency"
+	BaseType == "Divine Orb" "Mirror of Kalandra"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 1 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # $type->currency $tier->t2
+	Class == "Stackable Currency"
+	BaseType == "Exalted Orb" "Chaos Orb"
+	SetFontSize 40
+	SetTextColor 255 207 132
+	PlayEffect Yellow
+
+# shared style, then keep going
+Show # $type->decorator
+	Rarity Unique
+	SetTextColor 175 96 37 255
+	Continue
+
+Show # $type->uniques $tier->exceptional
+	Rarity Unique
+	BaseType == "Silk Robe" # robes are worth a look
+	SetFontSize 45
+	CustomAlertSound "uniques.mp3" 300
+
+Show
+	Rarity == Rare
+	ItemLevel >= 82
+	Class "Rings" "Amulets"
+	SetFontSize 38
+#	Continue
+
+Hide # $type->leveling
+	AreaLevel >= 65
+	Rarity <= Magic
+	Class == "Body Armours" "Helmets"
+	DropLevel < 50
+
+Show
+	WaystoneTier >= 15
+	Corrupted False
+	SetFontSize 42
+
+Show
+	HasExplicitMod >=2 "of the Lynx" "Healthy"
+	Rarity Rare
+	SetBorderColor 100 100 255
+
+Show
+	Quality > 0
+	SetFontSize 32

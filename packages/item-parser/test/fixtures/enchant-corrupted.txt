@@ -1,0 +1,17 @@
+Item Class: Gloves
+Rarity: Rare
+Havoc Grip
+Vaal Gloves
+--------
+Evasion Rating: 210 (augmented)
+Energy Shield: 70 (augmented)
+--------
+Item Level: 80
+--------
++1 to Level of all Melee Skills (enchant)
+--------
++93 to maximum Life
++39% to Lightning Resistance
+--------
+Corrupted
+--------

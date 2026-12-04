@@ -1,0 +1,105 @@
+/** Trade categories by item class, in the clipboard's plural and the game data's singular names. */
+const CATEGORY: Record<string, string> = {
+  'body armours': 'armour.chest',
+  'body armour': 'armour.chest',
+  helmets: 'armour.helmet',
+  helmet: 'armour.helmet',
+  gloves: 'armour.gloves',
+  boots: 'armour.boots',
+  shields: 'armour.shield',
+  shield: 'armour.shield',
+  foci: 'armour.focus',
+  focus: 'armour.focus',
+  bucklers: 'armour.buckler',
+  buckler: 'armour.buckler',
+  quivers: 'armour.quiver',
+  quiver: 'armour.quiver',
+  rings: 'accessory.ring',
+  ring: 'accessory.ring',
+  amulets: 'accessory.amulet',
+  amulet: 'accessory.amulet',
+  belts: 'accessory.belt',
+  belt: 'accessory.belt',
+  wands: 'weapon.wand',
+  wand: 'weapon.wand',
+  staves: 'weapon.staff',
+  staff: 'weapon.staff',
+  sceptres: 'weapon.sceptre',
+  sceptre: 'weapon.sceptre',
+  bows: 'weapon.bow',
+  bow: 'weapon.bow',
+  crossbows: 'weapon.crossbow',
+  crossbow: 'weapon.crossbow',
+  quarterstaves: 'weapon.warstaff',
+  warstaff: 'weapon.warstaff',
+  spears: 'weapon.spear',
+  spear: 'weapon.spear',
+  flails: 'weapon.flail',
+  flail: 'weapon.flail',
+  claws: 'weapon.claw',
+  claw: 'weapon.claw',
+  daggers: 'weapon.dagger',
+  dagger: 'weapon.dagger',
+  talismans: 'weapon.talisman',
+  talisman: 'weapon.talisman',
+  'one hand swords': 'weapon.onesword',
+  'one hand sword': 'weapon.onesword',
+  'two hand swords': 'weapon.twosword',
+  'two hand sword': 'weapon.twosword',
+  'one hand axes': 'weapon.oneaxe',
+  'one hand axe': 'weapon.oneaxe',
+  'two hand axes': 'weapon.twoaxe',
+  'two hand axe': 'weapon.twoaxe',
+  'one hand maces': 'weapon.onemace',
+  'one hand mace': 'weapon.onemace',
+  'two hand maces': 'weapon.twomace',
+  'two hand mace': 'weapon.twomace',
+  jewels: 'jewel',
+  jewel: 'jewel',
+};
+
+export const CATEGORY_LABEL: Record<string, string> = {
+  'armour.chest': 'Body armour',
+  'armour.helmet': 'Helmet',
+  'armour.gloves': 'Gloves',
+  'armour.boots': 'Boots',
+  'armour.shield': 'Shield',
+  'armour.focus': 'Focus',
+  'armour.buckler': 'Buckler',
+  'armour.quiver': 'Quiver',
+  'accessory.ring': 'Ring',
+  'accessory.amulet': 'Amulet',
+  'accessory.belt': 'Belt',
+  'weapon.wand': 'Wand',
+  'weapon.staff': 'Staff',
+  'weapon.sceptre': 'Sceptre',
+  'weapon.bow': 'Bow',
+  'weapon.crossbow': 'Crossbow',
+  'weapon.warstaff': 'Quarterstaff',
+  'weapon.spear': 'Spear',
+  'weapon.flail': 'Flail',
+  'weapon.claw': 'Claw',
+  'weapon.dagger': 'Dagger',
+  'weapon.talisman': 'Talisman',
+  'weapon.onesword': 'One-handed sword',
+  'weapon.twosword': 'Two-handed sword',
+  'weapon.oneaxe': 'One-handed axe',
+  'weapon.twoaxe': 'Two-handed axe',
+  'weapon.onemace': 'One-handed mace',
+  'weapon.twomace': 'Two-handed mace',
+  jewel: 'Jewel',
+};
+
+/** The trade category of an item class, or null when the item is not gear. */
+export function itemCategory(itemClass: string): string | null {
+  return CATEGORY[itemClass.trim().toLowerCase()] ?? null;
+}
+
+/** The group of a category, such as "armour" for "armour.boots". */
+export const categoryGroup = (category: string): string => category.split('.')[0]!;
+
+/** A stat's slot list allows the category: an exact category, its group, or "all". */
+export function slotAllows(slots: readonly string[] | undefined, category: string): boolean {
+  if (!slots || slots.length === 0) return true;
+  return slots.some((s) => s === 'all' || s === category || s === categoryGroup(category));
+}

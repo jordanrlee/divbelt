@@ -1,0 +1,275 @@
+{
+  "passives": {
+    "4": {
+      "atlas_group": "",
+      "flavour_text": "",
+      "hash": 4,
+      "icon": "Art/2DArt/SkillIcons/passives/LightningDamagenode.dds",
+      "id": "lightning14",
+      "is_ascendancy_starting_node": false,
+      "is_atlas_root": false,
+      "is_free": false,
+      "is_icon_only": false,
+      "is_jewel_socket": false,
+      "is_keystone": false,
+      "is_multiple_choice": false,
+      "is_multiple_choice_option": false,
+      "is_notable": false,
+      "name": "Shock Chance",
+      "reminder_text": [],
+      "skill_points": 0,
+      "stats": {
+        "shock_chance_+%": 15
+      },
+      "weapon_set_points": 0
+    },
+    "30": {
+      "ascendancy": "Ranger1",
+      "atlas_group": "",
+      "flavour_text": "",
+      "hash": 30,
+      "icon": "Art/2DArt/SkillIcons/passives/DeadEye/DeadeyeTailwind.dds",
+      "id": "AscendancyRanger1Notable3",
+      "is_ascendancy_starting_node": false,
+      "is_atlas_root": false,
+      "is_free": false,
+      "is_icon_only": false,
+      "is_jewel_socket": false,
+      "is_keystone": false,
+      "is_multiple_choice": false,
+      "is_multiple_choice_option": false,
+      "is_notable": true,
+      "name": "Gathering Winds",
+      "reminder_text": [],
+      "skill_points": 0,
+      "stats": {
+        "gain_tailwind_stack_on_skill_use": 1,
+        "lose_all_tailwind_when_hit": 1
+      },
+      "weapon_set_points": 0
+    },
+    "52": {
+      "atlas_group": "",
+      "flavour_text": "Tear my flesh and splinter my bones. You will never break my spirit.",
+      "hash": 52,
+      "icon": "Art/2DArt/SkillIcons/passives/liferegentoenergyshield.dds",
+      "id": "passive_keystone_zealots_oath",
+      "is_ascendancy_starting_node": false,
+      "is_atlas_root": false,
+      "is_free": false,
+      "is_icon_only": false,
+      "is_jewel_socket": false,
+      "is_keystone": true,
+      "is_multiple_choice": false,
+      "is_multiple_choice_option": false,
+      "is_notable": false,
+      "name": "Zealot's Oath",
+      "reminder_text": [],
+      "skill_points": 0,
+      "stats": {
+        "keystone_zealots_oath": 1
+      },
+      "weapon_set_points": 0
+    },
+    "3188": {
+      "atlas_group": "",
+      "flavour_text": "",
+      "hash": 3188,
+      "icon": "Art/2DArt/SkillIcons/passives/ThornsNotable1.dds",
+      "id": "getting_hit9",
+      "is_ascendancy_starting_node": false,
+      "is_atlas_root": false,
+      "is_free": false,
+      "is_icon_only": false,
+      "is_jewel_socket": false,
+      "is_keystone": false,
+      "is_multiple_choice": false,
+      "is_multiple_choice_option": false,
+      "is_notable": true,
+      "name": "Revenge",
+      "reminder_text": [],
+      "skill_points": 0,
+      "stats": {
+        "base_body_armour_permyriad_to_gain_as_physical_thorns_damage": 1000
+      },
+      "weapon_set_points": 0
+    },
+    "7338": {
+      "atlas_group": "",
+      "flavour_text": "",
+      "hash": 7338,
+      "icon": "Art/2DArt/SkillIcons/passives/EnergyShieldNode.dds",
+      "id": "stun_threshold_from_energy_shield19_",
+      "is_ascendancy_starting_node": false,
+      "is_atlas_root": false,
+      "is_free": false,
+      "is_icon_only": false,
+      "is_jewel_socket": false,
+      "is_keystone": false,
+      "is_multiple_choice": false,
+      "is_multiple_choice_option": false,
+      "is_notable": true,
+      "name": "Abasement",
+      "reminder_text": [],
+      "skill_points": 0,
+      "stats": {
+        "base_stun_recovery_+%": 20,
+        "stun_threshold_+_from_%_maximum_energy_shield": 30
+      },
+      "weapon_set_points": 0
+    },
+    "20686": {
+      "atlas_group": "",
+      "flavour_text": "",
+      "hash": 20686,
+      "icon": "Art/2DArt/SkillIcons/passives/plusattribute.dds",
+      "id": "DeliriumAnoint_Paragon",
+      "is_ascendancy_starting_node": false,
+      "is_atlas_root": false,
+      "is_free": false,
+      "is_icon_only": false,
+      "is_jewel_socket": false,
+      "is_keystone": false,
+      "is_multiple_choice": false,
+      "is_multiple_choice_option": false,
+      "is_notable": true,
+      "name": "Paragon",
+      "reminder_text": [],
+      "skill_points": 0,
+      "stats": {
+        "additional_all_attributes": 5,
+        "all_skill_gem_quality_+": 5
+      },
+      "weapon_set_points": 0
+    },
+    "24721": {
+      "atlas_group": "",
+      "flavour_text": "",
+      "hash": 24721,
+      "icon": "Art/2DArt/SkillIcons/passives/colddamage.dds",
+      "id": "cold69_",
+      "is_ascendancy_starting_node": false,
+      "is_atlas_root": false,
+      "is_free": false,
+      "is_icon_only": false,
+      "is_jewel_socket": false,
+      "is_keystone": false,
+      "is_multiple_choice": false,
+      "is_multiple_choice_option": false,
+      "is_notable": true,
+      "name": "Brain Freeze",
+      "reminder_text": [],
+      "skill_points": 0,
+      "stats": {
+        "cold_damage_+%": 20,
+        "freeze_applies_cold_resistance_+": -8
+      },
+      "weapon_set_points": 0
+    },
+    "38537": {
+      "atlas_group": "",
+      "flavour_text": "",
+      "hash": 38537,
+      "icon": "Art/2DArt/SkillIcons/passives/criticalstrikechance.dds",
+      "id": "criticals53",
+      "is_ascendancy_starting_node": false,
+      "is_atlas_root": false,
+      "is_free": false,
+      "is_icon_only": false,
+      "is_jewel_socket": false,
+      "is_keystone": false,
+      "is_multiple_choice": false,
+      "is_multiple_choice_option": false,
+      "is_notable": true,
+      "name": "Heartstopping",
+      "reminder_text": [],
+      "skill_points": 0,
+      "stats": {
+        "base_intelligence": 10,
+        "critical_strike_chance_+%": 20
+      },
+      "weapon_set_points": 0
+    },
+    "39990": {
+      "atlas_group": "",
+      "flavour_text": "",
+      "hash": 39990,
+      "icon": "Art/2DArt/SkillIcons/passives/ReducedSkillEffectDurationNode.dds",
+      "id": "slowed_enemies10",
+      "is_ascendancy_starting_node": false,
+      "is_atlas_root": false,
+      "is_free": false,
+      "is_icon_only": false,
+      "is_jewel_socket": false,
+      "is_keystone": false,
+      "is_multiple_choice": false,
+      "is_multiple_choice_option": false,
+      "is_notable": true,
+      "name": "Chronomancy",
+      "reminder_text": [],
+      "skill_points": 0,
+      "stats": {
+        "base_debuff_slow_magnitude_+%": 10,
+        "skill_effect_duration_+%": 20
+      },
+      "weapon_set_points": 0
+    },
+    "48240": {
+      "atlas_group": "",
+      "flavour_text": "",
+      "hash": 48240,
+      "icon": "Art/2DArt/SkillIcons/passives/life1.dds",
+      "id": "stun_threshold10",
+      "is_ascendancy_starting_node": false,
+      "is_atlas_root": false,
+      "is_free": false,
+      "is_icon_only": false,
+      "is_jewel_socket": false,
+      "is_keystone": false,
+      "is_multiple_choice": false,
+      "is_multiple_choice_option": false,
+      "is_notable": true,
+      "name": "Quick Recovery",
+      "reminder_text": [],
+      "skill_points": 0,
+      "stats": {
+        "base_stun_recovery_+%": 40,
+        "regenerate_%_life_over_1_second_when_stunned": 5
+      },
+      "weapon_set_points": 0
+    }
+  },
+  "groups": {
+    "1": {
+      "passives": [
+        {
+          "hash": 20686
+        },
+        {
+          "hash": 38537
+        },
+        {
+          "hash": 39990
+        },
+        {
+          "hash": 24721
+        },
+        {
+          "hash": 48240
+        },
+        {
+          "hash": 3188
+        },
+        {
+          "hash": 52
+        },
+        {
+          "hash": 30
+        },
+        {
+          "hash": 4
+        }
+      ]
+    }
+  }
+}

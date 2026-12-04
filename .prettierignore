@@ -1,0 +1,8 @@
+pnpm-lock.yaml
+out/
+dist/
+release/
+*.md
+.claude/
+# recorded HTTP answers, written by the e2e recorder
+e2e/fixtures/*-http.json

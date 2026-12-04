@@ -1,0 +1,22 @@
+Item Class: Boots
+Rarity: Rare
+Gale Tread
+Iron Greaves
+--------
+Quality: +12% (augmented)
+Armour: 256 (augmented)
+--------
+Requires: Level 54, 93 Str
+--------
+Item Level: 76
+--------
+{ Prefix Modifier "Healthy" (Tier: 3) — Life }
++96(90-99) to maximum Life
+{ Prefix Modifier "Rhino's" (Tier: 4) — Defences }
+24(21-26)% increased Armour
++38(33-42) to maximum Life
+{ Suffix Modifier "of the Lynx" (Tier: 2) — Speed }
+25(25-29)% increased Movement Speed
+{ Suffix Modifier "of the Drake" (Tier: 3) — Elemental, Fire, Resistance }
++31(30-34)% to [Resistances|Fire Resistance]
+--------

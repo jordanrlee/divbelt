@@ -1,0 +1,151 @@
+{
+  "core": {
+    "items": [
+      {
+        "id": "divine",
+        "name": "Divine Orb",
+        "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/2986e220b3/CurrencyModValues.png",
+        "category": "Currency",
+        "detailsId": "divine-orb"
+      },
+      {
+        "id": "exalted",
+        "name": "Exalted Orb",
+        "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb1JhcmUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/ad7c366789/CurrencyAddModToRare.png",
+        "category": "Currency",
+        "detailsId": "exalted-orb"
+      },
+      {
+        "id": "chaos",
+        "name": "Chaos Orb",
+        "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/c0ca392a78/CurrencyRerollRare.png",
+        "category": "Currency",
+        "detailsId": "chaos-orb"
+      }
+    ],
+    "rates": {
+      "exalted": 549.1,
+      "chaos": 7.43
+    },
+    "primary": "divine",
+    "secondary": "chaos"
+  },
+  "lines": [
+    {
+      "id": 572,
+      "itemId": "Tabula Rasa Runeforged Garment",
+      "detailsId": "tabula-rasa-runeforged-garment",
+      "name": "Tabula Rasa",
+      "baseType": "Runeforged Garment",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1RhYnVsYVJhc2EiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8b21a046ec/TabulaRasa.png",
+      "levelRequired": 0,
+      "category": "Body Armour",
+      "primaryValue": 41.2,
+      "listingCount": 24,
+      "corrupted": false,
+      "sparkLine": {
+        "totalChange": 71.67,
+        "data": [null, 0, -38.75, null, -38.75, 88.33, 71.67]
+      }
+    },
+    {
+      "id": 139,
+      "itemId": "Tabula Rasa Garment",
+      "detailsId": "tabula-rasa-garment",
+      "name": "Tabula Rasa",
+      "baseType": "Garment",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1RhYnVsYVJhc2EiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8b21a046ec/TabulaRasa.png",
+      "levelRequired": 0,
+      "category": "Body Armour",
+      "primaryValue": 3,
+      "listingCount": 1086,
+      "corrupted": false,
+      "sparkLine": {
+        "totalChange": 0,
+        "data": [null, 0, 0, null, 0, 0, 0]
+      }
+    },
+    {
+      "id": 661,
+      "itemId": "Kaom's Heart Runeforged Conqueror Plate",
+      "detailsId": "kaoms-heart-runeforged-conqueror-plate",
+      "name": "Kaom's Heart",
+      "baseType": "Runeforged Conqueror Plate",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0thb21zSGVhcnQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d8f621abcf/KaomsHeart.png",
+      "levelRequired": 68,
+      "category": "Body Armour",
+      "primaryValue": 0.9711,
+      "listingCount": 26,
+      "corrupted": false,
+      "sparkLine": {
+        "totalChange": 6.71,
+        "data": [null, 0, -5.15, null, 9.89, 8.38, 6.71]
+      },
+      "implicitModifiers": [
+        {
+          "text": "(30-40)% increased [StunThreshold|Stun Threshold]",
+          "optional": false,
+          "statIds": ["stun_threshold_+%"]
+        }
+      ]
+    },
+    {
+      "id": 468,
+      "itemId": "Goldrim Runemastered Felt Cap",
+      "detailsId": "goldrim-runemastered-felt-cap",
+      "name": "Goldrim",
+      "baseType": "Runemastered Felt Cap",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvR29sZHJpbSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/0e0b09916b/Goldrim.png",
+      "levelRequired": 38,
+      "category": "Helmet",
+      "primaryValue": 0.161,
+      "listingCount": 80,
+      "corrupted": false,
+      "sparkLine": {
+        "totalChange": 4.47,
+        "data": [null, 0, 5.37, null, 22.76, 16.97, 4.47]
+      }
+    },
+    {
+      "id": 104,
+      "itemId": "Kaom's Heart Conqueror Plate",
+      "detailsId": "kaoms-heart-conqueror-plate",
+      "name": "Kaom's Heart",
+      "baseType": "Conqueror Plate",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0thb21zSGVhcnQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d8f621abcf/KaomsHeart.png",
+      "levelRequired": 68,
+      "category": "Body Armour",
+      "primaryValue": 0.05372,
+      "listingCount": 1199,
+      "corrupted": false,
+      "sparkLine": {
+        "totalChange": -78.82,
+        "data": [null, 0, -4.11, null, -42.05, -46.39, -78.82]
+      },
+      "implicitModifiers": [
+        {
+          "text": "(30-40)% increased [StunThreshold|Stun Threshold]",
+          "optional": false,
+          "statIds": ["stun_threshold_+%"]
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "itemId": "Goldrim Felt Cap",
+      "detailsId": "goldrim-felt-cap",
+      "name": "Goldrim",
+      "baseType": "Felt Cap",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvR29sZHJpbSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/0e0b09916b/Goldrim.png",
+      "levelRequired": 10,
+      "category": "Helmet",
+      "primaryValue": 0.02367,
+      "listingCount": 2466,
+      "corrupted": false,
+      "sparkLine": {
+        "totalChange": 3.09,
+        "data": [null, 0, 4.31, null, 9.15, 4.01, 3.09]
+      }
+    }
+  ]
+}

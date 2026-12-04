@@ -1,0 +1,30 @@
+{
+  "name": "@divbelt/icons",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@divbelt/plugin-api": "workspace:*",
+    "@divbelt/ui": "workspace:*"
+  },
+  "peerDependencies": {
+    "@mui/icons-material": "*",
+    "@mui/material": "*",
+    "react": "*"
+  },
+  "devDependencies": {
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.1",
+    "@mui/icons-material": "9.6.0",
+    "@mui/material": "9.6.0",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/react": "16.3.3",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

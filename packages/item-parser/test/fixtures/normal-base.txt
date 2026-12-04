@@ -1,0 +1,11 @@
+Item Class: Helmets
+Rarity: Normal
+Expert Visored Helm
+--------
+Armour: 160
+Evasion Rating: 145
+--------
+Requires: Level 65, 50 Str, 50 Dex
+--------
+Item Level: 80
+--------

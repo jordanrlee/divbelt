@@ -1,0 +1,18 @@
+Item Class: Wands
+Rarity: Rare
+Storm Chant
+Attuned Wand
+--------
+Requires: Level 78, 155 Int
+--------
+Item Level: 82
+--------
+{ Prefix Modifier "Electrocuting" (Tier: 2) — Damage, Elemental, Lightning }
+72(65-74)% increased [Lightning] Damage
+{ Prefix Modifier "Scholar's" (Tier: 2) — Mana }
++146(130-149) to maximum Mana
+{ Suffix Modifier "of Invocation" (Tier: 2) — Caster, Speed }
+22(20-23)% increased Cast Speed
+{ Suffix Modifier "of the Storm" (Tier: 2) — Lightning, Gem }
++3 to Level of all [Lightning] Spell Skills
+--------

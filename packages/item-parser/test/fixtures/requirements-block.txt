@@ -1,0 +1,12 @@
+Item Class: Body Armours
+Rarity: Normal
+Garment
+--------
+Energy Shield: 30
+--------
+Requirements:
+Level: 11
+Int: 21 (unmet)
+--------
+Item Level: 12
+--------

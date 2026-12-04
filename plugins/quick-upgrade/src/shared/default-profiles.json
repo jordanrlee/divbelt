@@ -1,0 +1,3539 @@
+[
+  {
+    "id": "balanced",
+    "name": "Balanced",
+    "description": "Balanced damage and defence",
+    "icon": "balanced",
+    "autoSlots": [],
+    "autoKeywords": [],
+    "stats": [
+      {
+        "ids": ["explicit.stat_4283407333"],
+        "label": "+# to Level of all Skills",
+        "weight": 85
+      },
+      {
+        "ids": ["explicit.stat_2582079000"],
+        "label": "# Charm Slot",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_1978899297"],
+        "label": "+#% to all Maximum Elemental Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_569299859"],
+        "label": "+#% to all maximum Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_3376488707"],
+        "label": "#% maximum Player Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_1301765461"],
+        "label": "+#% to Maximum Chaos Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_3676141501"],
+        "label": "+#% to Maximum Cold Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_4095671657"],
+        "label": "+#% to Maximum Fire Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_1011760251"],
+        "label": "+#% to Maximum Lightning Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_480796730"],
+        "label": "+#% to maximum Block chance",
+        "weight": 12
+      },
+      {
+        "ids": ["explicit.stat_3771516363"],
+        "label": "#% additional Physical Damage Reduction",
+        "weight": 8
+      },
+      {
+        "ids": ["explicit.stat_836936635"],
+        "label": "Regenerate #% of maximum Life per second",
+        "weight": 6
+      },
+      {
+        "ids": ["explicit.stat_681332047"],
+        "label": "#% increased Attack Speed",
+        "weight": 4,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2891184298"],
+        "label": "#% increased Cast Speed",
+        "weight": 3.5,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_2250533757"],
+        "label": "#% increased Movement Speed",
+        "weight": 3.5,
+        "slots": ["armour.boots", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_2672805335"],
+        "label": "#% increased Attack and Cast Speed",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_983749596"],
+        "label": "#% increased maximum Life",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_970213192"],
+        "label": "#% increased Skill Speed",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_4147897060"],
+        "label": "#% increased Block chance",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_1702195217"],
+        "label": "+#% to Block chance",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_2901986750"],
+        "label": "+#% to all Elemental Resistances",
+        "weight": 1.35
+      },
+      {
+        "ids": ["explicit.stat_3556824919"],
+        "label": "#% increased Critical Damage Bonus",
+        "weight": 1.1
+      },
+      {
+        "ids": ["explicit.stat_2694482655"],
+        "label": "+#% to Critical Damage Bonus",
+        "weight": 1.1
+      },
+      {
+        "ids": ["explicit.stat_2154246560"],
+        "label": "#% increased Damage",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_1444556985"],
+        "label": "#% of Damage taken Recouped as Life",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_4277795662"],
+        "label": "+#% to Cold and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_2915988346"],
+        "label": "+#% to Fire and Cold Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_3441501978"],
+        "label": "+#% to Fire and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_4015621042"],
+        "label": "#% increased Energy Shield",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_2482852589"],
+        "label": "#% increased maximum Energy Shield",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_2923486259"],
+        "label": "+#% to Chaos Resistance",
+        "weight": 0.75
+      },
+      {
+        "ids": ["explicit.stat_4273473110"],
+        "label": "#% increased maximum Runic Ward",
+        "weight": 0.65
+      },
+      {
+        "ids": ["explicit.stat_3040571529"],
+        "label": "#% increased Deflection Rating",
+        "weight": 0.6
+      },
+      {
+        "ids": ["explicit.stat_3033371881"],
+        "label": "Gain Deflection Rating equal to #% of Evasion Rating",
+        "weight": 0.6
+      },
+      {
+        "ids": ["explicit.stat_2866361420"],
+        "label": "#% increased Armour",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_3321629045"],
+        "label": "#% increased Armour and Energy Shield",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_2451402625"],
+        "label": "#% increased Armour and Evasion",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_587431675"],
+        "label": "#% increased Critical Hit Chance",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_1999113824"],
+        "label": "#% increased Evasion and Energy Shield",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_2106365538"],
+        "label": "#% increased Evasion Rating",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_1782086450"],
+        "label": "#% faster start of Energy Shield Recharge",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_4220027924"],
+        "label": "+#% to Cold Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_3372524247"],
+        "label": "+#% to Fire Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1671376347"],
+        "label": "+#% to Lightning Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1379411836", "explicit.stat_2897413282"],
+        "label": "+# to all Attributes",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_2339757871"],
+        "label": "#% increased Energy Shield Recharge Rate",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_2392260628"],
+        "label": "#% increased Runic Ward Regeneration Rate",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_3299347043"],
+        "label": "+# to maximum Life",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_789117908"],
+        "label": "#% increased Mana Regeneration Rate",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_2300185227"],
+        "label": "+# to Dexterity and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3489782002"],
+        "label": "+# to maximum Energy Shield",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_538848803"],
+        "label": "+# to Strength and Dexterity",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_1535626285"],
+        "label": "+# to Strength and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3325883026"],
+        "label": "# Life Regeneration per second",
+        "weight": 0.15
+      },
+      {
+        "ids": ["explicit.stat_3336230913", "explicit.stat_774059442"],
+        "label": "+# to maximum Runic Ward",
+        "weight": 0.15
+      },
+      {
+        "ids": ["explicit.stat_3261801346"],
+        "label": "+# to Dexterity",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_328541901"],
+        "label": "+# to Intelligence",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_4080418644"],
+        "label": "+# to Strength",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_1050105434"],
+        "label": "+# to maximum Mana",
+        "weight": 0.06
+      },
+      {
+        "ids": ["explicit.stat_809229260"],
+        "label": "+# to Armour",
+        "weight": 0.025
+      },
+      {
+        "ids": ["explicit.stat_2144192055"],
+        "label": "+# to Evasion Rating",
+        "weight": 0.025
+      }
+    ]
+  },
+  {
+    "id": "caster",
+    "name": "Caster",
+    "description": "Spell levels, damage, cast speed and spell crit",
+    "icon": "caster",
+    "autoSlots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus"],
+    "autoKeywords": ["spell", "caster", "cast speed", "mana regeneration", "level of all spell"],
+    "stats": [
+      {
+        "ids": ["explicit.stat_4283407333"],
+        "label": "+# to Level of all Skills",
+        "weight": 85
+      },
+      {
+        "ids": ["explicit.stat_2061237517"],
+        "label": "+# to Level of all Corrupted Spell Skill Gems",
+        "weight": 70,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory.amulet"]
+      },
+      {
+        "ids": ["explicit.stat_124131830"],
+        "label": "+# to Level of all Spell Skills",
+        "weight": 70,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory.amulet"]
+      },
+      {
+        "ids": ["explicit.stat_4226189338"],
+        "label": "+# to Level of all Chaos Spell Skills",
+        "weight": 60,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory.amulet"]
+      },
+      {
+        "ids": ["explicit.stat_2254480358"],
+        "label": "+# to Level of all Cold Spell Skills",
+        "weight": 60,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory.amulet"]
+      },
+      {
+        "ids": ["explicit.stat_591105508"],
+        "label": "+# to Level of all Fire Spell Skills",
+        "weight": 60,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory.amulet"]
+      },
+      {
+        "ids": ["explicit.stat_1545858329"],
+        "label": "+# to Level of all Lightning Spell Skills",
+        "weight": 60,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory.amulet"]
+      },
+      {
+        "ids": ["explicit.stat_1600707273"],
+        "label": "+# to Level of all Physical Spell Skills",
+        "weight": 60,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory.amulet"]
+      },
+      {
+        "ids": ["explicit.stat_2582079000"],
+        "label": "# Charm Slot",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_1978899297"],
+        "label": "+#% to all Maximum Elemental Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_569299859"],
+        "label": "+#% to all maximum Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_3376488707"],
+        "label": "#% maximum Player Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_1301765461"],
+        "label": "+#% to Maximum Chaos Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_3676141501"],
+        "label": "+#% to Maximum Cold Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_4095671657"],
+        "label": "+#% to Maximum Fire Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_1011760251"],
+        "label": "+#% to Maximum Lightning Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_2891184298"],
+        "label": "#% increased Cast Speed",
+        "weight": 3.5,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_2250533757"],
+        "label": "#% increased Movement Speed",
+        "weight": 3.5,
+        "slots": ["armour.boots", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_2672805335"],
+        "label": "#% increased Attack and Cast Speed",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_983749596"],
+        "label": "#% increased maximum Life",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_970213192"],
+        "label": "#% increased Skill Speed",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_263495202"],
+        "label": "#% increased Cost Efficiency",
+        "weight": 1.5
+      },
+      {
+        "ids": ["explicit.stat_3981240776", "explicit.stat_2704225257"],
+        "label": "+# to Spirit",
+        "weight": 1.4
+      },
+      {
+        "ids": ["explicit.stat_2901986750"],
+        "label": "+#% to all Elemental Resistances",
+        "weight": 1.35
+      },
+      {
+        "ids": ["explicit.stat_1493485657"],
+        "label": "Spells have #% increased Cooldown Recovery Rate",
+        "weight": 1.25
+      },
+      {
+        "ids": ["explicit.stat_3556824919"],
+        "label": "#% increased Critical Damage Bonus",
+        "weight": 1.1
+      },
+      {
+        "ids": ["explicit.stat_274716455"],
+        "label": "#% increased Critical Spell Damage Bonus",
+        "weight": 1.1
+      },
+      {
+        "ids": ["explicit.stat_2694482655"],
+        "label": "+#% to Critical Damage Bonus",
+        "weight": 1.1
+      },
+      {
+        "ids": ["explicit.stat_1004011302"],
+        "label": "#% increased Cooldown Recovery Rate",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_2974417149"],
+        "label": "#% increased Spell Damage",
+        "weight": 1,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_2768835289"],
+        "label": "#% increased Spell Physical Damage",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_2653231923"],
+        "label": "#% increased Mana Cost Efficiency of Spells",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_4277795662"],
+        "label": "+#% to Cold and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_2915988346"],
+        "label": "+#% to Fire and Cold Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_3441501978"],
+        "label": "+#% to Fire and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_4015621042"],
+        "label": "#% increased Energy Shield",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_2482852589"],
+        "label": "#% increased maximum Energy Shield",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_2923486259"],
+        "label": "+#% to Chaos Resistance",
+        "weight": 0.75
+      },
+      {
+        "ids": ["explicit.stat_2748665614"],
+        "label": "#% increased maximum Mana",
+        "weight": 0.7
+      },
+      {
+        "ids": ["explicit.stat_737908626"],
+        "label": "#% increased Critical Hit Chance for Spells",
+        "weight": 0.55
+      },
+      {
+        "ids": ["explicit.stat_587431675"],
+        "label": "#% increased Critical Hit Chance",
+        "weight": 0.5,
+        "slots": ["accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_1782086450"],
+        "label": "#% faster start of Energy Shield Recharge",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_4220027924"],
+        "label": "+#% to Cold Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_3372524247"],
+        "label": "+#% to Fire Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1671376347"],
+        "label": "+#% to Lightning Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_472520716"],
+        "label": "#% of Damage taken Recouped as Mana",
+        "weight": 0.4
+      },
+      {
+        "ids": ["explicit.stat_1379411836", "explicit.stat_2897413282"],
+        "label": "+# to all Attributes",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_2339757871"],
+        "label": "#% increased Energy Shield Recharge Rate",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_3299347043"],
+        "label": "+# to maximum Life",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_280731498"],
+        "label": "#% increased Area of Effect",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_789117908"],
+        "label": "#% increased Mana Regeneration Rate",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_1967040409"],
+        "label": "Spell Skills have #% increased Area of Effect",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_2300185227"],
+        "label": "+# to Dexterity and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3489782002"],
+        "label": "+# to maximum Energy Shield",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_538848803"],
+        "label": "+# to Strength and Dexterity",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_1535626285"],
+        "label": "+# to Strength and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3261801346"],
+        "label": "+# to Dexterity",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_328541901"],
+        "label": "+# to Intelligence",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_4080418644"],
+        "label": "+# to Strength",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_1050105434"],
+        "label": "+# to maximum Mana",
+        "weight": 0.06
+      }
+    ]
+  },
+  {
+    "id": "physical_attack",
+    "name": "Physical attack",
+    "description": "Physical damage, attack speed and leech",
+    "icon": "physical_attack",
+    "autoSlots": [
+      "weapon.oneaxe",
+      "weapon.twoaxe",
+      "weapon.onemace",
+      "weapon.twomace",
+      "weapon.onesword",
+      "weapon.twosword",
+      "weapon.bow",
+      "weapon.crossbow",
+      "weapon.warstaff",
+      "weapon.spear",
+      "weapon.flail",
+      "armour.quiver"
+    ],
+    "autoKeywords": ["physical damage", "attack speed", "accuracy rating", "attack damage"],
+    "stats": [
+      {
+        "ids": ["explicit.stat_3035140377"],
+        "label": "+# to Level of all Attack Skills",
+        "weight": 35,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_3032590688"],
+        "label": "Adds # to # Physical Damage to Attacks",
+        "weight": 20,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_4067062424"],
+        "label": "Adds # to # Cold damage to Attacks",
+        "weight": 20
+      },
+      {
+        "ids": ["explicit.stat_1573130764"],
+        "label": "Adds # to # Fire damage to Attacks",
+        "weight": 20
+      },
+      {
+        "ids": ["explicit.stat_4220027924"],
+        "label": "+#% to Cold Resistance",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_3372524247"],
+        "label": "+#% to Fire Resistance",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_1671376347"],
+        "label": "+#% to Lightning Resistance",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_1509134228"],
+        "label": "#% increased Physical Damage",
+        "weight": 2,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2923486259"],
+        "label": "+#% to Chaos Resistance",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_2704225257", "explicit.stat_3981240776"],
+        "label": "+# to Spirit",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_55876295"],
+        "label": "Leeches #% of Physical Damage as Life",
+        "weight": 1.8,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_669069897"],
+        "label": "Leeches #% of Physical Damage as Mana",
+        "weight": 1.8,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_3714003708"],
+        "label": "#% increased Critical Damage Bonus for Attack Damage",
+        "weight": 1.1,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2843214518"],
+        "label": "#% increased Attack Damage",
+        "weight": 1.1,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_1839076647"],
+        "label": "#% increased Projectile Damage",
+        "weight": 1,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_1002362373"],
+        "label": "#% increased Melee Damage",
+        "weight": 1,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_4277795662"],
+        "label": "+#% to Cold and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_2915988346"],
+        "label": "+#% to Fire and Cold Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_3441501978"],
+        "label": "+#% to Fire and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_3350279336"],
+        "label": "#% increased Cost Efficiency of Attacks",
+        "weight": 0.75,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2194114101"],
+        "label": "#% increased Critical Hit Chance for Attacks",
+        "weight": 0.55,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elemental_attack",
+    "name": "Elemental attack",
+    "description": "Added elemental damage, penetration and attack speed",
+    "icon": "elemental_attack",
+    "autoSlots": ["weapon.bow", "weapon.crossbow", "weapon.warstaff", "weapon.spear", "armour.quiver"],
+    "autoKeywords": [
+      "elemental damage with attacks",
+      "adds fire damage to attacks",
+      "adds cold damage to attacks",
+      "adds lightning damage to attacks"
+    ],
+    "stats": [
+      {
+        "ids": ["explicit.stat_3885405204"],
+        "label": "Bow Attacks fire # additional Arrows",
+        "weight": 70,
+        "slots": ["weapon.bow", "weapon.crossbow", "armour.quiver", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_2582079000"],
+        "label": "# Charm Slot",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_1978899297"],
+        "label": "+#% to all Maximum Elemental Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_569299859"],
+        "label": "+#% to all maximum Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_3376488707"],
+        "label": "#% maximum Player Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_3035140377"],
+        "label": "+# to Level of all Attack Skills",
+        "weight": 35,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_9187492"],
+        "label": "+# to Level of all Melee Skills",
+        "weight": 30,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_1202301673"],
+        "label": "+# to Level of all Projectile Skills",
+        "weight": 30,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_518292764"],
+        "label": "+#% to Critical Hit Chance",
+        "weight": 18
+      },
+      {
+        "ids": ["explicit.stat_1301765461"],
+        "label": "+#% to Maximum Chaos Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_3676141501"],
+        "label": "+#% to Maximum Cold Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_4095671657"],
+        "label": "+#% to Maximum Fire Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_1011760251"],
+        "label": "+#% to Maximum Lightning Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_681332047"],
+        "label": "#% increased Attack Speed",
+        "weight": 4,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2250533757"],
+        "label": "#% increased Movement Speed",
+        "weight": 3.5,
+        "slots": ["armour.boots", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_2672805335"],
+        "label": "#% increased Attack and Cast Speed",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_983749596"],
+        "label": "#% increased maximum Life",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_970213192"],
+        "label": "#% increased Skill Speed",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_2101383955"],
+        "label": "Damage Penetrates #% Elemental Resistances",
+        "weight": 2.5,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_3417711605"],
+        "label": "Damage Penetrates #% Cold Resistance",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_2653955271"],
+        "label": "Damage Penetrates #% Fire Resistance",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_818778753"],
+        "label": "Damage Penetrates #% Lightning Resistance",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_2505884597"],
+        "label": "Gain #% of Damage as Extra Cold Damage",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_3015669065"],
+        "label": "Gain #% of Damage as Extra Fire Damage",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_3278136794"],
+        "label": "Gain #% of Damage as Extra Lightning Damage",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_2901986750"],
+        "label": "+#% to all Elemental Resistances",
+        "weight": 1.35
+      },
+      {
+        "ids": ["explicit.stat_387439868"],
+        "label": "#% increased Elemental Damage with Attacks",
+        "weight": 1.2,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2843214518"],
+        "label": "#% increased Attack Damage",
+        "weight": 1.1,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_3556824919"],
+        "label": "#% increased Critical Damage Bonus",
+        "weight": 1.1
+      },
+      {
+        "ids": ["explicit.stat_3714003708"],
+        "label": "#% increased Critical Damage Bonus for Attack Damage",
+        "weight": 1.1,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2694482655"],
+        "label": "+#% to Critical Damage Bonus",
+        "weight": 1.1
+      },
+      {
+        "ids": ["explicit.stat_3291658075"],
+        "label": "#% increased Cold Damage",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_2154246560"],
+        "label": "#% increased Damage",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_3141070085"],
+        "label": "#% increased Elemental Damage",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_3962278098"],
+        "label": "#% increased Fire Damage",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_2231156303"],
+        "label": "#% increased Lightning Damage",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_1002362373"],
+        "label": "#% increased Melee Damage",
+        "weight": 1,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_1839076647"],
+        "label": "#% increased Projectile Damage",
+        "weight": 1,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_4277795662"],
+        "label": "+#% to Cold and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_2915988346"],
+        "label": "+#% to Fire and Cold Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_3441501978"],
+        "label": "+#% to Fire and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_3350279336"],
+        "label": "#% increased Cost Efficiency of Attacks",
+        "weight": 0.75,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2923486259"],
+        "label": "+#% to Chaos Resistance",
+        "weight": 0.75
+      },
+      {
+        "ids": ["explicit.stat_2463230181"],
+        "label": "#% Surpassing chance to fire an additional Arrow",
+        "weight": 0.7,
+        "slots": ["weapon.bow", "armour.quiver", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_1037193709"],
+        "label": "Adds # to # Cold Damage",
+        "weight": 0.6,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_4067062424"],
+        "label": "Adds # to # Cold damage to Attacks",
+        "weight": 0.6,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_709508406"],
+        "label": "Adds # to # Fire Damage",
+        "weight": 0.6,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_1573130764"],
+        "label": "Adds # to # Fire damage to Attacks",
+        "weight": 0.6,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2194114101"],
+        "label": "#% increased Critical Hit Chance for Attacks",
+        "weight": 0.55,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_587431675"],
+        "label": "#% increased Critical Hit Chance",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_2106365538"],
+        "label": "#% increased Evasion Rating",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_4220027924"],
+        "label": "+#% to Cold Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_3372524247"],
+        "label": "+#% to Fire Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1671376347"],
+        "label": "+#% to Lightning Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_3336890334"],
+        "label": "Adds # to # Lightning Damage",
+        "weight": 0.35,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_1754445556"],
+        "label": "Adds # to # Lightning damage to Attacks",
+        "weight": 0.35,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_1379411836", "explicit.stat_2897413282"],
+        "label": "+# to all Attributes",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_3299347043"],
+        "label": "+# to maximum Life",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_624954515"],
+        "label": "#% increased Accuracy Rating",
+        "weight": 0.25,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2300185227"],
+        "label": "+# to Dexterity and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_538848803"],
+        "label": "+# to Strength and Dexterity",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_1535626285"],
+        "label": "+# to Strength and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3261801346"],
+        "label": "+# to Dexterity",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_328541901"],
+        "label": "+# to Intelligence",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_4080418644"],
+        "label": "+# to Strength",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_803737631"],
+        "label": "+# to Accuracy Rating",
+        "weight": 0.025,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2144192055"],
+        "label": "+# to Evasion Rating",
+        "weight": 0.025
+      }
+    ]
+  },
+  {
+    "id": "dot_ailment",
+    "name": "Damage over time and ailments",
+    "description": "Bleeding, poison, ignite and damage over time",
+    "icon": "dot_ailment",
+    "autoSlots": [],
+    "autoKeywords": ["damage over time", "bleed", "ignite", "poison", "ailment"],
+    "stats": [
+      {
+        "ids": ["explicit.stat_4283407333"],
+        "label": "+# to Level of all Skills",
+        "weight": 85
+      },
+      {
+        "ids": ["explicit.stat_2582079000"],
+        "label": "# Charm Slot",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_1978899297"],
+        "label": "+#% to all Maximum Elemental Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_569299859"],
+        "label": "+#% to all maximum Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_3376488707"],
+        "label": "#% maximum Player Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_1301765461"],
+        "label": "+#% to Maximum Chaos Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_3676141501"],
+        "label": "+#% to Maximum Cold Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_4095671657"],
+        "label": "+#% to Maximum Fire Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_1011760251"],
+        "label": "+#% to Maximum Lightning Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_2250533757"],
+        "label": "#% increased Movement Speed",
+        "weight": 3.5,
+        "slots": ["armour.boots", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_983749596"],
+        "label": "#% increased maximum Life",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_3791899485"],
+        "label": "#% increased Ignite Magnitude",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_3166958180"],
+        "label": "#% increased Magnitude of Bleeding you inflict",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_2487305362"],
+        "label": "#% increased Magnitude of Poison you inflict",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_1381474422"],
+        "label": "#% increased Magnitude of Damaging Ailments you inflict",
+        "weight": 1.7
+      },
+      {
+        "ids": ["explicit.stat_263495202"],
+        "label": "#% increased Cost Efficiency",
+        "weight": 1.5
+      },
+      {
+        "ids": ["explicit.stat_538241406"],
+        "label": "Damaging Ailments deal damage #% faster",
+        "weight": 1.4
+      },
+      {
+        "ids": ["explicit.stat_2901986750"],
+        "label": "+#% to all Elemental Resistances",
+        "weight": 1.35
+      },
+      {
+        "ids": ["implicit.stat_3828375170"],
+        "label": "Bleeding you inflict deals Damage #% faster",
+        "weight": 1.3
+      },
+      {
+        "ids": ["implicit.stat_2443492284"],
+        "label": "Ignites you inflict deal Damage #% faster",
+        "weight": 1.3
+      },
+      {
+        "ids": ["explicit.stat_2154246560"],
+        "label": "#% increased Damage",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_4277795662"],
+        "label": "+#% to Cold and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_2915988346"],
+        "label": "+#% to Fire and Cold Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_3441501978"],
+        "label": "+#% to Fire and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_4015621042"],
+        "label": "#% increased Energy Shield",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_1303248024"],
+        "label": "#% increased Magnitude of Ailments you inflict",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_2482852589"],
+        "label": "#% increased maximum Energy Shield",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_2923486259"],
+        "label": "+#% to Chaos Resistance",
+        "weight": 0.75
+      },
+      {
+        "ids": ["explicit.stat_2174054121"],
+        "label": "#% chance to inflict Bleeding on Hit",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_795138349"],
+        "label": "#% chance to Poison on Hit",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_3954735777"],
+        "label": "#% chance to Poison on Hit with Attacks",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_1493211587"],
+        "label": "#% chance to Poison on Hit with Spell Damage",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_3885634897"],
+        "label": "#% chance to Poison on Hit with this weapon",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_1459321413"],
+        "label": "#% increased Bleeding Duration",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1086147743"],
+        "label": "#% increased Ignite Duration on Enemies",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_2011656677"],
+        "label": "#% increased Poison Duration",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_4220027924"],
+        "label": "+#% to Cold Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_3372524247"],
+        "label": "+#% to Fire Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1671376347"],
+        "label": "+#% to Lightning Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1829102168"],
+        "label": "#% increased Duration of Damaging Ailments on Enemies",
+        "weight": 0.35
+      },
+      {
+        "ids": ["explicit.stat_1379411836", "explicit.stat_2897413282"],
+        "label": "+# to all Attributes",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_3299347043"],
+        "label": "+# to maximum Life",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_789117908"],
+        "label": "#% increased Mana Regeneration Rate",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_2300185227"],
+        "label": "+# to Dexterity and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3489782002"],
+        "label": "+# to maximum Energy Shield",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_538848803"],
+        "label": "+# to Strength and Dexterity",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_1535626285"],
+        "label": "+# to Strength and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3261801346"],
+        "label": "+# to Dexterity",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_328541901"],
+        "label": "+# to Intelligence",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_4080418644"],
+        "label": "+# to Strength",
+        "weight": 0.1
+      }
+    ]
+  },
+  {
+    "id": "minion_spirit",
+    "name": "Minion and spirit",
+    "description": "Minion levels, minion damage and spirit",
+    "icon": "minion_spirit",
+    "autoSlots": ["weapon.sceptre"],
+    "autoKeywords": ["minion", "spirit", "allies"],
+    "stats": [
+      {
+        "ids": ["explicit.stat_2162097452"],
+        "label": "+# to Level of all Minion Skills",
+        "weight": 85,
+        "slots": ["weapon.sceptre", "weapon.wand", "weapon.staff", "armour.helmet", "accessory.amulet"]
+      },
+      {
+        "ids": ["explicit.stat_4283407333"],
+        "label": "+# to Level of all Skills",
+        "weight": 85
+      },
+      {
+        "ids": ["explicit.stat_2582079000"],
+        "label": "# Charm Slot",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_1978899297"],
+        "label": "+#% to all Maximum Elemental Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_569299859"],
+        "label": "+#% to all maximum Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_3376488707"],
+        "label": "#% maximum Player Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_1301765461"],
+        "label": "+#% to Maximum Chaos Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_3676141501"],
+        "label": "+#% to Maximum Cold Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_4095671657"],
+        "label": "+#% to Maximum Fire Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_1011760251"],
+        "label": "+#% to Maximum Lightning Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_1998951374"],
+        "label": "Allies in your Presence have #% increased Attack Speed",
+        "weight": 4
+      },
+      {
+        "ids": ["explicit.stat_289128254"],
+        "label": "Allies in your Presence have #% increased Cast Speed",
+        "weight": 4
+      },
+      {
+        "ids": ["explicit.stat_3091578504"],
+        "label": "Minions have #% increased Attack and Cast Speed",
+        "weight": 4
+      },
+      {
+        "ids": ["explicit.stat_2250533757"],
+        "label": "#% increased Movement Speed",
+        "weight": 3.5,
+        "slots": ["armour.boots", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_2308632835"],
+        "label": "#% increased Reservation Efficiency of Skills which create Undead Minions",
+        "weight": 3.5
+      },
+      {
+        "ids": ["explicit.stat_53386210"],
+        "label": "#% increased Spirit Reservation Efficiency of Skills",
+        "weight": 3.5
+      },
+      {
+        "ids": ["explicit.stat_1176947534"],
+        "label": "Undead Minions have #% reduced Reservation",
+        "weight": 3.5
+      },
+      {
+        "ids": ["explicit.stat_983749596"],
+        "label": "#% increased maximum Life",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_3981240776", "explicit.stat_2704225257"],
+        "label": "+# to Spirit",
+        "weight": 2.5
+      },
+      {
+        "ids": ["explicit.stat_3984865854", "explicit.stat_1416406066"],
+        "label": "#% increased Spirit",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_315791320"],
+        "label": "Aura Skills have #% increased Magnitudes",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_2901986750"],
+        "label": "+#% to all Elemental Resistances",
+        "weight": 1.35
+      },
+      {
+        "ids": ["explicit.stat_1798257884"],
+        "label": "Allies in your Presence deal #% increased Damage",
+        "weight": 1.3
+      },
+      {
+        "ids": ["explicit.stat_1589917703"],
+        "label": "Minions deal #% increased Damage",
+        "weight": 1.3
+      },
+      {
+        "ids": ["explicit.stat_3057012405"],
+        "label": "Allies in your Presence have #% increased Critical Damage Bonus",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_1854213750"],
+        "label": "Minions have #% increased Critical Damage Bonus",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_4277795662"],
+        "label": "+#% to Cold and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_2915988346"],
+        "label": "+#% to Fire and Cold Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_3441501978"],
+        "label": "+#% to Fire and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_4015621042"],
+        "label": "#% increased Energy Shield",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_2482852589"],
+        "label": "#% increased maximum Energy Shield",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_2923486259"],
+        "label": "+#% to Chaos Resistance",
+        "weight": 0.75
+      },
+      {
+        "ids": ["explicit.stat_101878827"],
+        "label": "#% increased Presence Area of Effect",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_4220027924"],
+        "label": "+#% to Cold Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_3372524247"],
+        "label": "+#% to Fire Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1671376347"],
+        "label": "+#% to Lightning Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_770672621"],
+        "label": "Minions have #% increased maximum Life",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1250712710"],
+        "label": "Allies in your Presence have #% increased Critical Hit Chance",
+        "weight": 0.4
+      },
+      {
+        "ids": ["explicit.stat_3850614073"],
+        "label": "Allies in your Presence have #% to all Elemental Resistances",
+        "weight": 0.4
+      },
+      {
+        "ids": ["explicit.stat_491450213"],
+        "label": "Minions have #% increased Critical Hit Chance",
+        "weight": 0.4
+      },
+      {
+        "ids": ["explicit.stat_1423639565"],
+        "label": "Minions have #% to all Elemental Resistances",
+        "weight": 0.4
+      },
+      {
+        "ids": ["explicit.stat_3837707023"],
+        "label": "Minions have #% to Chaos Resistance",
+        "weight": 0.4
+      },
+      {
+        "ids": ["explicit.stat_2639966148"],
+        "label": "Minions Revive #% faster",
+        "weight": 0.35
+      },
+      {
+        "ids": ["explicit.stat_1379411836", "explicit.stat_2897413282"],
+        "label": "+# to all Attributes",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_3299347043"],
+        "label": "+# to maximum Life",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_789117908"],
+        "label": "#% increased Mana Regeneration Rate",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_2300185227"],
+        "label": "+# to Dexterity and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3489782002"],
+        "label": "+# to maximum Energy Shield",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_538848803"],
+        "label": "+# to Strength and Dexterity",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_1535626285"],
+        "label": "+# to Strength and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3261801346"],
+        "label": "+# to Dexterity",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_328541901"],
+        "label": "+# to Intelligence",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_4080418644"],
+        "label": "+# to Strength",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_1050105434"],
+        "label": "+# to maximum Mana",
+        "weight": 0.06
+      }
+    ]
+  },
+  {
+    "id": "defence_tank",
+    "name": "Defence and tank",
+    "description": "Life, resistances and equipment defences",
+    "icon": "defence_tank",
+    "autoSlots": [],
+    "autoKeywords": ["armour", "evasion", "energy shield", "block", "maximum life", "resistance"],
+    "stats": [
+      {
+        "ids": ["explicit.stat_1978899297"],
+        "label": "+#% to all Maximum Elemental Resistances",
+        "weight": 75
+      },
+      {
+        "ids": ["explicit.stat_569299859"],
+        "label": "+#% to all maximum Resistances",
+        "weight": 75
+      },
+      {
+        "ids": ["explicit.stat_3376488707"],
+        "label": "#% maximum Player Resistances",
+        "weight": 75
+      },
+      {
+        "ids": ["explicit.stat_2582079000"],
+        "label": "# Charm Slot",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_1301765461"],
+        "label": "+#% to Maximum Chaos Resistance",
+        "weight": 25
+      },
+      {
+        "ids": ["explicit.stat_3676141501"],
+        "label": "+#% to Maximum Cold Resistance",
+        "weight": 25
+      },
+      {
+        "ids": ["explicit.stat_4095671657"],
+        "label": "+#% to Maximum Fire Resistance",
+        "weight": 25
+      },
+      {
+        "ids": ["explicit.stat_1011760251"],
+        "label": "+#% to Maximum Lightning Resistance",
+        "weight": 25
+      },
+      {
+        "ids": ["explicit.stat_480796730"],
+        "label": "+#% to maximum Block chance",
+        "weight": 12
+      },
+      {
+        "ids": ["explicit.stat_3771516363"],
+        "label": "#% additional Physical Damage Reduction",
+        "weight": 8
+      },
+      {
+        "ids": ["explicit.stat_836936635"],
+        "label": "Regenerate #% of maximum Life per second",
+        "weight": 6
+      },
+      {
+        "ids": ["explicit.stat_983749596"],
+        "label": "#% increased maximum Life",
+        "weight": 5
+      },
+      {
+        "ids": ["explicit.stat_2250533757"],
+        "label": "#% increased Movement Speed",
+        "weight": 2.5,
+        "slots": ["armour.boots", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_4147897060"],
+        "label": "#% increased Block chance",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_1702195217"],
+        "label": "+#% to Block chance",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_4015621042"],
+        "label": "#% increased Energy Shield",
+        "weight": 1.5
+      },
+      {
+        "ids": ["explicit.stat_2482852589"],
+        "label": "#% increased maximum Energy Shield",
+        "weight": 1.5
+      },
+      {
+        "ids": ["explicit.stat_2901986750"],
+        "label": "+#% to all Elemental Resistances",
+        "weight": 1.35
+      },
+      {
+        "ids": ["explicit.stat_2866361420"],
+        "label": "#% increased Armour",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_3321629045"],
+        "label": "#% increased Armour and Energy Shield",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_2451402625"],
+        "label": "#% increased Armour and Evasion",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_1999113824"],
+        "label": "#% increased Evasion and Energy Shield",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_2106365538"],
+        "label": "#% increased Evasion Rating",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_1444556985"],
+        "label": "#% of Damage taken Recouped as Life",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_4277795662"],
+        "label": "+#% to Cold and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_2915988346"],
+        "label": "+#% to Fire and Cold Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_3441501978"],
+        "label": "+#% to Fire and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_2923486259"],
+        "label": "+#% to Chaos Resistance",
+        "weight": 0.75
+      },
+      {
+        "ids": ["explicit.stat_4273473110"],
+        "label": "#% increased maximum Runic Ward",
+        "weight": 0.65
+      },
+      {
+        "ids": ["explicit.stat_3299347043"],
+        "label": "+# to maximum Life",
+        "weight": 0.6
+      },
+      {
+        "ids": ["explicit.stat_3040571529"],
+        "label": "#% increased Deflection Rating",
+        "weight": 0.6
+      },
+      {
+        "ids": ["explicit.stat_3033371881"],
+        "label": "Gain Deflection Rating equal to #% of Evasion Rating",
+        "weight": 0.6
+      },
+      {
+        "ids": ["explicit.stat_1782086450"],
+        "label": "#% faster start of Energy Shield Recharge",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_4220027924"],
+        "label": "+#% to Cold Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_3372524247"],
+        "label": "+#% to Fire Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1671376347"],
+        "label": "+#% to Lightning Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_3489782002"],
+        "label": "+# to maximum Energy Shield",
+        "weight": 0.4
+      },
+      {
+        "ids": ["explicit.stat_472520716"],
+        "label": "#% of Damage taken Recouped as Mana",
+        "weight": 0.4
+      },
+      {
+        "ids": ["explicit.stat_1379411836", "explicit.stat_2897413282"],
+        "label": "+# to all Attributes",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_2339757871"],
+        "label": "#% increased Energy Shield Recharge Rate",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_2392260628"],
+        "label": "#% increased Runic Ward Regeneration Rate",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_2300185227"],
+        "label": "+# to Dexterity and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_538848803"],
+        "label": "+# to Strength and Dexterity",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_1535626285"],
+        "label": "+# to Strength and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3325883026"],
+        "label": "# Life Regeneration per second",
+        "weight": 0.15
+      },
+      {
+        "ids": ["explicit.stat_3336230913", "explicit.stat_774059442"],
+        "label": "+# to maximum Runic Ward",
+        "weight": 0.15
+      },
+      {
+        "ids": ["explicit.stat_3261801346"],
+        "label": "+# to Dexterity",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_328541901"],
+        "label": "+# to Intelligence",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_4080418644"],
+        "label": "+# to Strength",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_809229260"],
+        "label": "+# to Armour",
+        "weight": 0.06
+      },
+      {
+        "ids": ["explicit.stat_2144192055"],
+        "label": "+# to Evasion Rating",
+        "weight": 0.06
+      },
+      {
+        "ids": ["explicit.stat_1050105434"],
+        "label": "+# to maximum Mana",
+        "weight": 0.06
+      }
+    ]
+  },
+  {
+    "id": "speed_crit",
+    "name": "Speed and crit",
+    "description": "Movement, attack and cast speed, and crit",
+    "icon": "speed_crit",
+    "autoSlots": [],
+    "autoKeywords": ["critical", "crit", "attack speed", "cast speed"],
+    "stats": [
+      {
+        "ids": ["explicit.stat_2582079000"],
+        "label": "# Charm Slot",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_1978899297"],
+        "label": "+#% to all Maximum Elemental Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_569299859"],
+        "label": "+#% to all maximum Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_3376488707"],
+        "label": "#% maximum Player Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_518292764"],
+        "label": "+#% to Critical Hit Chance",
+        "weight": 18,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_1301765461"],
+        "label": "+#% to Maximum Chaos Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_3676141501"],
+        "label": "+#% to Maximum Cold Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_4095671657"],
+        "label": "+#% to Maximum Fire Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_1011760251"],
+        "label": "+#% to Maximum Lightning Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_681332047"],
+        "label": "#% increased Attack Speed",
+        "weight": 5,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2891184298"],
+        "label": "#% increased Cast Speed",
+        "weight": 5,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_2250533757"],
+        "label": "#% increased Movement Speed",
+        "weight": 5,
+        "slots": ["armour.boots", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_2672805335"],
+        "label": "#% increased Attack and Cast Speed",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_983749596"],
+        "label": "#% increased maximum Life",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_970213192"],
+        "label": "#% increased Skill Speed",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_3556824919"],
+        "label": "#% increased Critical Damage Bonus",
+        "weight": 1.8
+      },
+      {
+        "ids": ["explicit.stat_3714003708"],
+        "label": "#% increased Critical Damage Bonus for Attack Damage",
+        "weight": 1.8,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_274716455"],
+        "label": "#% increased Critical Spell Damage Bonus",
+        "weight": 1.8
+      },
+      {
+        "ids": ["explicit.stat_2694482655"],
+        "label": "+#% to Critical Damage Bonus",
+        "weight": 1.8
+      },
+      {
+        "ids": ["explicit.stat_2901986750"],
+        "label": "+#% to all Elemental Resistances",
+        "weight": 1.35
+      },
+      {
+        "ids": ["explicit.stat_1004011302"],
+        "label": "#% increased Cooldown Recovery Rate",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_2154246560"],
+        "label": "#% increased Damage",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_587431675"],
+        "label": "#% increased Critical Hit Chance",
+        "weight": 0.9,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2194114101"],
+        "label": "#% increased Critical Hit Chance for Attacks",
+        "weight": 0.9,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_737908626"],
+        "label": "#% increased Critical Hit Chance for Spells",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_4277795662"],
+        "label": "+#% to Cold and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_2915988346"],
+        "label": "+#% to Fire and Cold Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_3441501978"],
+        "label": "+#% to Fire and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_4015621042"],
+        "label": "#% increased Energy Shield",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_2482852589"],
+        "label": "#% increased maximum Energy Shield",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_2923486259"],
+        "label": "+#% to Chaos Resistance",
+        "weight": 0.75
+      },
+      {
+        "ids": ["explicit.stat_4220027924"],
+        "label": "+#% to Cold Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_3372524247"],
+        "label": "+#% to Fire Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1671376347"],
+        "label": "+#% to Lightning Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1379411836", "explicit.stat_2897413282"],
+        "label": "+# to all Attributes",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_3299347043"],
+        "label": "+# to maximum Life",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_2300185227"],
+        "label": "+# to Dexterity and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3489782002"],
+        "label": "+# to maximum Energy Shield",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_538848803"],
+        "label": "+# to Strength and Dexterity",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_1535626285"],
+        "label": "+# to Strength and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3261801346"],
+        "label": "+# to Dexterity",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_328541901"],
+        "label": "+# to Intelligence",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_4080418644"],
+        "label": "+# to Strength",
+        "weight": 0.1
+      }
+    ]
+  },
+  {
+    "id": "rarity_balanced",
+    "name": "Rarity balanced",
+    "description": "Damage and defence with more weight on item rarity",
+    "icon": "rarity",
+    "autoSlots": [],
+    "autoKeywords": [],
+    "stats": [
+      {
+        "ids": ["explicit.stat_4283407333"],
+        "label": "+# to Level of all Skills",
+        "weight": 85
+      },
+      {
+        "ids": ["explicit.stat_2061237517"],
+        "label": "+# to Level of all Corrupted Spell Skill Gems",
+        "weight": 70,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory.amulet"]
+      },
+      {
+        "ids": ["explicit.stat_124131830"],
+        "label": "+# to Level of all Spell Skills",
+        "weight": 70,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory.amulet"]
+      },
+      {
+        "ids": ["explicit.stat_2582079000"],
+        "label": "# Charm Slot",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_1978899297"],
+        "label": "+#% to all Maximum Elemental Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_569299859"],
+        "label": "+#% to all maximum Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_3376488707"],
+        "label": "#% maximum Player Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_3035140377"],
+        "label": "+# to Level of all Attack Skills",
+        "weight": 35,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_1301765461"],
+        "label": "+#% to Maximum Chaos Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_3676141501"],
+        "label": "+#% to Maximum Cold Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_4095671657"],
+        "label": "+#% to Maximum Fire Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_1011760251"],
+        "label": "+#% to Maximum Lightning Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_480796730"],
+        "label": "+#% to maximum Block chance",
+        "weight": 12
+      },
+      {
+        "ids": ["explicit.stat_3771516363"],
+        "label": "#% additional Physical Damage Reduction",
+        "weight": 8
+      },
+      {
+        "ids": ["explicit.stat_836936635"],
+        "label": "Regenerate #% of maximum Life per second",
+        "weight": 6
+      },
+      {
+        "ids": ["explicit.stat_681332047"],
+        "label": "#% increased Attack Speed",
+        "weight": 4,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_3917489142"],
+        "label": "#% increased Rarity of Items found",
+        "weight": 4
+      },
+      {
+        "ids": ["explicit.stat_2891184298"],
+        "label": "#% increased Cast Speed",
+        "weight": 3.5,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_2250533757"],
+        "label": "#% increased Movement Speed",
+        "weight": 3.5,
+        "slots": ["armour.boots", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_2672805335"],
+        "label": "#% increased Attack and Cast Speed",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_983749596"],
+        "label": "#% increased maximum Life",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_970213192"],
+        "label": "#% increased Skill Speed",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_4147897060"],
+        "label": "#% increased Block chance",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_1702195217"],
+        "label": "+#% to Block chance",
+        "weight": 2
+      },
+      {
+        "ids": ["explicit.stat_2901986750"],
+        "label": "+#% to all Elemental Resistances",
+        "weight": 1.35
+      },
+      {
+        "ids": ["explicit.stat_387439868"],
+        "label": "#% increased Elemental Damage with Attacks",
+        "weight": 1.2,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2843214518"],
+        "label": "#% increased Attack Damage",
+        "weight": 1.1,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_3556824919"],
+        "label": "#% increased Critical Damage Bonus",
+        "weight": 1.1
+      },
+      {
+        "ids": ["explicit.stat_2694482655"],
+        "label": "+#% to Critical Damage Bonus",
+        "weight": 1.1
+      },
+      {
+        "ids": ["explicit.stat_2154246560"],
+        "label": "#% increased Damage",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_2974417149"],
+        "label": "#% increased Spell Damage",
+        "weight": 1,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_1444556985"],
+        "label": "#% of Damage taken Recouped as Life",
+        "weight": 1
+      },
+      {
+        "ids": ["explicit.stat_4277795662"],
+        "label": "+#% to Cold and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_2915988346"],
+        "label": "+#% to Fire and Cold Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_3441501978"],
+        "label": "+#% to Fire and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_4015621042"],
+        "label": "#% increased Energy Shield",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_2482852589"],
+        "label": "#% increased maximum Energy Shield",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_2923486259"],
+        "label": "+#% to Chaos Resistance",
+        "weight": 0.75
+      },
+      {
+        "ids": ["explicit.stat_4273473110"],
+        "label": "#% increased maximum Runic Ward",
+        "weight": 0.65
+      },
+      {
+        "ids": ["explicit.stat_3040571529"],
+        "label": "#% increased Deflection Rating",
+        "weight": 0.6
+      },
+      {
+        "ids": ["explicit.stat_3033371881"],
+        "label": "Gain Deflection Rating equal to #% of Evasion Rating",
+        "weight": 0.6
+      },
+      {
+        "ids": ["explicit.stat_2866361420"],
+        "label": "#% increased Armour",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_3321629045"],
+        "label": "#% increased Armour and Energy Shield",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_2451402625"],
+        "label": "#% increased Armour and Evasion",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_587431675"],
+        "label": "#% increased Critical Hit Chance",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_1999113824"],
+        "label": "#% increased Evasion and Energy Shield",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_2106365538"],
+        "label": "#% increased Evasion Rating",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_1782086450"],
+        "label": "#% faster start of Energy Shield Recharge",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_4220027924"],
+        "label": "+#% to Cold Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_3372524247"],
+        "label": "+#% to Fire Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1671376347"],
+        "label": "+#% to Lightning Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1379411836", "explicit.stat_2897413282"],
+        "label": "+# to all Attributes",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_2339757871"],
+        "label": "#% increased Energy Shield Recharge Rate",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_2392260628"],
+        "label": "#% increased Runic Ward Regeneration Rate",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_3299347043"],
+        "label": "+# to maximum Life",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_789117908"],
+        "label": "#% increased Mana Regeneration Rate",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_2300185227"],
+        "label": "+# to Dexterity and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3489782002"],
+        "label": "+# to maximum Energy Shield",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_538848803"],
+        "label": "+# to Strength and Dexterity",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_1535626285"],
+        "label": "+# to Strength and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3325883026"],
+        "label": "# Life Regeneration per second",
+        "weight": 0.15
+      },
+      {
+        "ids": ["explicit.stat_3336230913", "explicit.stat_774059442"],
+        "label": "+# to maximum Runic Ward",
+        "weight": 0.15
+      },
+      {
+        "ids": ["explicit.stat_3261801346"],
+        "label": "+# to Dexterity",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_328541901"],
+        "label": "+# to Intelligence",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_4080418644"],
+        "label": "+# to Strength",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_1050105434"],
+        "label": "+# to maximum Mana",
+        "weight": 0.06
+      },
+      {
+        "ids": ["explicit.stat_809229260"],
+        "label": "+# to Armour",
+        "weight": 0.025
+      },
+      {
+        "ids": ["explicit.stat_2144192055"],
+        "label": "+# to Evasion Rating",
+        "weight": 0.025
+      }
+    ]
+  },
+  {
+    "id": "rarity",
+    "name": "Rarity focused",
+    "description": "Item rarity first, then movement and survival",
+    "icon": "rarity",
+    "autoSlots": [],
+    "autoKeywords": ["rarity of items found", "quantity of items found"],
+    "stats": [
+      {
+        "ids": ["explicit.stat_2582079000"],
+        "label": "# Charm Slot",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_1978899297"],
+        "label": "+#% to all Maximum Elemental Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_569299859"],
+        "label": "+#% to all maximum Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_3376488707"],
+        "label": "#% maximum Player Resistances",
+        "weight": 45
+      },
+      {
+        "ids": ["explicit.stat_1301765461"],
+        "label": "+#% to Maximum Chaos Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_3676141501"],
+        "label": "+#% to Maximum Cold Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_4095671657"],
+        "label": "+#% to Maximum Fire Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_1011760251"],
+        "label": "+#% to Maximum Lightning Resistance",
+        "weight": 14
+      },
+      {
+        "ids": ["explicit.stat_3917489142"],
+        "label": "#% increased Rarity of Items found",
+        "weight": 6
+      },
+      {
+        "ids": ["explicit.stat_2250533757"],
+        "label": "#% increased Movement Speed",
+        "weight": 4,
+        "slots": ["armour.boots", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_983749596"],
+        "label": "#% increased maximum Life",
+        "weight": 3
+      },
+      {
+        "ids": ["explicit.stat_2901986750"],
+        "label": "+#% to all Elemental Resistances",
+        "weight": 1.35
+      },
+      {
+        "ids": ["explicit.stat_681332047"],
+        "label": "#% increased Attack Speed",
+        "weight": 1,
+        "slots": [
+          "weapon.bow",
+          "weapon.crossbow",
+          "weapon.warstaff",
+          "weapon.spear",
+          "weapon.oneaxe",
+          "weapon.twoaxe",
+          "weapon.onemace",
+          "weapon.twomace",
+          "weapon.onesword",
+          "weapon.twosword",
+          "weapon.flail",
+          "weapon.claw",
+          "weapon.dagger",
+          "weapon.talisman",
+          "armour.quiver",
+          "armour.gloves",
+          "accessory",
+          "jewel"
+        ]
+      },
+      {
+        "ids": ["explicit.stat_2891184298"],
+        "label": "#% increased Cast Speed",
+        "weight": 1,
+        "slots": ["weapon.wand", "weapon.staff", "weapon.runedagger", "armour.focus", "accessory", "jewel"]
+      },
+      {
+        "ids": ["explicit.stat_4277795662"],
+        "label": "+#% to Cold and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_2915988346"],
+        "label": "+#% to Fire and Cold Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_3441501978"],
+        "label": "+#% to Fire and Lightning Resistances",
+        "weight": 0.9
+      },
+      {
+        "ids": ["explicit.stat_4015621042"],
+        "label": "#% increased Energy Shield",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_2482852589"],
+        "label": "#% increased maximum Energy Shield",
+        "weight": 0.8
+      },
+      {
+        "ids": ["explicit.stat_2923486259"],
+        "label": "+#% to Chaos Resistance",
+        "weight": 0.75
+      },
+      {
+        "ids": ["explicit.stat_3175163625"],
+        "label": "#% increased Quantity of Gold Dropped by Slain Enemies",
+        "weight": 0.5
+      },
+      {
+        "ids": ["explicit.stat_4220027924"],
+        "label": "+#% to Cold Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_3372524247"],
+        "label": "+#% to Fire Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1671376347"],
+        "label": "+#% to Lightning Resistance",
+        "weight": 0.45
+      },
+      {
+        "ids": ["explicit.stat_1379411836", "explicit.stat_2897413282"],
+        "label": "+# to all Attributes",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_2154246560"],
+        "label": "#% increased Damage",
+        "weight": 0.3
+      },
+      {
+        "ids": ["explicit.stat_3299347043"],
+        "label": "+# to maximum Life",
+        "weight": 0.25
+      },
+      {
+        "ids": ["explicit.stat_2300185227"],
+        "label": "+# to Dexterity and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3489782002"],
+        "label": "+# to maximum Energy Shield",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_538848803"],
+        "label": "+# to Strength and Dexterity",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_1535626285"],
+        "label": "+# to Strength and Intelligence",
+        "weight": 0.2
+      },
+      {
+        "ids": ["explicit.stat_3261801346"],
+        "label": "+# to Dexterity",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_328541901"],
+        "label": "+# to Intelligence",
+        "weight": 0.1
+      },
+      {
+        "ids": ["explicit.stat_4080418644"],
+        "label": "+# to Strength",
+        "weight": 0.1
+      }
+    ]
+  }
+]

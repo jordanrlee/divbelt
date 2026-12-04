@@ -1,0 +1,13 @@
+Item Class: Jewels
+Rarity: Unique
+Megalomaniac
+Diamond
+--------
+Item Level: 84
+--------
+Allocates Precise Point
+Allocates Resolute Technique
+--------
+"The world is mine to remake."
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.

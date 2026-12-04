@@ -1,0 +1,28 @@
+{
+  "name": "@divbelt/plugin-build-import",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./main": "./src/main/index.ts",
+    "./ui": "./src/ui/index.tsx"
+  },
+  "dependencies": {
+    "@divbelt/build": "workspace:*",
+    "@divbelt/characters": "workspace:*",
+    "@divbelt/core": "workspace:*",
+    "@divbelt/item-parser": "workspace:*",
+    "@divbelt/net": "workspace:*",
+    "@divbelt/plugin-api": "workspace:*",
+    "@divbelt/storage": "workspace:*",
+    "@divbelt/tree": "workspace:*",
+    "@divbelt/ui": "workspace:*"
+  },
+  "devDependencies": {
+    "@mui/icons-material": "9.6.0",
+    "@mui/material": "9.6.0",
+    "@types/react": "19.3.3",
+    "react": "19.3.1",
+    "@testing-library/react": "16.3.3"
+  }
+}

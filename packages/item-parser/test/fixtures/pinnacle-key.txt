@@ -1,0 +1,7 @@
+Item Class: Pinnacle Keys
+Rarity: Normal
+Ancient Crisis Fragment
+--------
+Stack Size: 2/10
+--------
+Can be used in a Map Device to access a Pinnacle encounter.

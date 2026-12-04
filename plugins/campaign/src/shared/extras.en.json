@@ -1,0 +1,547 @@
+{
+  "schema": 1,
+  "language": "en",
+  "gameVersion": "0.5",
+  "extras": [
+    {
+      "id": "a1-beira",
+      "zone": "G1_2",
+      "kind": "resistance",
+      "reward": "+10% Cold Resistance",
+      "how": "Kill Beira of the Rotten Pack and use the Head of the Winter Wolf.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_1"]
+    },
+    {
+      "id": "a1-campsite",
+      "zone": "G1_2",
+      "kind": "secret",
+      "reward": "Uncut Skill Gem",
+      "how": "Open the abandoned stash at the Mysterious Campsite, across the zone from Mud Burrow.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_1"]
+    },
+    {
+      "id": "a1-devourer",
+      "zone": "G1_3",
+      "kind": "gem",
+      "reward": "Uncut Support Gem and 100 Gold",
+      "how": "Kill The Devourer for the quest Treacherous Ground.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a1-areagne",
+      "zone": "G1_4",
+      "kind": "gem",
+      "reward": "Uncut Support Gem, and a Life and a Mana Flask",
+      "how": "Kill Areagne, Forgotten Witch at her hut. Her cauldron holds the flasks and opens without the fight.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_1"]
+    },
+    {
+      "id": "a1-crowbell",
+      "zone": "G1_11",
+      "kind": "points",
+      "reward": "2 passive skill points and 2 weapon set points",
+      "how": "Kill The Crowbell, an optional boss.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_1", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a1-king-in-the-mists",
+      "zone": "G1_12",
+      "kind": "spirit",
+      "reward": "+30 Spirit and an Uncut Spirit Gem",
+      "how": "Cleanse the three Ritual Altars, then start the large altar at the top to call The King in the Mists. Use the Gembloom Skull.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_1", "https://poe2db.tw/us/Gembloom_Skull"]
+    },
+    {
+      "id": "a1-ominous-altars",
+      "zone": "G1_12",
+      "kind": "loot",
+      "reward": "A Ruby, Sapphire or Topaz Charm",
+      "how": "After The King in the Mists, speak to Finn in town and pick one.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_1", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a1-lost-lute",
+      "zone": "G1_13_1",
+      "kind": "points",
+      "reward": "2 passive skill points, 2 weapon set points and 2 respec points",
+      "how": "Take Una's Lute from Una's Hut and give it to Una in town.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Quest", "https://poe2db.tw/us/Act_1"]
+    },
+    {
+      "id": "a1-smithing-tools",
+      "zone": "G1_13_2",
+      "kind": "unlock",
+      "reward": "The Salvage Bench",
+      "how": "Find the Smithing Tools in Renly's Workshop and bring them to Renly.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_1"]
+    },
+    {
+      "id": "a1-candlemass",
+      "zone": "G1_15",
+      "kind": "life",
+      "reward": "+20 maximum Life",
+      "how": "Kill Candlemass, the Living Rite on the first floor and use Candlemass' Essence.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_1"]
+    },
+    {
+      "id": "a2-balbala",
+      "zone": "G2_2",
+      "kind": "ascendancy",
+      "reward": "Balbala's Barya, the key to the Trial of the Sekhemas",
+      "how": "Kill Balbala, the Traitor. The fight is hard at this level; it can wait.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_2", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a2-lim",
+      "zone": "G2_3",
+      "kind": "gem",
+      "reward": "Uncut Skill Gem",
+      "how": "Kill L'im the Impaler, an optional boss.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_2"]
+    },
+    {
+      "id": "a2-kabala",
+      "zone": "G2_4_1",
+      "kind": "points",
+      "reward": "2 passive skill points and 2 weapon set points",
+      "how": "Kill Kabala, Constrictor Queen, an optional boss.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_2", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a2-kabala-relic",
+      "zone": "G2_4_2",
+      "kind": "buff",
+      "reward": "Kabala Clan Relic for the charm altar",
+      "how": "Find the Kabala Clan Relic here or in Buried Shrines. It goes to the altar in Valley of the Titans.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_2"]
+    },
+    {
+      "id": "a2-elemental-shrine",
+      "zone": "G2_4_3",
+      "kind": "loot",
+      "reward": "A Ruby, Sapphire or Topaz Ring",
+      "how": "Find the Elemental Shrine before Azarian and pick one of the three offerings.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_2"]
+    },
+    {
+      "id": "a2-sun-relic",
+      "zone": "G2_5_2",
+      "kind": "buff",
+      "reward": "Sun Clan Relic for the charm altar",
+      "how": "Find the Sun Clan Relic while you hunt Iktab and Ekbab. It goes to the altar in Valley of the Titans.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_2"]
+    },
+    {
+      "id": "a2-medallion",
+      "zone": "G2_6",
+      "kind": "buff",
+      "reward": "+1 Charm Slot, with 30% increased Charm Charges gained or Charm Effect Duration",
+      "how": "Put both clan relics in the altar near the waypoint. You can change the choice at the altar later.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_2", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a2-sekhemas",
+      "zone": "G2_13",
+      "kind": "ascendancy",
+      "reward": "Your first Ascendancy",
+      "how": "Take Balbala's Barya into the Trial of the Sekhemas. The Trial of Chaos in Act 3 is the other way.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_2", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a2-final-letter",
+      "zone": "G2_8",
+      "kind": "points",
+      "reward": "2 passive skill points, 2 weapon set points and 2 respec points",
+      "how": "Find the Fallen Dekhara, take the Final Letter and give it to Shambrin.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Quest", "https://poe2db.tw/us/Act_2"]
+    },
+    {
+      "id": "a2-garukhan",
+      "zone": "G2_9_2",
+      "kind": "resistance",
+      "reward": "+10% Lightning Resistance",
+      "how": "Use the Sisters of Garukhan shrine before you leave the zone.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_2"]
+    },
+    {
+      "id": "a3-rootdredge",
+      "zone": "G3_1",
+      "kind": "gem",
+      "reward": "Uncut Skill Gem",
+      "how": "Kill Rootdredge, an optional boss.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_3"]
+    },
+    {
+      "id": "a3-orok-campfire",
+      "zone": "G3_1",
+      "kind": "secret",
+      "reward": "Lesser Jeweller's Orb",
+      "how": "Find the Orok Campfire and open the basket.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_3", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a3-hanging-tree",
+      "zone": "G3_1",
+      "kind": "secret",
+      "reward": "Magic rings",
+      "how": "Find the Hanging Tree.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_3"]
+    },
+    {
+      "id": "a3-silverfist",
+      "zone": "G3_3",
+      "kind": "points",
+      "reward": "2 passive skill points and 2 weapon set points",
+      "how": "Kill Mighty Silverfist, an optional boss.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_3", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a3-venom-draught",
+      "zone": "G3_4",
+      "kind": "buff",
+      "reward": "25% Stun Threshold, 30% Elemental Ailment Threshold or 25% Mana Regeneration Rate",
+      "how": "Bring the Corpse-snake Venom to Servi. The choice is permanent. An Artificer's Orb comes with it.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_3", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a3-blackjaw",
+      "zone": "G3_6_1",
+      "kind": "resistance",
+      "reward": "+10% Fire Resistance",
+      "how": "Use Small Soul Cores to reach Blackjaw, the Remnant, then use The Flame Core.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_3"]
+    },
+    {
+      "id": "a3-trial-of-chaos",
+      "zone": "G3_10_Airlock",
+      "kind": "ascendancy",
+      "reward": "An Ascendancy",
+      "how": "Kill Xyclucian in Chimeral Wetlands for the Chimeral Inscribed Ultimatum, then take it into the Trial of Chaos.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_3", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a3-ignagduk",
+      "zone": "G3_7",
+      "kind": "spirit",
+      "reward": "+30 Spirit and an Uncut Spirit Gem",
+      "how": "Kill Ignagduk, the Bog Witch and use the Gemrot Skull. The Flameskin Ritual effigies help against her fire.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_3", "https://poe2db.tw/us/Gemrot_Skull"]
+    },
+    {
+      "id": "a3-ghastly-spear",
+      "zone": "G3_7",
+      "kind": "loot",
+      "reward": "A Thawing, Staunching, Antidote, Dousing or Grounding Charm",
+      "how": "Give Ignagduk's Ghastly Spear to Servi and pick one.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_3", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a3-mektul",
+      "zone": "G3_9",
+      "kind": "gem",
+      "reward": "Uncut Skill Gem, Artificer's Orb, 1000 Gold and the Reforging Bench",
+      "how": "Kill Mektul, the Forgemaster and speak to Oswald in town.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Quest", "https://poe2db.tw/us/Act_3"]
+    },
+    {
+      "id": "a3-cauldron",
+      "zone": "G3_11",
+      "kind": "secret",
+      "reward": "A Life Flask and a Mana Flask",
+      "how": "Put the red, green and blue mushrooms in the Cauldron Keeper's cauldron.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_3"]
+    },
+    {
+      "id": "a3-sacrificial-heart",
+      "zone": "G3_16",
+      "kind": "points",
+      "reward": "2 passive skill points and 2 weapon set points",
+      "how": "A Vaal Goliath drops the Sacrificial Heart. Stab it on the Sacrificial Dais with the Sacrificial Dagger.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_3", "https://poe2db.tw/us/Weapon_Set_Passive_Skill_Points"]
+    },
+    {
+      "id": "a4-map-pieces",
+      "zone": "G4_town",
+      "kind": "unlock",
+      "reward": "Plunder's Point and the Expedition",
+      "how": "Bring the four Torn Map Pieces from Isle of Kin, Kedge Bay, Whakapanu Island and Shrike Island to Kingsmarch.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-siege-of-oriath",
+      "zone": "G4_town",
+      "kind": "points",
+      "reward": "2 passive skill points and 2 weapon set points",
+      "how": "Speak to the Hooded One in Kingsmarch for the Book of Specialisation.",
+      "optional": false,
+      "sources": ["https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a4-blind-beast",
+      "zone": "G4_1_1",
+      "kind": "loot",
+      "reward": "A Greater Rune of your choice",
+      "how": "Kill The Blind Beast for a Blank Greater Rune and take it to Dannig.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a4-beast-pen",
+      "zone": "G4_1_1",
+      "kind": "gem",
+      "reward": "Uncut Support Gem",
+      "how": "Kill the rare beast in the Beast Pen.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-fossilised-formation",
+      "zone": "G4_1_1",
+      "kind": "secret",
+      "reward": "Lesser Jeweller's Orb",
+      "how": "Find the Fossilised Formation.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-map-kin",
+      "zone": "G4_1_1",
+      "kind": "unlock",
+      "reward": "A Torn Map Piece for Plunder's Point",
+      "how": "Loot the Flayed Sailor on the shore.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-volcanic-nest",
+      "zone": "G4_1_2",
+      "kind": "secret",
+      "reward": "Two magic or rare rings",
+      "how": "Find the Volcanic Nest and kill its two rare Volcanic Golems.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-map-kedge",
+      "zone": "G4_2_1",
+      "kind": "unlock",
+      "reward": "A Torn Map Piece for Plunder's Point",
+      "how": "Open the Dead Man's Chest.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-abandoned-ship",
+      "zone": "G4_2_1",
+      "kind": "secret",
+      "reward": "Lesser Jeweller's Orb",
+      "how": "Open the chest in the Abandoned Ship.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-omniphobia",
+      "zone": "G4_2_2",
+      "kind": "points",
+      "reward": "2 passive skill points, 2 weapon set points and an Uncut Skill Gem",
+      "how": "Kill Omniphobia, Fear Manifest, then speak to Tujen in town.",
+      "optional": false,
+      "sources": ["https://poe2db.tw/us/Act_4", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a4-great-white-one",
+      "zone": "G4_3_1",
+      "kind": "buff",
+      "reward": "Kaom's Lesson: 30% increased Global Armour, Evasion and Energy Shield, or Rakiata's Lesson",
+      "how": "Kill the Great White One at the Shark Pit and give the Shark Fin to Kaimana.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a4-crabshell-cavern",
+      "zone": "G4_3_1",
+      "kind": "gem",
+      "reward": "Uncut Support Gem",
+      "how": "Kill the rare crab in Crabshell Cavern.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-map-whakapanu",
+      "zone": "G4_3_1",
+      "kind": "unlock",
+      "reward": "A Torn Map Piece for Plunder's Point",
+      "how": "Loot the Petrified Pirate.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-beckoning-clam",
+      "zone": "G4_3_2",
+      "kind": "loot",
+      "reward": "A rare Pearlescent Amulet",
+      "how": "Open the Beckoning Clam, beat the ambush and give the Humming Pearl to Rog.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-silent-hall",
+      "zone": "G4_4_1",
+      "kind": "life",
+      "reward": "5% increased maximum Mana",
+      "how": "Find the Silent Hall behind a checkpoint near the end of the zone and pay your respects.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-tattoos",
+      "zone": "G4_4_2",
+      "kind": "buff",
+      "reward": "Per test: +5 to an attribute or +5% to a resistance",
+      "how": "Complete the tests of Tawhoa, Tasalio and Ngamahu and use the tattoos. Each choice is permanent.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a4-hinekora",
+      "zone": "G4_4_3",
+      "kind": "points",
+      "reward": "2 passive skill points and 2 weapon set points",
+      "how": "Beat Yama The White in Halls of the Dead, then speak to Navali at the top of the trial.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "a4-goddess-of-justice",
+      "zone": "G4_5_1",
+      "kind": "buff",
+      "reward": "30% increased Life or Mana Recovery from Flasks",
+      "how": "Open The Chapel with the Chapel Key and use the Goddess of Justice. You can change the choice later.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-armoury",
+      "zone": "G4_5_1",
+      "kind": "secret",
+      "reward": "A locked room of gear",
+      "how": "Pull the lever next to The Armoury.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-map-shrike",
+      "zone": "G4_7",
+      "kind": "unlock",
+      "reward": "A Torn Map Piece for Plunder's Point",
+      "how": "Search the Corpse Nest.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-golden-bells",
+      "zone": "G4_8b",
+      "kind": "loot",
+      "reward": "3 Regal Orbs and 3 Exalted Orbs",
+      "how": "Ring the Morning Bell in the Town Square and the Evening Bell at the Cliffside.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "a4-meeting-house",
+      "zone": "G4_11_2",
+      "kind": "secret",
+      "reward": "A room of loot chests",
+      "how": "Find the Meeting House before you fight Tavakai.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Act_4"]
+    },
+    {
+      "id": "i1-oswin",
+      "zone": "P1_5",
+      "kind": "points",
+      "reward": "2 passive skill points and 2 weapon set points",
+      "how": "Kill Oswin, the Dread Warden and read the Warden's Ledger.",
+      "optional": false,
+      "sources": ["https://poe2db.tw/us/Interlude", "https://poe2db.tw/us/Weapon_Set_Passive_Skill_Points"]
+    },
+    {
+      "id": "i2-akthi-anundr",
+      "zone": "P2_1",
+      "kind": "points",
+      "reward": "2 passive skill points and 2 weapon set points",
+      "how": "Kill Akthi and Anundr for the quest Clearing the Way.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Interlude", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "i2-molten-shrine",
+      "zone": "P2_1",
+      "kind": "life",
+      "reward": "5% increased maximum Life",
+      "how": "Find the Molten Shrine and use Molten One's Gift.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Interlude", "https://poe2db.tw/us/Quest"]
+    },
+    {
+      "id": "i2-seven-pillars",
+      "zone": "P2_6",
+      "kind": "buff",
+      "reward": "One boon, such as +5% to all Elemental Resistances or +5 to all Attributes",
+      "how": "Pick one of the Seven Pillars.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Interlude"]
+    },
+    {
+      "id": "i3-lythara",
+      "zone": "P3_2",
+      "kind": "spirit",
+      "reward": "+40 Spirit",
+      "how": "Kill Lythara, the Wayward Spear and use the Gemcrust Skull.",
+      "optional": false,
+      "sources": ["https://poe2db.tw/us/Quest", "https://poe2db.tw/us/Gemcrust_Skull"]
+    },
+    {
+      "id": "i3-yeti",
+      "zone": "P3_4",
+      "kind": "points",
+      "reward": "2 passive skill points and 2 weapon set points",
+      "how": "Kill The Abominable Yeti for the quest Howling Winds.",
+      "optional": true,
+      "sources": ["https://poe2db.tw/us/Interlude", "https://poe2db.tw/us/Quest"]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": { "lib": ["ES2023"], "types": ["node"] },
+  "include": [
+    "packages/*/src/**/*.ts",
+    "packages/*/test/**/*.ts",
+    "plugins/*/test/**/*.ts",
+    "apps/desktop/test/**/*.ts",
+    "plugins/*/src/main/**/*.ts",
+    "plugins/*/src/shared/**/*.ts",
+    "apps/desktop/src/main/**/*.ts",
+    "apps/desktop/src/preload/**/*.ts",
+    "apps/desktop/src/shared/**/*.ts",
+    "apps/desktop/*.config.ts",
+    "apps/desktop/harness/**/*.ts",
+    "e2e/**/*.ts",
+    "vitest.config.ts",
+    "vitest.setup.ts",
+    "playwright.config.ts"
+  ],
+  "exclude": ["**/*.tsx", "**/ui/**", "packages/ui/**", "packages/icons/**"]
+}

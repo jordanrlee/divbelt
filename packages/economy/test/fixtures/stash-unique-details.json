@@ -1,0 +1,964 @@
+{
+  "core": {
+    "rates": {
+      "exalted": 415.6,
+      "chaos": 13.17
+    },
+    "primary": "divine"
+  },
+  "lines": [
+    {
+      "id": 688,
+      "itemId": "Sine Aequo Runemastered Grand Manchettes",
+      "detailsId": "sine-aequo-runemastered-grand-manchettes",
+      "name": "Sine Aequo",
+      "baseType": "Runemastered Grand Manchettes",
+      "flavourText": "The greatest warrior of his era fought with honour.",
+      "levelRequired": 65,
+      "category": "Gloves",
+      "primaryValue": 8.8,
+      "listingCount": 5,
+      "corrupted": false,
+      "explicitModifiers": [
+        {
+          "text": "(10-15)% increased [SkillSpeed|Skill Speed]",
+          "optional": false,
+          "statIds": ["skill_speed_+%"]
+        },
+        {
+          "text": "(153-200)% increased [Armour|Armour], [Evasion|Evasion] and [EnergyShield|Energy Shield]",
+          "optional": false,
+          "statIds": ["local_armour_and_evasion_and_energy_shield_+%"]
+        },
+        {
+          "text": "[Immobilised|Immobilise] enemies at 50% buildup instead of 100%",
+          "optional": false,
+          "statIds": ["crowd_control_effects_are_triggered_at_%_poise_threshold_instead"]
+        },
+        {
+          "text": "(30-50)% increased Damage against [Immobilised] Enemies",
+          "optional": false,
+          "statIds": ["damage_+%_vs_immobilised_enemies"]
+        }
+      ],
+      "propertyModifiers": [
+        {
+          "text": "[Armour]: (76-95)",
+          "optional": false
+        },
+        {
+          "text": "[Evasion|Evasion Rating]: (68-86)",
+          "optional": false
+        },
+        {
+          "text": "[EnergyShield|Energy Shield]: (20-25)",
+          "optional": false
+        },
+        {
+          "text": "[Ward|Runic Ward]: 70",
+          "optional": false
+        }
+      ],
+      "requirementModifiers": [
+        {
+          "text": "Level: 65",
+          "optional": false
+        },
+        {
+          "text": "[Strength|Str]: 32",
+          "optional": false
+        },
+        {
+          "text": "[Dexterity|Dex]: 32",
+          "optional": false
+        },
+        {
+          "text": "[Intelligence|Int]: 32",
+          "optional": false
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 111,
+      "itemId": "Svalinn Crucible Tower Shield",
+      "detailsId": "svalinn-crucible-tower-shield",
+      "name": "Svalinn",
+      "baseType": "Crucible Tower Shield",
+      "flavourText": "The priests found the Great Shield the night it fell to Middengard,\r\nbut it was the smiths who delved into the secrets it held.",
+      "levelRequired": 72,
+      "category": "[Shield]",
+      "primaryValue": 1.92,
+      "listingCount": 569,
+      "corrupted": false,
+      "explicitModifiers": [
+        {
+          "text": "+(50-100) to maximum [Ward|Runic Ward]",
+          "optional": false,
+          "statIds": ["local_ward"]
+        },
+        {
+          "text": "(200-300)% increased [Armour|Armour]",
+          "optional": false,
+          "statIds": ["local_physical_damage_reduction_rating_+%"]
+        },
+        {
+          "text": "Chance to [Block] [Hit|Damage] is [Lucky]",
+          "optional": false,
+          "statIds": ["base_block_chance_luck"]
+        },
+        {
+          "text": "You take (1-20)% of damage from [Block|Blocked] [Hit|Hits]",
+          "optional": true,
+          "statIds": ["base_block_%_damage_taken"]
+        }
+      ],
+      "propertyModifiers": [
+        {
+          "text": "[Block] chance: (26-29)%",
+          "optional": false
+        },
+        {
+          "text": "[Armour]: (435-580)",
+          "optional": false
+        },
+        {
+          "text": "[Ward|Runic Ward]: (50-119)",
+          "optional": false
+        }
+      ],
+      "requirementModifiers": [
+        {
+          "text": "Level: 60",
+          "optional": false
+        },
+        {
+          "text": "[Strength|Str]: 64",
+          "optional": false
+        }
+      ],
+      "grantedSkillModifiers": [
+        {
+          "text": "Level (14-19) Cast on Block",
+          "optional": false
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 145,
+      "itemId": "Sine Aequo Grand Manchettes",
+      "detailsId": "sine-aequo-grand-manchettes",
+      "name": "Sine Aequo",
+      "baseType": "Grand Manchettes",
+      "flavourText": "The greatest warrior of his era fought with honour.",
+      "levelRequired": 65,
+      "category": "Gloves",
+      "primaryValue": 1,
+      "listingCount": 355,
+      "corrupted": false,
+      "explicitModifiers": [
+        {
+          "text": "(10-15)% increased [SkillSpeed|Skill Speed]",
+          "optional": false,
+          "statIds": ["skill_speed_+%"]
+        },
+        {
+          "text": "(150-200)% increased [Armour|Armour], [Evasion|Evasion] and [EnergyShield|Energy Shield]",
+          "optional": false,
+          "statIds": ["local_armour_and_evasion_and_energy_shield_+%"]
+        },
+        {
+          "text": "[Immobilised|Immobilise] enemies at 50% buildup instead of 100%",
+          "optional": false,
+          "statIds": ["crowd_control_effects_are_triggered_at_%_poise_threshold_instead"]
+        },
+        {
+          "text": "(30-49)% increased Damage against [Immobilised] Enemies",
+          "optional": false,
+          "statIds": ["damage_+%_vs_immobilised_enemies"]
+        }
+      ],
+      "propertyModifiers": [
+        {
+          "text": "[Armour]: (150-180)",
+          "optional": false
+        },
+        {
+          "text": "[Evasion|Evasion Rating]: (135-162)",
+          "optional": false
+        },
+        {
+          "text": "[EnergyShield|Energy Shield]: (42-51)",
+          "optional": false
+        }
+      ],
+      "requirementModifiers": [
+        {
+          "text": "Level: 65",
+          "optional": false
+        },
+        {
+          "text": "[Strength|Str]: 32",
+          "optional": false
+        },
+        {
+          "text": "[Dexterity|Dex]: 32",
+          "optional": false
+        },
+        {
+          "text": "[Intelligence|Int]: 32",
+          "optional": false
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 685,
+      "itemId": "Svalinn Runemastered Crucible Tower Shield",
+      "detailsId": "svalinn-runemastered-crucible-tower-shield",
+      "name": "Svalinn",
+      "baseType": "Runemastered Crucible Tower Shield",
+      "flavourText": "The priests found the Great Shield the night it fell to Middengard,\r\nbut it was the smiths who delved into the secrets it held.",
+      "levelRequired": 78,
+      "category": "[Shield]",
+      "primaryValue": 1,
+      "listingCount": 613,
+      "corrupted": false,
+      "implicitModifiers": [
+        {
+          "text": "Recover (15-25) [Ward|Runic Ward] when you [Block]",
+          "optional": true,
+          "statIds": ["recover_X_ward_on_block"]
+        },
+        {
+          "text": "(15-25)% of Damage is taken from Mana before Life",
+          "optional": true,
+          "statIds": ["base_damage_removed_from_mana_before_life_%"]
+        }
+      ],
+      "explicitModifiers": [
+        {
+          "text": "+(50-100) to maximum [Ward|Runic Ward]",
+          "optional": false,
+          "statIds": ["local_ward"]
+        },
+        {
+          "text": "(200-300)% increased [Armour|Armour]",
+          "optional": false,
+          "statIds": ["local_physical_damage_reduction_rating_+%"]
+        },
+        {
+          "text": "Chance to [Block] [Hit|Damage] is [Lucky]",
+          "optional": false,
+          "statIds": ["base_block_chance_luck"]
+        },
+        {
+          "text": "You take (1-20)% of damage from [Block|Blocked] [Hit|Hits]",
+          "optional": true,
+          "statIds": ["base_block_%_damage_taken"]
+        }
+      ],
+      "propertyModifiers": [
+        {
+          "text": "[Block] chance: (26-29)%",
+          "optional": false
+        },
+        {
+          "text": "[Evasion|Evasion Rating]: 148",
+          "optional": true
+        },
+        {
+          "text": "[Ward|Runic Ward]: (85-308)",
+          "optional": false
+        },
+        {
+          "text": "[Armour]: (300-643)",
+          "optional": true
+        }
+      ],
+      "requirementModifiers": [
+        {
+          "text": "Level: 65",
+          "optional": false
+        },
+        {
+          "text": "[Strength|Str]: (54-91)",
+          "optional": true
+        },
+        {
+          "text": "[Dexterity|Dex]: 91",
+          "optional": true
+        },
+        {
+          "text": "[Intelligence|Int]: 36",
+          "optional": true
+        }
+      ],
+      "grantedSkillModifiers": [
+        {
+          "text": "Level (14-20) Cast on Block",
+          "optional": false
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 213,
+      "itemId": "Bramblejack Rusted Cuirass",
+      "detailsId": "bramblejack-rusted-cuirass",
+      "name": "Bramblejack",
+      "baseType": "Rusted Cuirass",
+      "flavourText": "It is safer to be feared than to be loved.",
+      "levelRequired": 0,
+      "category": "Body Armour",
+      "primaryValue": 0.00524,
+      "listingCount": 2126,
+      "corrupted": false,
+      "explicitModifiers": [
+        {
+          "text": "+(60-100) to maximum Life",
+          "optional": false,
+          "statIds": ["base_maximum_life"]
+        },
+        {
+          "text": "+(60-100) to [StunThreshold|Stun Threshold]",
+          "optional": false,
+          "statIds": ["stun_threshold_+"]
+        },
+        {
+          "text": "Cannot Evade Enemy [Attack|Attacks]",
+          "optional": false,
+          "statIds": ["base_cannot_evade"]
+        },
+        {
+          "text": "250% of [Melee] Physical Damage taken reflected to Attacker",
+          "optional": false,
+          "statIds": ["melee_physical_damage_taken_%_to_deal_to_attacker"]
+        },
+        {
+          "text": "Regenerate 5% of maximum Life per second while [Surrounded|Surrounded]",
+          "optional": false,
+          "statIds": ["life_regeneration_rate_per_minute_%_while_surrounded"]
+        }
+      ],
+      "propertyModifiers": [
+        {
+          "text": "[Armour]: (45-53)",
+          "optional": false
+        }
+      ],
+      "requirementModifiers": [
+        {
+          "text": "Level: (15-30)",
+          "optional": true
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 491,
+      "itemId": "Bramblejack Runemastered Rusted Cuirass",
+      "detailsId": "bramblejack-runemastered-rusted-cuirass",
+      "name": "Bramblejack",
+      "baseType": "Runemastered Rusted Cuirass",
+      "flavourText": "It is safer to be feared than to be loved.",
+      "levelRequired": 38,
+      "category": "Body Armour",
+      "primaryValue": 0.00249,
+      "listingCount": 265,
+      "corrupted": false,
+      "explicitModifiers": [
+        {
+          "text": "+(60-100) to maximum Life",
+          "optional": false,
+          "statIds": ["base_maximum_life"]
+        },
+        {
+          "text": "+(60-100) to [StunThreshold|Stun Threshold]",
+          "optional": false,
+          "statIds": ["stun_threshold_+"]
+        },
+        {
+          "text": "Cannot Evade Enemy [Attack|Attacks]",
+          "optional": false,
+          "statIds": ["base_cannot_evade"]
+        },
+        {
+          "text": "250% of [Melee] Physical Damage taken reflected to Attacker",
+          "optional": false,
+          "statIds": ["melee_physical_damage_taken_%_to_deal_to_attacker"]
+        },
+        {
+          "text": "Regenerate 5% of maximum Life per second while [Surrounded|Surrounded]",
+          "optional": false,
+          "statIds": ["life_regeneration_rate_per_minute_%_while_surrounded"]
+        }
+      ],
+      "propertyModifiers": [
+        {
+          "text": "[Armour]: (244-288)",
+          "optional": false
+        },
+        {
+          "text": "[Ward|Runic Ward]: 110",
+          "optional": false
+        }
+      ],
+      "requirementModifiers": [
+        {
+          "text": "Level: 38",
+          "optional": false
+        },
+        {
+          "text": "[Strength|Str]: 61",
+          "optional": false
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 314,
+      "itemId": "Blackheart Iron Ring",
+      "detailsId": "blackheart-iron-ring",
+      "name": "Blackheart",
+      "baseType": "Iron Ring",
+      "flavourText": "Fear is highly infectious.",
+      "levelRequired": 0,
+      "category": "Ring",
+      "primaryValue": 0.00991,
+      "listingCount": 3872,
+      "corrupted": false,
+      "implicitModifiers": [
+        {
+          "text": "Adds 1 to 4 [Physical|Physical] Damage to [Attack|Attacks]",
+          "optional": false,
+          "statIds": ["attack_minimum_added_physical_damage", "attack_maximum_added_physical_damage"]
+        }
+      ],
+      "explicitModifiers": [
+        {
+          "text": "(3-6) Life Regeneration per second",
+          "optional": false,
+          "statIds": ["base_life_regeneration_rate_per_minute"]
+        },
+        {
+          "text": "Adds (4-6) to (8-10) [Chaos] Damage to [Attack|Attacks]",
+          "optional": false,
+          "statIds": ["attack_minimum_added_chaos_damage", "attack_maximum_added_chaos_damage"]
+        },
+        {
+          "text": "+(10-20)% of [Armour] also applies to [Chaos|Chaos Damage]",
+          "optional": false,
+          "statIds": ["base_armour_%_applies_to_chaos_damage"]
+        },
+        {
+          "text": "25% chance to [Intimidate] Enemies for 4 seconds on [Hit]",
+          "optional": false,
+          "statIds": ["chance_to_intimidate_on_hit_%"]
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 372,
+      "itemId": "For Utopia Stone Charm",
+      "detailsId": "for-utopia-stone-charm",
+      "name": "For Utopia",
+      "baseType": "Stone Charm",
+      "flavourText": "\"It may be centuries hence, but I still hold utmost faith.\r\nThe Saviour will rise, and mankind will be free.\"",
+      "levelRequired": 8,
+      "category": "Charm",
+      "primaryValue": 0.457,
+      "listingCount": 340,
+      "corrupted": false,
+      "implicitModifiers": [
+        {
+          "text": "Used when you become [Stun|Stunned]",
+          "optional": false,
+          "statIds": ["local_flask_use_on_stunned"]
+        }
+      ],
+      "explicitModifiers": [
+        {
+          "text": "Defend with 200% of [Armour|Armour] during effect",
+          "optional": false,
+          "statIds": ["charm_defend_with_double_armour_during_effect"]
+        }
+      ],
+      "propertyModifiers": [
+        {
+          "text": "Lasts (3-3.2) Seconds",
+          "optional": false
+        },
+        {
+          "text": "Consumes 20 of 40 Charges on use",
+          "optional": false
+        }
+      ],
+      "requirementModifiers": [
+        {
+          "text": "Level: 8",
+          "optional": false
+        }
+      ],
+      "utilityModifiers": [
+        {
+          "text": "Cannot be [Stun|Stunned]",
+          "optional": false
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 375,
+      "itemId": "Olroth's Resolve Ultimate Life Flask",
+      "detailsId": "olroths-resolve-ultimate-life-flask",
+      "name": "Olroth's Resolve",
+      "baseType": "Ultimate Life Flask",
+      "flavourText": "Olroth the Gallant,\r\ntireless and true,\r\nhe fights for me,\r\nhe fights for you!",
+      "levelRequired": 60,
+      "category": "[Flask]",
+      "primaryValue": 32,
+      "listingCount": 87,
+      "corrupted": false,
+      "explicitModifiers": [
+        {
+          "text": "(100-150)% increased Charges per use",
+          "optional": false,
+          "statIds": ["local_charges_used_+%", "local_flask_consume_charges_used_+%_when_used"]
+        },
+        {
+          "text": "Regenerate (2.5-5)% of maximum [Ward|Runic Ward] per second during Effect",
+          "optional": false,
+          "statIds": ["local_flask_ward_regeneration_per_minute_%_during_flask_effect"]
+        },
+        {
+          "text": "Gain [Guard] equal to Current [Ward|Runic Ward] for 10 seconds when Effect ends",
+          "optional": false,
+          "statIds": [
+            "local_unique_flask_gain_%_of_current_ward_as_guard_when_flask_effect_ends",
+            "local_unique_flask_ward_gained_as_guard_duration_ms_when_flask_effect_ends"
+          ]
+        }
+      ],
+      "propertyModifiers": [
+        {
+          "text": "Recovers (920-1104) Life over 3 Seconds",
+          "optional": false
+        },
+        {
+          "text": "Consumes (20-25) of 75 Charges on use",
+          "optional": false
+        }
+      ],
+      "requirementModifiers": [
+        {
+          "text": "Level: 60",
+          "optional": false
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 379,
+      "itemId": "Grand Spectrum Emerald",
+      "detailsId": "grand-spectrum-emerald",
+      "name": "Grand Spectrum",
+      "baseType": "Emerald",
+      "flavourText": "An indomitable force of control.",
+      "levelRequired": 0,
+      "category": "[Jewel]",
+      "limitedTo": 3,
+      "primaryValue": 36.5,
+      "listingCount": 28,
+      "corrupted": false,
+      "explicitModifiers": [
+        {
+          "text": "2% increased [Spirit|Spirit] per socketed Grand Spectrum",
+          "optional": false,
+          "statIds": ["spirit_+%_per_stackable_unique_jewel"]
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 380,
+      "itemId": "Grand Spectrum Ruby",
+      "detailsId": "grand-spectrum-ruby",
+      "name": "Grand Spectrum",
+      "baseType": "Ruby",
+      "flavourText": "A wellspring of vitality bubbling from within.",
+      "levelRequired": 0,
+      "category": "[Jewel]",
+      "limitedTo": 3,
+      "primaryValue": 14.1,
+      "listingCount": 32,
+      "corrupted": false,
+      "explicitModifiers": [
+        {
+          "text": "2% increased Maximum Life per socketed Grand Spectrum",
+          "optional": false,
+          "statIds": ["maximum_life_+%_per_stackable_unique_jewel"]
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 381,
+      "itemId": "Grand Spectrum Sapphire",
+      "detailsId": "grand-spectrum-sapphire",
+      "name": "Grand Spectrum",
+      "baseType": "Sapphire",
+      "flavourText": "Skin like steel tempered by bright flames.",
+      "levelRequired": 0,
+      "category": "[Jewel]",
+      "limitedTo": 3,
+      "primaryValue": 5,
+      "listingCount": 72,
+      "corrupted": false,
+      "explicitModifiers": [
+        {
+          "text": "+6% to all [Resistances|Elemental Resistances] per socketed Grand Spectrum",
+          "optional": false,
+          "statIds": ["elemental_resistance_%_per_stackable_unique_jewel"]
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 384,
+      "itemId": "Undying Hate Timeless Jewel",
+      "detailsId": "undying-hate-timeless-jewel",
+      "name": "Undying Hate",
+      "baseType": "Timeless Jewel",
+      "flavourText": "They believed themselves driven by necessity,\r\nbut that desperation made them monstrous.",
+      "levelRequired": 0,
+      "category": "[Jewel]",
+      "radius": "Very Large",
+      "primaryValue": 3.9,
+      "listingCount": 2987,
+      "corrupted": false,
+      "explicitModifiers": [
+        {
+          "text": "Glorifying the defilement of 24318 souls in tribute to Amanamu\nPassives in radius are Conquered by the Abyssals\n[UnstableDesecration|Desecration makes this item unstable]",
+          "optional": true
+        },
+        {
+          "text": "Glorifying the defilement of (236-30198) souls in tribute to Ulaman\nPassives in radius are Conquered by the Abyssals\n[UnstableDesecration|Desecration makes this item unstable]",
+          "optional": true
+        },
+        {
+          "text": "Glorifying the defilement of (110-30946) souls in tribute to Kulemak\nPassives in radius are Conquered by the Abyssals\n[UnstableDesecration|Desecration makes this item unstable]",
+          "optional": true
+        },
+        {
+          "text": "Glorifying the defilement of (912-28233) souls in tribute to Kurgal\nPassives in radius are Conquered by the Abyssals\n[UnstableDesecration|Desecration makes this item unstable]",
+          "optional": true
+        },
+        {
+          "text": "Glorifying the defilement of (458-29840) souls in tribute to Tecrod\nPassives in radius are Conquered by the Abyssals\n[UnstableDesecration|Desecration makes this item unstable]",
+          "optional": true
+        },
+        {
+          "text": "[Historic]",
+          "optional": false
+        },
+        {
+          "text": "Conquered Attribute Passive Skills also grant +2 to Tribute",
+          "optional": true
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 401,
+      "itemId": "From Nothing Diamond",
+      "detailsId": "from-nothing-diamond",
+      "name": "From Nothing",
+      "baseType": "Diamond",
+      "flavourText": "They clawed their way up from the agonising depths of nonexistence,\r\nbreathing deep with joy the exquisite light of meaning.",
+      "levelRequired": 0,
+      "category": "[Jewel]",
+      "limitedTo": 1,
+      "radius": "Small",
+      "primaryValue": 0.6233,
+      "listingCount": 7422,
+      "corrupted": true,
+      "explicitModifiers": [
+        {
+          "text": "Passives in Radius of [passive_keystone_ancestral_bond|Ancestral Bond] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_unwavering_stance_|Unwavering Stance] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_avatar_of_fire|Avatar of Fire] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_mind_over_matter|Mind Over Matter] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_wildsurge_incantation|Wildsurge Incantation] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_dance_with_death|Dance with Death] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_pain_attunement|Pain Attunement] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_zealots_oath|Zealot's Oath] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_eternal_youth|Eternal Youth] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_lord_of_the_wilds|Lord of the Wilds] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_alternate_es_recovery|Scarred Faith] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_whispers_of_doom|Whispers of Doom] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_acrobatics|Primal Hunger] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_giants_blood|Giant's Blood] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_heartstopper|Heartstopper] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_glancing_blows_|Glancing Blows] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_two_companions|Trusted Kinship] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        },
+        {
+          "text": "Passives in Radius of [passive_keystone_iron_reflexes_|Iron Reflexes] can be Allocated\nwithout being connected to your tree",
+          "optional": true
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 439,
+      "itemId": "Quill Rain Runeforged Shortbow",
+      "detailsId": "quill-rain-runeforged-shortbow",
+      "name": "Quill Rain",
+      "baseType": "Runeforged Shortbow",
+      "flavourText": "\"The rain of a thousand quills that whittle\r\npresent into past, life into death.\"\r\n- Rigwald of the Ezomytes",
+      "levelRequired": 38,
+      "category": "[Bow]",
+      "primaryValue": 0.4597,
+      "listingCount": 64,
+      "corrupted": false,
+      "implicitModifiers": [
+        {
+          "text": "Projectiles have 50% chance for an additional Projectile when [Fork|Forking]",
+          "optional": true,
+          "statIds": ["chance_to_fork_extra_projectile_%"]
+        }
+      ],
+      "explicitModifiers": [
+        {
+          "text": "100% increased [Attack] Speed",
+          "optional": false,
+          "statIds": ["local_attack_speed_+%"]
+        },
+        {
+          "text": "+(10-20) to [Dexterity|Dexterity]",
+          "optional": false,
+          "statIds": ["additional_dexterity"]
+        },
+        {
+          "text": "(50-100)% increased Arrow Speed",
+          "optional": false,
+          "statIds": ["base_arrow_speed_+%"]
+        },
+        {
+          "text": "40% less [Attack] Damage",
+          "optional": false,
+          "statIds": ["unique_quill_rain_damage_+%_final"]
+        }
+      ],
+      "propertyModifiers": [
+        {
+          "text": "[Physical] Damage: (30-44)-(56-81)",
+          "optional": false
+        },
+        {
+          "text": "[Critical|Critical Hit] Chance: 5%",
+          "optional": false
+        },
+        {
+          "text": "[Lightning|Lightning] Damage: (1-2)-(20-40)",
+          "optional": true
+        },
+        {
+          "text": "[Fire|Fire] Damage: 13-16",
+          "optional": true
+        },
+        {
+          "text": "Attacks per Second: (2.5-2.8)",
+          "optional": false
+        },
+        {
+          "text": "[Cold|Cold] Damage: (9-18)-(15-30)",
+          "optional": true
+        }
+      ],
+      "requirementModifiers": [
+        {
+          "text": "Level: (38-55)",
+          "optional": false
+        },
+        {
+          "text": "[Dexterity|Dex]: (68-97)",
+          "optional": false
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    },
+    {
+      "id": 58,
+      "itemId": "Quill Rain Shortbow",
+      "detailsId": "quill-rain-shortbow",
+      "name": "Quill Rain",
+      "baseType": "Shortbow",
+      "flavourText": "\"The rain of a thousand quills that whittle\r\npresent into past, life into death.\"\r\n- Rigwald of the Ezomytes",
+      "levelRequired": 5,
+      "category": "[Bow]",
+      "primaryValue": 0.01485,
+      "listingCount": 1085,
+      "corrupted": false,
+      "explicitModifiers": [
+        {
+          "text": "100% increased [Attack] Speed",
+          "optional": false,
+          "statIds": ["local_attack_speed_+%"]
+        },
+        {
+          "text": "+(10-20) to [Dexterity|Dexterity]",
+          "optional": false,
+          "statIds": ["additional_dexterity"]
+        },
+        {
+          "text": "(50-99)% increased Arrow Speed",
+          "optional": false,
+          "statIds": ["base_arrow_speed_+%"]
+        },
+        {
+          "text": "40% less [Attack] Damage",
+          "optional": false,
+          "statIds": ["unique_quill_rain_damage_+%_final"]
+        }
+      ],
+      "propertyModifiers": [
+        {
+          "text": "[Physical] Damage: (7-10)-(14-19)",
+          "optional": false
+        },
+        {
+          "text": "[Cold|Cold] Damage: 9-15",
+          "optional": true
+        },
+        {
+          "text": "[Critical|Critical Hit] Chance: 5%",
+          "optional": false
+        },
+        {
+          "text": "[Fire|Fire] Damage: (13-26)-(16-32)",
+          "optional": true
+        },
+        {
+          "text": "[Lightning|Lightning] Damage: (1-2)-(30-50)",
+          "optional": true
+        },
+        {
+          "text": "Attacks per Second: 2.5",
+          "optional": false
+        }
+      ],
+      "requirementModifiers": [
+        {
+          "text": "Level: (5-30)",
+          "optional": false
+        },
+        {
+          "text": "[Dexterity|Dex]: 12",
+          "optional": false
+        }
+      ],
+      "sparkLine": {
+        "totalChange": 0,
+        "data": []
+      }
+    }
+  ]
+}

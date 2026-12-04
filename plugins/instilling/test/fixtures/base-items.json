@@ -1,0 +1,257 @@
+{
+  "Metadata/Items/Currency/DistilledEmotion1": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Diluted Liquid Ire",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] [BasicJewel|Basic Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/DilutedDistilledIre.dds",
+      "id": "CurrencyDistilledIre"
+    }
+  },
+  "Metadata/Items/Currency/DistilledEmotion2": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Diluted Liquid Guilt",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] [BasicJewel|Basic Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/DilutedDistilledGuilt.dds",
+      "id": "CurrencyDistilledGuilt"
+    }
+  },
+  "Metadata/Items/Currency/DistilledEmotion3": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Diluted Liquid Greed",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] [BasicJewel|Basic Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/DilutedDistilledGreed.dds",
+      "id": "CurrencyDistilledGreed_"
+    }
+  },
+  "Metadata/Items/Currency/DistilledEmotion4": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Liquid Paranoia",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] [BasicJewel|Basic Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/DistilledParanoia.dds",
+      "id": "CurrencyDistilledParanoia"
+    }
+  },
+  "Metadata/Items/Currency/DistilledEmotion5": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Liquid Envy",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] [BasicJewel|Basic Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/DistilledEnvy.dds",
+      "id": "CurrencyDistilledEnvy"
+    }
+  },
+  "Metadata/Items/Currency/DistilledEmotion6": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Liquid Disgust",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] [BasicJewel|Basic Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/DistilledDisgust.dds",
+      "id": "CurrencyDistilledDisgust"
+    }
+  },
+  "Metadata/Items/Currency/DistilledEmotion7": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Liquid Despair",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] [BasicJewel|Basic Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/DistilledDespair.dds",
+      "id": "CurrencyDistilledDespair"
+    }
+  },
+  "Metadata/Items/Currency/DistilledEmotion8": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Concentrated Liquid Fear",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] [BasicJewel|Basic Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/ConcentratedDistilledFear.dds",
+      "id": "CurrencyDistilledFear"
+    }
+  },
+  "Metadata/Items/Currency/DistilledEmotion9": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Concentrated Liquid Suffering",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] [BasicJewel|Basic Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/ConcentratedDistilledSuffering.dds",
+      "id": "CurrencyDistilledSuffering"
+    }
+  },
+  "Metadata/Items/Currency/DistilledEmotion10": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Concentrated Liquid Isolation",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] [BasicJewel|Basic Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/ConcentratedDistilledIsolation.dds",
+      "id": "CurrencyDistilledIsolation"
+    }
+  },
+  "Metadata/Items/Currency/DistilledEmotionTimeLost1": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Ancient Diluted Liquid Ire",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] Time-Lost [Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/TimelostDilutedDistilledIre.dds",
+      "id": "CurrencyTimeLostDistilledIre_"
+    }
+  },
+  "Metadata/Items/Currency/EndgameDistilledEmotion1": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Potent Liquid Melancholy",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] [BasicJewel|Basic Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/UniqueHumansEmotion.dds",
+      "id": "CurrencyDistilledMelancholy"
+    }
+  },
+  "Metadata/Items/Currency/EndgameDistilledEmotion2": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Potent Liquid Ferocity",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] [BasicJewel|Basic Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/UniqueConstructsEmotion.dds",
+      "id": "CurrencyDistilledResentment"
+    }
+  },
+  "Metadata/Items/Currency/EndgameDistilledEmotion3": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Potent Liquid Contempt",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] [BasicJewel|Basic Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/UniqueBeastEmotion.dds",
+      "id": "CurrencyDistilledContempt_"
+    }
+  },
+  "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Ancient Potent Liquid Melancholy",
+    "release_state": "released",
+    "properties": {
+      "description": "Removes a random modifer and Augments a [Rarity|Rare] Time-Lost [Jewel] with a\nnew guaranteed [Crafted] modifier",
+      "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/DistilledEmotions/TimelessUniqueHumansEmotion.dds",
+      "id": "CurrencyTimeLostDistilledMelancholy"
+    }
+  },
+  "Metadata/Items/Currency/CurrencyInstillingOrb": {
+    "domain": "undefined",
+    "item_class": "StackableCurrency",
+    "name": "Instilling Orb",
+    "release_state": "released",
+    "properties": {
+      "description": "Adds an enchantment to a utility flask that will cause it to be used when certain conditions are met. Replaces any existing enchantment.",
+      "directions": "Right click this item then left click a flask to apply it.",
+      "stack_size": 10
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Expedition/FlaskInjector.dds",
+      "id": "CurrencyFlaskInjector"
+    }
+  },
+  "Metadata/Items/Amulets/FourAmulet1": {
+    "domain": "item",
+    "item_class": "Amulet",
+    "name": "Crimson Amulet",
+    "release_state": "released",
+    "properties": {
+      "description": null,
+      "directions": null,
+      "stack_size": null
+    },
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Amulets/Basetypes/CrimsonAmulet.dds",
+      "id": "FourAmulet1_"
+    }
+  }
+}

@@ -1,0 +1,599 @@
+{
+  "Metadata/Items/Currency/CurrencyModValues": {
+    "domain": "undefined",
+    "drop_level": 35,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Currency/StackableCurrency",
+    "item_class": "StackableCurrency",
+    "name": "Divine Orb",
+    "properties": {
+      "description": "Randomises the numeric values of modifiers on an item",
+      "directions": "Right click this item then left click an item to apply it.",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["currency", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/CurrencyModValues.dds",
+      "id": "CurrencyModValues"
+    }
+  },
+  "Metadata/Items/Gems/SkillGemLightningArrow": {
+    "domain": "undefined",
+    "drop_level": 1,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Gems/ActiveSkillGem",
+    "item_class": "Active Skill Gem",
+    "name": "Lightning Arrow",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["gem", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Gems/New/LightningArrowSkillGem.dds",
+      "id": "SkillGemLightningArrow"
+    }
+  },
+  "Metadata/Items/Jewels/JewelStr": {
+    "domain": "misc",
+    "drop_level": 20,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Jewels/AbstractJewel",
+    "item_class": "Jewel",
+    "name": "Ruby",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["jewel", "strjewel", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Jewels/RubyJewel.dds",
+      "id": "JewelStr"
+    }
+  },
+  "Metadata/Items/Jewels/JewelDiamond": {
+    "domain": "misc",
+    "drop_level": 20,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Jewels/AbstractJewel",
+    "item_class": "Jewel",
+    "name": "Diamond",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["jewel", "not_for_sale", "strjewel", "dexjewel", "intjewel", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Jewels/DiamondJewel.dds",
+      "id": "JewelDiamond"
+    }
+  },
+  "Metadata/Items/SoulCores/RuneFireGreater": {
+    "domain": "undefined",
+    "drop_level": 52,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/SoulCores/AbstractSoulCore",
+    "item_class": "SoulCore",
+    "name": "Greater Desert Rune",
+    "properties": {
+      "description": "",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["rune", "rune_greater", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Runes/FireRuneTier2.dds",
+      "id": "RuneFireGreater__"
+    }
+  },
+  "Metadata/Items/SoulCores/SoulCoreChaos": {
+    "domain": "undefined",
+    "drop_level": 35,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/SoulCores/AbstractSoulCore",
+    "item_class": "SoulCore",
+    "name": "Soul Core of Tacati",
+    "properties": {
+      "description": "",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["soul_core", "soul_core_tier1", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/SoulCores/GreaterSoulCoreChaos.dds",
+      "id": "SoulCoreChaos"
+    }
+  },
+  "Metadata/Items/Maps/MapKeyTier15": {
+    "domain": "area",
+    "drop_level": 79,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Maps/AbstractMap",
+    "item_class": "Map",
+    "name": "Waystone (Tier 15)",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["high_level_map", "map_key_high", "map", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Maps/EndgameMaps/EndgameMap15.dds",
+      "id": "MapKeyTier15"
+    }
+  },
+  "Metadata/Items/Sanctum/SanctumKey": {
+    "domain": "undefined",
+    "drop_level": 24,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Sanctum/SanctumFloorBase",
+    "item_class": "ItemisedSanctum",
+    "name": "Djinn Barya",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["not_for_sale", "sanctum_key", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Sanctum/BalbalaCoin1.dds",
+      "id": "SanctumKey"
+    }
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3": {
+    "domain": "item",
+    "drop_level": 2,
+    "implicits": [],
+    "inventory_height": 3,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Wands/AbstractWand",
+    "item_class": "Wand",
+    "name": "Attuned Wand",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["wand", "onehand", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand03.dds",
+      "id": "FourWand3"
+    },
+    "requirements": {
+      "dexterity": 0,
+      "intelligence": 0,
+      "level": 2,
+      "strength": 0
+    },
+    "skills_granted": ["Metadata/Items/Gem/SkillGemManaDrain"]
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre4": {
+    "domain": "item",
+    "drop_level": 16,
+    "implicits": [],
+    "inventory_height": 3,
+    "inventory_width": 2,
+    "inherits_from": "Metadata/Items/Sceptres/AbstractSceptre",
+    "item_class": "Sceptre",
+    "name": "Omen Sceptre",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["sceptre", "onehand", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre04.dds",
+      "id": "FourSceptre4"
+    },
+    "requirements": {
+      "dexterity": 0,
+      "intelligence": 25,
+      "level": 16,
+      "strength": 12
+    },
+    "skills_granted": ["Metadata/Items/Gem/SkillGemMalice"]
+  },
+  "Metadata/Items/Armours/Boots/FourBootsStr2": {
+    "domain": "item",
+    "drop_level": 11,
+    "implicits": [],
+    "inventory_height": 2,
+    "inventory_width": 2,
+    "inherits_from": "Metadata/Items/Armours/Boots/AbstractBoots",
+    "item_class": "Boots",
+    "name": "Iron Greaves",
+    "properties": {
+      "armour": {
+        "max": 57,
+        "min": 57
+      }
+    },
+    "release_state": "released",
+    "tags": ["str_armour", "ezomyte_basetype", "boots", "armour", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsStr02.dds",
+      "id": "FourBootsStr2_"
+    },
+    "requirements": {
+      "dexterity": 0,
+      "intelligence": 0,
+      "level": 11,
+      "strength": 17
+    }
+  },
+  "Metadata/Items/Amulets/FourAmulet10": {
+    "domain": "item",
+    "drop_level": 35,
+    "implicits": ["AmuletImplicitItemFoundRarityIncrease1"],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Amulets/AbstractAmulet",
+    "item_class": "Amulet",
+    "name": "Gold Amulet",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["amulet", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Amulets/Basetypes/GoldAmulet.dds",
+      "id": "FourAmulet10_"
+    }
+  },
+  "Metadata/Items/Rings/FourRing3": {
+    "domain": "item",
+    "drop_level": 8,
+    "implicits": ["RingImplicitFireResistance1"],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Rings/AbstractRing",
+    "item_class": "Ring",
+    "name": "Ruby Ring",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["ring", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Rings/Basetypes/RubyRing.dds",
+      "id": "FourRing3_"
+    }
+  },
+  "Metadata/Items/Rings/FourRing6": {
+    "domain": "item",
+    "drop_level": 20,
+    "implicits": ["RingImplicitChaosResistance1"],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Rings/AbstractRing",
+    "item_class": "Ring",
+    "name": "Amethyst Ring",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["ring", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Rings/Basetypes/AmethystRing.dds",
+      "id": "FourRing6"
+    }
+  },
+  "Metadata/Items/Rings/FourRing9": {
+    "domain": "item",
+    "drop_level": 35,
+    "implicits": ["RingImplicitAllResistances1"],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Rings/AbstractRing",
+    "item_class": "Ring",
+    "name": "Prismatic Ring",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["ring", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Rings/Basetypes/PrismaticRing.dds",
+      "id": "FourRing9"
+    }
+  },
+  "Metadata/Items/Belts/FourBelt9": {
+    "domain": "item",
+    "drop_level": 50,
+    "implicits": ["BeltImplicitIncreasedStunThreshold1"],
+    "inventory_height": 1,
+    "inventory_width": 2,
+    "inherits_from": "Metadata/Items/Belts/AbstractBelt",
+    "item_class": "Belt",
+    "name": "Heavy Belt",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["belt", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Belts/Basetypes/Belt09.dds",
+      "id": "FourBelt9"
+    }
+  },
+  "Metadata/Items/Flasks/FourFlaskLife9": {
+    "domain": "flask",
+    "drop_level": 60,
+    "implicits": [],
+    "inventory_height": 2,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Flasks/AbstractLifeFlask",
+    "item_class": "LifeFlask",
+    "name": "Ultimate Life Flask",
+    "properties": {
+      "charges_max": 75,
+      "charges_per_use": 10,
+      "duration": 30,
+      "life_per_use": 920
+    },
+    "release_state": "released",
+    "tags": ["life_flask", "flask", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Flasks/Basetypes/FlaskLife09.dds",
+      "id": "FourFlaskLife9"
+    }
+  },
+  "Metadata/Items/Flasks/FourCharm7": {
+    "domain": "flask",
+    "drop_level": 10,
+    "implicits": ["CharmImplicitUseOnSlow1"],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Flasks/AbstractUtilityFlask",
+    "item_class": "UtilityFlask",
+    "name": "Silver Charm",
+    "properties": {
+      "charges_max": 40,
+      "charges_per_use": 20,
+      "duration": 30
+    },
+    "release_state": "released",
+    "tags": ["utility_flask", "flask", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Charms/Basetypes/SilverCharm.dds",
+      "id": "FourCharm7"
+    }
+  },
+  "Metadata/Items/Armours/BodyArmours/FourBodyStrDexIntBase": {
+    "domain": "item",
+    "drop_level": 1,
+    "implicits": [],
+    "inventory_height": 3,
+    "inventory_width": 2,
+    "inherits_from": "Metadata/Items/Armours/BodyArmours/AbstractBodyArmour",
+    "item_class": "Body Armour",
+    "name": "Garment",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["str_dex_int_armour", "body_armour", "armour", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01.dds",
+      "id": "FourBodyStrDexIntBase"
+    },
+    "requirements": {
+      "dexterity": 0,
+      "intelligence": 0,
+      "level": 1,
+      "strength": 0
+    }
+  },
+  "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6Endgame": {
+    "domain": "item",
+    "drop_level": 75,
+    "implicits": ["BodyArmourImplicitMovementVelocity1"],
+    "inventory_height": 3,
+    "inventory_width": 2,
+    "inherits_from": "Metadata/Items/Armours/BodyArmours/AbstractBodyArmour",
+    "item_class": "Body Armour",
+    "name": "Falconer's Jacket",
+    "properties": {
+      "energy_shield": {
+        "max": 76,
+        "min": 76
+      },
+      "evasion": {
+        "max": 248,
+        "min": 248
+      },
+      "movement_speed": -300
+    },
+    "release_state": "released",
+    "tags": ["dex_int_armour", "body_armour", "armour", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt06.dds",
+      "id": "FourBodyDexInt6"
+    },
+    "requirements": {
+      "dexterity": 67,
+      "intelligence": 67,
+      "level": 75,
+      "strength": 0
+    }
+  },
+  "Metadata/Items/Armours/Gloves/FourGlovesInt5Endgame": {
+    "domain": "item",
+    "drop_level": 75,
+    "implicits": [],
+    "inventory_height": 2,
+    "inventory_width": 2,
+    "inherits_from": "Metadata/Items/Armours/Gloves/AbstractGloves",
+    "item_class": "Gloves",
+    "name": "Vaal Gloves",
+    "properties": {
+      "energy_shield": {
+        "max": 51,
+        "min": 51
+      }
+    },
+    "release_state": "released",
+    "tags": ["int_armour", "gloves", "armour", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt05.dds",
+      "id": "FourGlovesInt5_"
+    },
+    "requirements": {
+      "dexterity": 0,
+      "intelligence": 94,
+      "level": 75,
+      "strength": 0
+    }
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame": {
+    "domain": "item",
+    "drop_level": 77,
+    "implicits": [],
+    "inventory_height": 3,
+    "inventory_width": 2,
+    "inherits_from": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/AbstractOneHandMace",
+    "item_class": "One Hand Mace",
+    "name": "Marauding Mace",
+    "properties": {
+      "attack_time": 690,
+      "critical_strike_chance": 500,
+      "physical_damage_max": 84,
+      "physical_damage_min": 51,
+      "range": 13
+    },
+    "release_state": "released",
+    "tags": ["mace", "one_hand_weapon", "onehand", "weapon", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace07.dds",
+      "id": "FourOneHandMace7"
+    },
+    "requirements": {
+      "dexterity": 0,
+      "intelligence": 0,
+      "level": 77,
+      "strength": 163
+    }
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2Endgame": {
+    "domain": "item",
+    "drop_level": 77,
+    "implicits": ["QuarterstaffWeaponRange1"],
+    "inventory_height": 4,
+    "inventory_width": 2,
+    "inherits_from": "Metadata/Items/Weapons/TwoHandWeapons/Staves/AbstractWarstaff",
+    "item_class": "Warstaff",
+    "name": "Striking Quarterstaff",
+    "properties": {
+      "attack_time": 714,
+      "critical_strike_chance": 1000,
+      "physical_damage_max": 111,
+      "physical_damage_min": 53,
+      "range": 14
+    },
+    "release_state": "released",
+    "tags": ["warstaff", "two_hand_weapon", "twohand", "weapon", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Warstaff02.dds",
+      "id": "FourQuarterstaff2_"
+    },
+    "requirements": {
+      "dexterity": 127,
+      "intelligence": 50,
+      "level": 77,
+      "strength": 0
+    }
+  },
+  "Metadata/Items/Pinnacle/PinnacleKey1": {
+    "domain": "undefined",
+    "drop_level": 1,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/MapFragments/PinnacleKey",
+    "item_class": "PinnacleKey_OLD",
+    "name": "Ancient Crisis Fragment",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/QuestItems/PinnacleKey1.dds",
+      "id": "PinnacleKey1"
+    }
+  },
+  "Metadata/Items/Pinnacle/BurningMonolithKey1": {
+    "domain": "undefined",
+    "drop_level": 1,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/MapFragments/PinnacleKeyStackable",
+    "item_class": "PinnacleKeyStackable",
+    "name": "Ancient Crisis Fragment",
+    "properties": {
+      "description": "",
+      "directions": "Can be placed in a door in The Burning Monolith.",
+      "stack_size": 1,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/QuestItems/PinnacleKey1.dds",
+      "id": "PinnacleKey1"
+    }
+  },
+  "Metadata/Items/Quest/BurningMonolithKey1Quest": {
+    "domain": "undefined",
+    "drop_level": 1,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/QuestItems/AbstractQuestItem",
+    "item_class": "QuestItem",
+    "name": "Ancient Crisis Fragment",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["quest_item", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/QuestItems/PinnacleKey1.dds",
+      "id": "PinnacleKey1"
+    }
+  },
+  "Metadata/Items/Currency/OmenOnChaosLowestLevelMod": {
+    "domain": "undefined",
+    "drop_level": 75,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Omens/AbstractOmen",
+    "item_class": "Omen",
+    "name": "Omen of Whittling",
+    "properties": {
+      "description": "While this item is active in your inventory your next\nChaos Orb will remove the lowest level modifier",
+      "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Omens/VoodooOmens1Dark.dds",
+      "id": "CurrencyOmenOnChaosLowestLevelMod_"
+    }
+  },
+  "Metadata/Items/Gems/SkillGemUncut19": {
+    "domain": "undefined",
+    "drop_level": 62,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "inherits_from": "Metadata/Items/Gems/AbstractUncutGem",
+    "item_class": "UncutSkillGemStackable",
+    "name": "Uncut Skill Gem (Level 19)",
+    "properties": {
+      "description": "Creates a Skill Gem or Level an existing gem to level 19",
+      "directions": "Right Click to engrave a Skill Gem.",
+      "stack_size": 1,
+      "stack_size_currency_tab": 0
+    },
+    "release_state": "released",
+    "tags": ["default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Gems/UncutSkillGem.dds",
+      "id": "UncutSkillGem"
+    }
+  }
+}

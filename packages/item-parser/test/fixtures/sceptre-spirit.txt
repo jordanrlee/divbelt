@@ -1,0 +1,17 @@
+Item Class: Sceptres
+Rarity: Rare
+Spirit Chant
+Omen Sceptre
+--------
+Spirit: 100
+--------
+Requires: Level 52, 49 Str, 49 Int
+--------
+Item Level: 70
+--------
+Grants Skill: Level 15 Malice
+--------
+30% increased Spirit
+Minions have 20% increased maximum Life
++2 to Level of all Minion Skills
+--------

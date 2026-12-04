@@ -1,0 +1,12 @@
+Item Class: Gloves
+Rarity: Rare
+Plated Gauntlets
+--------
+Armour: 128
+--------
+Requires: Level 51, 87 Str
+--------
+Item Level: 74
+--------
+Unidentified
+--------

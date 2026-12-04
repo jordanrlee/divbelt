@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "title": "Starter ring with life and resistances",
+  "author": "DivBelt",
+  "gameVersion": "0.5",
+  "target": {
+    "base": "Sapphire Ring",
+    "itemLevel": 75,
+    "mods": ["+# to maximum Life", "+#% to Fire Resistance", "+#% to Cold Resistance"]
+  },
+  "materials": [
+    { "name": "Orb of Transmutation", "count": 1 },
+    { "name": "Orb of Augmentation", "count": 1 },
+    { "name": "Regal Orb", "count": 1 },
+    { "name": "Exalted Orb", "count": 3 }
+  ],
+  "steps": [
+    {
+      "action": "Pick up a normal Sapphire Ring with item level 75 or more",
+      "currency": null,
+      "result": "A white ring that can roll high tiers",
+      "chance": null,
+      "note": "Item level sets the best tiers the ring can roll."
+    },
+    {
+      "action": "Use an Orb of Transmutation on the ring",
+      "currency": "Orb of Transmutation",
+      "result": "A magic ring with one mod",
+      "chance": null,
+      "note": null
+    },
+    {
+      "action": "Use an Orb of Augmentation on the ring",
+      "currency": "Orb of Augmentation",
+      "result": "A magic ring with two mods",
+      "chance": null,
+      "note": "If neither mod is life or a resistance, start again with a new ring."
+    },
+    {
+      "action": "Use a Regal Orb on the ring",
+      "currency": "Regal Orb",
+      "result": "A rare ring with three mods",
+      "chance": null,
+      "note": null
+    },
+    {
+      "action": "Use an Exalted Orb until the ring has six mods",
+      "currency": "Exalted Orb",
+      "result": "A rare ring with three prefixes and three suffixes",
+      "chance": null,
+      "note": "Each Exalted Orb adds one mod. Stop early if the ring is already good enough."
+    }
+  ],
+  "tags": ["ring", "budget", "starter"],
+  "rating": null,
+  "created": "2026-12-01T00:00:00.000Z",
+  "updated": "2026-12-01T00:00:00.000Z"
+}

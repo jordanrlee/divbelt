@@ -1,0 +1,98 @@
+{
+  "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3": {
+    "domain": "item",
+    "drop_level": 2,
+    "implicits": [],
+    "inventory_height": 3,
+    "inventory_width": 1,
+    "item_class": "Wand",
+    "name": "Attuned Wand",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["wand", "onehand", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand03.dds",
+      "id": "FourWand3"
+    }
+  },
+  "Metadata/Items/Armours/Boots/FourBootsStr2": {
+    "domain": "item",
+    "drop_level": 11,
+    "implicits": [],
+    "inventory_height": 2,
+    "inventory_width": 2,
+    "item_class": "Boots",
+    "name": "Iron Greaves",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["str_armour", "ezomyte_basetype", "boots", "armour", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsStr02.dds",
+      "id": "FourBootsStr2_"
+    }
+  },
+  "Metadata/Items/Rings/FourRing1": {
+    "domain": "item",
+    "drop_level": 1,
+    "implicits": ["RingImplicitPhysicalDamage1"],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "Ring",
+    "name": "Iron Ring",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["ring", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Rings/Basetypes/IronRing.dds",
+      "id": "FourRing1"
+    }
+  },
+  "Metadata/Items/Rings/FourRing3": {
+    "domain": "item",
+    "drop_level": 8,
+    "implicits": ["RingImplicitFireResistance1"],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "Ring",
+    "name": "Ruby Ring",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["ring", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Rings/Basetypes/RubyRing.dds",
+      "id": "FourRing3_"
+    }
+  },
+  "Metadata/Items/Rings/FourRing10": {
+    "domain": "item",
+    "drop_level": 40,
+    "implicits": ["RingImplicitItemFoundRarityIncrease1"],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "Ring",
+    "name": "Gold Ring",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["ring", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Rings/Basetypes/GoldRing.dds",
+      "id": "FourRing10_"
+    }
+  },
+  "Metadata/Items/Belts/FourBelt9": {
+    "domain": "item",
+    "drop_level": 50,
+    "implicits": ["BeltImplicitIncreasedStunThreshold1"],
+    "inventory_height": 1,
+    "inventory_width": 2,
+    "item_class": "Belt",
+    "name": "Heavy Belt",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["belt", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Belts/Basetypes/Belt09.dds",
+      "id": "FourBelt9"
+    }
+  }
+}

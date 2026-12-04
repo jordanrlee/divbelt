@@ -1,0 +1,15 @@
+Item Class: Rings
+Rarity: Rare
+Kraken Coil
+Prismatic Ring
+--------
+Item Level: 84
+--------
++9% to all Elemental Resistances (implicit)
+--------
++40 to maximum Life
++45% to Fire Resistance
++42% to Cold Resistance
+--------
+Mirrored
+--------

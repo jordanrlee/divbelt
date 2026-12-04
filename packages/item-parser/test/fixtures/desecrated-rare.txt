@@ -1,0 +1,16 @@
+Item Class: Belts
+Rarity: Rare
+Corruption Snare
+Heavy Belt
+--------
+Requires: Level 64
+--------
+Item Level: 81
+--------
++15 to Strength (implicit)
+--------
++176 to Armour
++129 to maximum Life
++42% to Cold Resistance
++18% to Chaos Resistance (desecrated)
+--------

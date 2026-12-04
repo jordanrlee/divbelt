@@ -1,0 +1,13 @@
+Item Class: Rings
+Rarity: Magic
+Healthy Ruby Ring of the Lynx
+--------
+Requires: Level 24
+--------
+Item Level: 31
+--------
++20% to Fire Resistance (implicit)
+--------
++32 to maximum Life
+6% increased Movement Speed
+--------

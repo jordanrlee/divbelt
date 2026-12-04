@@ -1,0 +1,207 @@
+{
+  "G1_WorldMap": {
+    "act": 1,
+    "area_level": 0,
+    "bosses": [],
+    "connections": [],
+    "has_waypoint": false,
+    "id": "G1_WorldMap",
+    "is_town": false,
+    "name": "Act 1",
+    "tags": []
+  },
+  "G1_town": {
+    "act": 1,
+    "area_level": 15,
+    "bosses": [],
+    "connections": ["G1_1", "G1_2", "G2_1"],
+    "has_waypoint": true,
+    "id": "G1_town",
+    "is_town": true,
+    "name": "Clearfell Encampment",
+    "tags": []
+  },
+  "G1_1": {
+    "act": 1,
+    "area_level": 1,
+    "bosses": ["Metadata/Monsters/SwollenMiller/SwollenMillerBoss"],
+    "connections": ["G1_town"],
+    "has_waypoint": false,
+    "id": "G1_1",
+    "is_town": false,
+    "name": "The Riverbank",
+    "tags": []
+  },
+  "G1_2": {
+    "act": 1,
+    "area_level": 2,
+    "bosses": ["Metadata/Monsters/Hags/UrchinHagBoss"],
+    "connections": ["G1_town", "G1_3", "G1_4"],
+    "has_waypoint": true,
+    "id": "G1_2",
+    "is_town": false,
+    "name": "Clearfell",
+    "tags": []
+  },
+  "G1_3": {
+    "act": 1,
+    "area_level": 3,
+    "bosses": ["Metadata/Monsters/MudBurrower/MudBurrowerHeadBoss"],
+    "connections": ["G1_2"],
+    "has_waypoint": false,
+    "id": "G1_3",
+    "is_town": false,
+    "name": "Mud Burrow",
+    "tags": []
+  },
+  "G1_4": {
+    "act": 1,
+    "area_level": 4,
+    "bosses": ["Metadata/Monsters/CarnivorousPlantEater/OldForest/CarnivorousPlantEaterOldForest_"],
+    "connections": ["G1_2", "G1_5", "G1_6", "ExpeditionSubArea_Kalguur_Act1"],
+    "has_waypoint": true,
+    "id": "G1_4",
+    "is_town": false,
+    "name": "The Grelwood",
+    "tags": []
+  },
+  "G1_5": {
+    "act": 1,
+    "area_level": 5,
+    "bosses": [
+      "Metadata/Monsters/RustKing/TheRustKingBoss",
+      "Metadata/Monsters/RustKing/TheRustKingBoss",
+      "Metadata/Monsters/RustKing/TheRustKingBoss"
+    ],
+    "connections": ["G1_4"],
+    "has_waypoint": true,
+    "id": "G1_5",
+    "is_town": false,
+    "name": "The Red Vale",
+    "tags": []
+  },
+  "G1_6": {
+    "act": 1,
+    "area_level": 6,
+    "bosses": ["Metadata/Monsters/BeehiveBehemoth/FungusBehemoth"],
+    "connections": ["G1_4", "G1_7"],
+    "has_waypoint": true,
+    "id": "G1_6",
+    "is_town": false,
+    "name": "The Grim Tangle",
+    "tags": []
+  },
+  "G1_7": {
+    "act": 1,
+    "area_level": 7,
+    "bosses": ["Metadata/Monsters/BitterGuy/BitterGuyBoss"],
+    "connections": ["G1_6", "G1_8", "G1_11", "G1_9"],
+    "has_waypoint": true,
+    "id": "G1_7",
+    "is_town": false,
+    "name": "Cemetery of the Eternals",
+    "tags": []
+  },
+  "G1_8": {
+    "act": 1,
+    "area_level": 8,
+    "bosses": ["Metadata/Monsters/HusbandMonster/HusbandMonster"],
+    "connections": ["G1_7"],
+    "has_waypoint": true,
+    "id": "G1_8",
+    "is_town": false,
+    "name": "Mausoleum of the Praetor",
+    "tags": []
+  },
+  "G1_9": {
+    "act": 1,
+    "area_level": 8,
+    "bosses": ["Metadata/Monsters/WifeMonster/WifeMonster"],
+    "connections": ["G1_7"],
+    "has_waypoint": true,
+    "id": "G1_9",
+    "is_town": false,
+    "name": "Tomb of the Consort",
+    "tags": []
+  },
+  "G1_11": {
+    "act": 1,
+    "area_level": 10,
+    "bosses": ["Metadata/Monsters/CrowBell/CrowBellBoss_"],
+    "connections": ["G1_7", "G1_13_1", "G1_12"],
+    "has_waypoint": true,
+    "id": "G1_11",
+    "is_town": false,
+    "name": "Hunting Grounds",
+    "tags": []
+  },
+  "G1_12": {
+    "act": 1,
+    "area_level": 11,
+    "bosses": [],
+    "connections": ["G1_11"],
+    "has_waypoint": true,
+    "id": "G1_12",
+    "is_town": false,
+    "name": "Freythorn",
+    "tags": []
+  },
+  "G1_13_1": {
+    "act": 1,
+    "area_level": 12,
+    "bosses": [],
+    "connections": ["G1_11", "G1_13_2"],
+    "has_waypoint": true,
+    "id": "G1_13_1",
+    "is_town": false,
+    "name": "Ogham Farmlands",
+    "tags": []
+  },
+  "G1_13_2": {
+    "act": 1,
+    "area_level": 13,
+    "bosses": ["Metadata/Monsters/GuillotineExecutioner/GuillotineExecutioner"],
+    "connections": ["G1_13_1", "G1_14"],
+    "has_waypoint": true,
+    "id": "G1_13_2",
+    "is_town": false,
+    "name": "Ogham Village",
+    "tags": []
+  },
+  "G1_14": {
+    "act": 1,
+    "area_level": 14,
+    "bosses": [],
+    "connections": ["G1_13_2", "G1_15"],
+    "has_waypoint": true,
+    "id": "G1_14",
+    "is_town": false,
+    "name": "The Manor Ramparts",
+    "tags": []
+  },
+  "G1_15": {
+    "act": 1,
+    "area_level": 15,
+    "bosses": [
+      "Metadata/Monsters/Gargoyle/GargoyleBoss/ManorGargoyleBoss",
+      "Metadata/Monsters/Baron/BaronBossHumanForm"
+    ],
+    "connections": ["G1_14"],
+    "has_waypoint": true,
+    "id": "G1_15",
+    "is_town": false,
+    "name": "Ogham Manor",
+    "tags": []
+  },
+  "HideoutCanal": {
+    "act": 1,
+    "area_level": 65,
+    "bosses": [],
+    "connections": [],
+    "has_waypoint": false,
+    "id": "HideoutCanal",
+    "is_town": false,
+    "name": "Canal Hideout",
+    "tags": []
+  }
+}

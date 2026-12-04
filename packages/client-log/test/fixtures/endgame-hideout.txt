@@ -1,0 +1,60 @@
+2025/05/09 11:12:56 3284671 775aec31 [INFO Client 23180] [SCENE] Set Source [(unknown)]
+2025/05/09 11:15:58 3466906 775aec31 [INFO Client 23180] [SCENE] Set Source [(null)]
+2025/05/09 11:15:58 3467015 2caa1adf [DEBUG Client 23180] Generating level 65 area "HideoutFelled" with seed 1
+2025/05/09 11:15:59 3468187 775aec31 [INFO Client 23180] [SCENE] Set Source [Felled Hideout]
+2025/05/09 11:16:15 3483890 775aec31 [INFO Client 23180] [SCENE] Set Source [Act 1]
+2025/05/09 11:16:17 3485687 775aec31 [INFO Client 23180] [SCENE] Set Source [(null)]
+2025/05/09 11:16:17 3485687 775aec31 [INFO Client 23180] [SCENE] Set Source [Felled Hideout]
+2025/05/09 11:18:52 3641203 775aec31 [INFO Client 23180] [SCENE] Set Source [Atlas]
+2025/05/09 11:18:56 3645062 775aec31 [INFO Client 23180] [SCENE] Set Source [(null)]
+2025/05/09 11:18:56 3645062 775aec31 [INFO Client 23180] [SCENE] Set Source [Felled Hideout]
+2025/05/09 11:19:00 3648718 2caa1adf [DEBUG Client 23180] Generating level 79 area "MapVaalCity" with seed 3207558322
+2025/05/09 11:19:01 3650203 775aec31 [INFO Client 23180] [SCENE] Set Source [(null)]
+2025/05/09 11:19:01 3650203 775aec31 [INFO Client 23180] [SCENE] Set Source [Vaal City]
+2025/05/09 11:34:25 4574187 2caa1adf [DEBUG Client 23180] Generating level 65 area "HideoutFelled" with seed 1
+2025/05/09 11:34:26 4575093 775aec31 [INFO Client 23180] [SCENE] Set Source [(null)]
+2025/05/09 11:34:26 4575125 775aec31 [INFO Client 23180] [SCENE] Set Source [Felled Hideout]
+2025/05/09 11:36:02 4671375 2caa1adf [DEBUG Client 23180] Generating level 79 area "MapVaalCity" with seed 3207558322
+2025/05/09 11:36:04 4672984 775aec31 [INFO Client 23180] [SCENE] Set Source [(null)]
+2025/05/09 11:36:04 4673000 775aec31 [INFO Client 23180] [SCENE] Set Source [Vaal City]
+2025/05/09 11:38:44 4833265 2caa1adf [DEBUG Client 23180] Generating level 65 area "HideoutFelled" with seed 1
+2025/05/09 11:38:45 4834125 775aec31 [INFO Client 23180] [SCENE] Set Source [(null)]
+2025/05/09 11:38:45 4834156 775aec31 [INFO Client 23180] [SCENE] Set Source [Felled Hideout]
+2025/05/09 14:41:36 2844078 775aec31 [INFO Client 7788] [SCENE] Set Source [(unknown)]
+2025/05/09 16:32:02 5869890 775aec31 [INFO Client 4136] [SCENE] Set Source [(unknown)]
+2025/05/09 16:32:13 5881546 775aec31 [INFO Client 4136] [SCENE] Set Source [(null)]
+2025/05/09 16:32:14 5881656 2caa1adf [DEBUG Client 4136] Generating level 65 area "HideoutFelled" with seed 1
+2025/05/09 16:32:15 5882875 775aec31 [INFO Client 4136] [SCENE] Set Source [Felled Hideout]
+2025/05/09 16:33:29 5956750 775aec31 [INFO Client 4136] [SCENE] Set Source [Atlas]
+2025/05/09 16:33:56 5984578 775aec31 [INFO Client 4136] [SCENE] Set Source [(null)]
+2025/05/09 16:33:56 5984578 775aec31 [INFO Client 4136] [SCENE] Set Source [Felled Hideout]
+2025/05/09 16:34:10 5997843 2caa1adf [DEBUG Client 4136] Generating level 79 area "MapHiddenGrotto_NoBoss" with seed 4088900698
+2025/05/09 16:34:11 5999015 775aec31 [INFO Client 4136] [SCENE] Set Source [(null)]
+2025/05/09 16:34:11 5999015 775aec31 [INFO Client 4136] [SCENE] Set Source [Hidden Grotto]
+2025/05/09 16:42:18 6486250 2caa1adf [DEBUG Client 4136] Generating level 65 area "HideoutFelled" with seed 1
+2025/05/09 16:42:19 6487203 775aec31 [INFO Client 4136] [SCENE] Set Source [(null)]
+2025/05/09 16:42:19 6487234 775aec31 [INFO Client 4136] [SCENE] Set Source [Felled Hideout]
+2025/05/09 22:55:37 28884750 775aec31 [INFO Client 4912] [SCENE] Set Source [(unknown)]
+2025/05/09 22:55:55 28903312 775aec31 [INFO Client 4912] [SCENE] Set Source [(null)]
+2025/05/09 22:55:55 28903421 2caa1adf [DEBUG Client 4912] Generating level 65 area "HideoutFelled" with seed 1
+2025/05/09 22:55:56 28904500 775aec31 [INFO Client 4912] [SCENE] Set Source [Felled Hideout]
+2025/05/09 22:59:40 29128593 2caa1adf [DEBUG Client 4912] Generating level 65 area "HideoutDreadnought" with seed 1
+2025/05/09 22:59:41 29128843 775aec31 [INFO Client 4912] [SCENE] Set Source [(null)]
+2025/05/09 22:59:41 29128843 775aec31 [INFO Client 4912] [SCENE] Set Source [The Dreadnought Hideout]
+2025/05/09 23:00:20 29168015 775aec31 [INFO Client 4912] [SCENE] Set Source [Act 1]
+2025/05/09 23:00:21 29169531 2caa1adf [DEBUG Client 4912] Generating level 65 area "HideoutFelled" with seed 1
+2025/05/09 23:00:22 29170421 775aec31 [INFO Client 4912] [SCENE] Set Source [(null)]
+2025/05/09 23:00:22 29170421 775aec31 [INFO Client 4912] [SCENE] Set Source [Felled Hideout]
+2025/05/09 23:02:13 29280937 775aec31 [INFO Client 4912] [SCENE] Set Source [(null)]
+2025/05/09 23:02:14 29281812 775aec31 [INFO Client 4912] [SCENE] Set Source [(unknown)]
+2025/05/09 23:02:21 29288921 775aec31 [INFO Client 4912] [SCENE] Set Source [(null)]
+2025/05/09 23:02:21 29289015 2caa1adf [DEBUG Client 4912] Generating level 50 area "C_G1_14" with seed 1815633400
+2025/05/09 23:02:22 29290171 775aec31 [INFO Client 4912] [SCENE] Set Source [The Manor Ramparts]
+2025/05/09 23:07:24 29591843 2caa1adf [DEBUG Client 4912] Generating level 50 area "C_G1_14" with seed 1815633400
+2025/05/09 23:07:24 29592140 775aec31 [INFO Client 4912] [SCENE] Set Source [(null)]
+2025/05/09 23:07:24 29592156 775aec31 [INFO Client 4912] [SCENE] Set Source [The Manor Ramparts]
+2025/05/09 23:12:36 29903843 2caa1adf [DEBUG Client 4912] Generating level 51 area "C_G1_15" with seed 4151731922
+2025/05/09 23:12:37 29904984 775aec31 [INFO Client 4912] [SCENE] Set Source [(null)]
+2025/05/09 23:12:37 29905000 775aec31 [INFO Client 4912] [SCENE] Set Source [Ogham Manor]
+2025/05/09 23:17:07 30175546 3ef23365 [INFO Client 4912] : Testchar (Ranger) is now level 49
+2025/05/09 23:19:36 30323765 2caa1adf [DEBUG Client 4912] Generating level 51 area "C_G1_15" with seed 4151731922

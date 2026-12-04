@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "title": "Amulet with a fractured mod and a chosen prefix",
+  "author": "DivBelt",
+  "gameVersion": "0.5",
+  "target": {
+    "base": "Stellar Amulet",
+    "itemLevel": 80,
+    "mods": ["+# to maximum Life", "+# to all Attributes", "+# to Level of all Spell Skills"]
+  },
+  "materials": [
+    { "name": "Orb of Transmutation", "count": 1 },
+    { "name": "Orb of Augmentation", "count": 1 },
+    { "name": "Regal Orb", "count": 1 },
+    { "name": "Exalted Orb", "count": 3 },
+    { "name": "Fracturing Orb", "count": 1 },
+    { "name": "Omen of Sinistral Exaltation", "count": 1 }
+  ],
+  "steps": [
+    {
+      "action": "Use an Orb of Transmutation, then an Orb of Augmentation, on a normal Stellar Amulet",
+      "currency": "Orb of Augmentation",
+      "result": "A magic amulet with one mod you want",
+      "chance": null,
+      "note": "Start again with a new amulet until one mod is worth keeping."
+    },
+    {
+      "action": "Use a Regal Orb on the amulet",
+      "currency": "Regal Orb",
+      "result": "A rare amulet with three mods",
+      "chance": null,
+      "note": null
+    },
+    {
+      "action": "Use one Exalted Orb on the amulet",
+      "currency": "Exalted Orb",
+      "result": "A rare amulet with four mods",
+      "chance": null,
+      "note": "A Fracturing Orb needs at least four mods."
+    },
+    {
+      "action": "Use a Fracturing Orb on the amulet",
+      "currency": "Fracturing Orb",
+      "result": "The mod you want is fractured and can no longer change",
+      "chance": 25,
+      "note": "It picks one of the four mods at random."
+    },
+    {
+      "action": "Put an Omen of Sinistral Exaltation in your inventory, then use an Exalted Orb",
+      "currency": "Omen of Sinistral Exaltation",
+      "result": "The amulet gets a new prefix",
+      "chance": null,
+      "note": "The omen makes the Exalted Orb add a prefix only."
+    },
+    {
+      "action": "Use an Exalted Orb on the amulet",
+      "currency": "Exalted Orb",
+      "result": "A rare amulet with six mods",
+      "chance": null,
+      "note": null
+    }
+  ],
+  "tags": ["amulet", "fracture", "omen"],
+  "rating": null,
+  "created": "2026-12-01T00:00:00.000Z",
+  "updated": "2026-12-01T00:00:00.000Z"
+}

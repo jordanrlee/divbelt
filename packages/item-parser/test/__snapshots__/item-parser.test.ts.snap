@@ -1,0 +1,1894 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`fixtures > currency-divine matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Divine Orb",
+  "corrupted": false,
+  "description": [
+    "Randomises the numeric values of the random modifiers on an item",
+    "Right click this item then left click on a magic, rare or unique item to apply it.",
+  ],
+  "itemClass": "Stackable Currency",
+  "kind": "currency",
+  "mirrored": false,
+  "mods": [],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "currency",
+  "requirements": {},
+  "sanctified": false,
+  "stack": {
+    "max": 20,
+    "size": 1,
+  },
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > currency-stack-commas matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Shard of Regal Orb",
+  "corrupted": false,
+  "description": [
+    "A stack of 10 shards becomes a Regal Orb.",
+  ],
+  "itemClass": "Stackable Currency",
+  "kind": "currency",
+  "mirrored": false,
+  "mods": [],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "currency",
+  "requirements": {},
+  "sanctified": false,
+  "stack": {
+    "max": 2000,
+    "size": 1234,
+  },
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > desecrated-rare matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Heavy Belt",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Belts",
+  "itemLevel": 81,
+  "kind": "jewellery",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "implicit",
+      "template": "+# to Strength",
+      "text": "+15 to Strength",
+      "values": [
+        15,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+# to Armour",
+      "text": "+176 to Armour",
+      "values": [
+        176,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+# to maximum Life",
+      "text": "+129 to maximum Life",
+      "values": [
+        129,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+#% to Cold Resistance",
+      "text": "+42% to Cold Resistance",
+      "values": [
+        42,
+      ],
+    },
+    {
+      "kind": "desecrated",
+      "template": "+#% to Chaos Resistance",
+      "text": "+18% to Chaos Resistance",
+      "values": [
+        18,
+      ],
+    },
+  ],
+  "name": "Corruption Snare",
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "rare",
+  "requirements": {
+    "level": 64,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > enchant-corrupted matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Vaal Gloves",
+  "corrupted": true,
+  "description": [],
+  "itemClass": "Gloves",
+  "itemLevel": 80,
+  "kind": "armour",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "enchant",
+      "template": "+# to Level of all Melee Skills",
+      "text": "+1 to Level of all Melee Skills",
+      "values": [
+        1,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+# to maximum Life",
+      "text": "+93 to maximum Life",
+      "values": [
+        93,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+#% to Lightning Resistance",
+      "text": "+39% to Lightning Resistance",
+      "values": [
+        39,
+      ],
+    },
+  ],
+  "name": "Havoc Grip",
+  "properties": {
+    "augmented": [
+      "Evasion Rating",
+      "Energy Shield",
+    ],
+    "energyShield": 70,
+    "evasion": 210,
+    "other": {},
+  },
+  "rarity": "rare",
+  "requirements": {},
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > fractured-rare matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Gold Amulet",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Amulets",
+  "itemLevel": 82,
+  "kind": "jewellery",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "implicit",
+      "template": "#% increased Rarity of Items found",
+      "text": "12% increased Rarity of Items found",
+      "values": [
+        12,
+      ],
+    },
+    {
+      "kind": "fractured",
+      "template": "+# to Spirit",
+      "text": "+46 to Spirit",
+      "values": [
+        46,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+# to maximum Mana",
+      "text": "+164 to maximum Mana",
+      "values": [
+        164,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+# to Dexterity",
+      "text": "+31 to Dexterity",
+      "values": [
+        31,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "#% increased Rarity of Items found",
+      "text": "18% increased Rarity of Items found",
+      "values": [
+        18,
+      ],
+    },
+  ],
+  "name": "Arc Choker",
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "rare",
+  "requirements": {
+    "level": 68,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > life-flask matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Concentrated Ultimate Life Flask of the Spark",
+  "corrupted": false,
+  "description": [
+    "Right click to drink. Can only hold charges while in belt. Refill at Wells or by killing monsters.",
+  ],
+  "itemClass": "Life Flasks",
+  "itemLevel": 81,
+  "kind": "flask",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "explicit",
+      "template": "#% increased Amount Recovered",
+      "text": "42% increased Amount Recovered",
+      "values": [
+        42,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "Gains # Charges per Second",
+      "text": "Gains 0.18 Charges per Second",
+      "values": [
+        0.18,
+      ],
+    },
+  ],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "charges": {
+      "current": 75,
+      "max": 75,
+      "perUse": 10,
+    },
+    "durationSeconds": 3,
+    "other": {},
+    "recovers": {
+      "amount": 1750,
+      "resource": "Life",
+    },
+  },
+  "rarity": "magic",
+  "requirements": {
+    "level": 60,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > magic-ring matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Healthy Ruby Ring of the Lynx",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Rings",
+  "itemLevel": 31,
+  "kind": "jewellery",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "implicit",
+      "template": "+#% to Fire Resistance",
+      "text": "+20% to Fire Resistance",
+      "values": [
+        20,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+# to maximum Life",
+      "text": "+32 to maximum Life",
+      "values": [
+        32,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "#% increased Movement Speed",
+      "text": "6% increased Movement Speed",
+      "values": [
+        6,
+      ],
+    },
+  ],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "magic",
+  "requirements": {
+    "level": 24,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > mirrored matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Prismatic Ring",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Rings",
+  "itemLevel": 84,
+  "kind": "jewellery",
+  "mirrored": true,
+  "mods": [
+    {
+      "kind": "implicit",
+      "template": "+#% to all Elemental Resistances",
+      "text": "+9% to all Elemental Resistances",
+      "values": [
+        9,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+# to maximum Life",
+      "text": "+40 to maximum Life",
+      "values": [
+        40,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+#% to Fire Resistance",
+      "text": "+45% to Fire Resistance",
+      "values": [
+        45,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+#% to Cold Resistance",
+      "text": "+42% to Cold Resistance",
+      "values": [
+        42,
+      ],
+    },
+  ],
+  "name": "Kraken Coil",
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "rare",
+  "requirements": {},
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > negative-ranges-advanced matches its snapshot 1`] = `
+{
+  "advanced": true,
+  "baseType": "Unlucky Ring",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Rings",
+  "itemLevel": 60,
+  "kind": "jewellery",
+  "mirrored": false,
+  "mods": [
+    {
+      "group": 1,
+      "kind": "implicit",
+      "ranges": [
+        [
+          80,
+          180,
+        ],
+      ],
+      "template": "+# to Accuracy Rating",
+      "text": "+120 to Accuracy Rating",
+      "values": [
+        120,
+      ],
+    },
+    {
+      "affix": {
+        "name": "Cursed",
+        "tags": [],
+        "tier": 1,
+        "type": "prefix",
+      },
+      "group": 2,
+      "kind": "explicit",
+      "ranges": [
+        [
+          -15,
+          -5,
+        ],
+      ],
+      "template": "-#% to Chaos Resistance",
+      "text": "-10% to Chaos Resistance",
+      "values": [
+        -10,
+      ],
+    },
+    {
+      "affix": {
+        "name": "of the Abyss",
+        "tags": [],
+        "tier": 1,
+        "type": "suffix",
+      },
+      "group": 3,
+      "kind": "desecrated",
+      "ranges": [
+        [
+          12,
+          16,
+        ],
+      ],
+      "template": "+#% to Cold Resistance",
+      "text": "+15% to Cold Resistance",
+      "values": [
+        15,
+      ],
+    },
+  ],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "magic",
+  "requirements": {},
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > normal-base matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Expert Visored Helm",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Helmets",
+  "itemLevel": 80,
+  "kind": "armour",
+  "mirrored": false,
+  "mods": [],
+  "name": null,
+  "properties": {
+    "armour": 160,
+    "augmented": [],
+    "evasion": 145,
+    "other": {},
+  },
+  "rarity": "normal",
+  "requirements": {
+    "dex": 50,
+    "level": 65,
+    "str": 50,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > noted matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Amethyst Ring",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Rings",
+  "itemLevel": 70,
+  "kind": "jewellery",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "implicit",
+      "template": "+#% to Chaos Resistance",
+      "text": "+13% to Chaos Resistance",
+      "values": [
+        13,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+# to maximum Life",
+      "text": "+51 to maximum Life",
+      "values": [
+        51,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+#% to Lightning Resistance",
+      "text": "+33% to Lightning Resistance",
+      "values": [
+        33,
+      ],
+    },
+  ],
+  "name": "Plague Band",
+  "note": "~price 3 divine",
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "rare",
+  "requirements": {},
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > omen matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Omen of Whittling",
+  "corrupted": false,
+  "description": [
+    "While this item is active in your inventory your next Chaos Orb will remove the lowest level Modifier",
+    "Right click this item to activate or deactivate it.",
+  ],
+  "itemClass": "Omen",
+  "kind": "currency",
+  "mirrored": false,
+  "mods": [],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "currency",
+  "requirements": {},
+  "sanctified": false,
+  "stack": {
+    "max": 10,
+    "size": 1,
+  },
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > pinnacle-key matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Ancient Crisis Fragment",
+  "corrupted": false,
+  "description": [
+    "Can be used in a Map Device to access a Pinnacle encounter.",
+  ],
+  "itemClass": "Pinnacle Keys",
+  "kind": "fragment",
+  "mirrored": false,
+  "mods": [],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "normal",
+  "requirements": {},
+  "sanctified": false,
+  "stack": {
+    "max": 10,
+    "size": 2,
+  },
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > rare-body-armour matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Falconer's Jacket",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Body Armours",
+  "itemLevel": 82,
+  "kind": "armour",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "explicit",
+      "template": "+# to maximum Life",
+      "text": "+122 to maximum Life",
+      "values": [
+        122,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+#% to Fire Resistance",
+      "text": "+38% to Fire Resistance",
+      "values": [
+        38,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+#% to Cold Resistance",
+      "text": "+41% to Cold Resistance",
+      "values": [
+        41,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+#% to Lightning Resistance",
+      "text": "+29% to Lightning Resistance",
+      "values": [
+        29,
+      ],
+    },
+  ],
+  "name": "Tempest Cloak",
+  "properties": {
+    "augmented": [
+      "Quality",
+      "Evasion Rating",
+      "Energy Shield",
+    ],
+    "energyShield": 502,
+    "evasion": 1669,
+    "other": {},
+    "quality": 20,
+  },
+  "rarity": "rare",
+  "requirements": {
+    "dex": 67,
+    "int": 67,
+    "level": 75,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > rare-boots-hybrid-advanced matches its snapshot 1`] = `
+{
+  "advanced": true,
+  "baseType": "Iron Greaves",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Boots",
+  "itemLevel": 76,
+  "kind": "armour",
+  "mirrored": false,
+  "mods": [
+    {
+      "affix": {
+        "name": "Healthy",
+        "tags": [
+          "Life",
+        ],
+        "tier": 3,
+        "type": "prefix",
+      },
+      "group": 1,
+      "kind": "explicit",
+      "ranges": [
+        [
+          90,
+          99,
+        ],
+      ],
+      "template": "+# to maximum Life",
+      "text": "+96 to maximum Life",
+      "values": [
+        96,
+      ],
+    },
+    {
+      "affix": {
+        "name": "Rhino's",
+        "tags": [
+          "Defences",
+        ],
+        "tier": 4,
+        "type": "prefix",
+      },
+      "group": 2,
+      "kind": "explicit",
+      "ranges": [
+        [
+          21,
+          26,
+        ],
+      ],
+      "template": "#% increased Armour",
+      "text": "24% increased Armour",
+      "values": [
+        24,
+      ],
+    },
+    {
+      "affix": {
+        "name": "Rhino's",
+        "tags": [
+          "Defences",
+        ],
+        "tier": 4,
+        "type": "prefix",
+      },
+      "group": 2,
+      "kind": "explicit",
+      "ranges": [
+        [
+          33,
+          42,
+        ],
+      ],
+      "template": "+# to maximum Life",
+      "text": "+38 to maximum Life",
+      "values": [
+        38,
+      ],
+    },
+    {
+      "affix": {
+        "name": "of the Lynx",
+        "tags": [
+          "Speed",
+        ],
+        "tier": 2,
+        "type": "suffix",
+      },
+      "group": 3,
+      "kind": "explicit",
+      "ranges": [
+        [
+          25,
+          29,
+        ],
+      ],
+      "template": "#% increased Movement Speed",
+      "text": "25% increased Movement Speed",
+      "values": [
+        25,
+      ],
+    },
+    {
+      "affix": {
+        "name": "of the Drake",
+        "tags": [
+          "Elemental",
+          "Fire",
+          "Resistance",
+        ],
+        "tier": 3,
+        "type": "suffix",
+      },
+      "group": 4,
+      "kind": "explicit",
+      "ranges": [
+        [
+          30,
+          34,
+        ],
+      ],
+      "template": "+#% to Fire Resistance",
+      "text": "+31% to Fire Resistance",
+      "values": [
+        31,
+      ],
+    },
+  ],
+  "name": "Gale Tread",
+  "properties": {
+    "armour": 256,
+    "augmented": [
+      "Quality",
+      "Armour",
+    ],
+    "other": {},
+    "quality": 12,
+  },
+  "rarity": "rare",
+  "requirements": {
+    "level": 54,
+    "str": 93,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > rare-crossbow matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Expert Bombard Crossbow",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Crossbows",
+  "itemLevel": 81,
+  "kind": "weapon",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "implicit",
+      "template": "Grenade Skills Fire an additional Projectile",
+      "text": "Grenade Skills Fire an additional Projectile",
+      "values": [],
+    },
+    {
+      "kind": "explicit",
+      "template": "#% increased Physical Damage",
+      "text": "152% increased Physical Damage",
+      "values": [
+        152,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "Adds # to # Cold Damage",
+      "text": "Adds 22 to 35 Cold Damage",
+      "values": [
+        22,
+        35,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "Adds # to # Lightning Damage",
+      "text": "Adds 3 to 91 Lightning Damage",
+      "values": [
+        3,
+        91,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+#% to Critical Damage Bonus",
+      "text": "+21% to Critical Damage Bonus",
+      "values": [
+        21,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+# to Level of all Projectile Skills",
+      "text": "+4 to Level of all Projectile Skills",
+      "values": [
+        4,
+      ],
+    },
+  ],
+  "name": "Doom Sight",
+  "properties": {
+    "attacksPerSecond": 1.65,
+    "augmented": [
+      "Quality",
+      "Physical Damage",
+      "Elemental Damage",
+    ],
+    "critChance": 5,
+    "elementalDamage": [
+      {
+        "max": 35,
+        "min": 22,
+      },
+      {
+        "max": 91,
+        "min": 3,
+      },
+    ],
+    "other": {},
+    "physicalDamage": {
+      "max": 485,
+      "min": 121,
+    },
+    "quality": 20,
+    "reloadTime": 0.8,
+  },
+  "rarity": "rare",
+  "requirements": {
+    "dex": 124,
+    "level": 79,
+    "str": 124,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > rare-jewel matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Ruby",
+  "corrupted": false,
+  "description": [
+    "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+  ],
+  "itemClass": "Jewels",
+  "itemLevel": 79,
+  "kind": "jewel",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "explicit",
+      "template": "#% increased Fire Damage",
+      "text": "15% increased Fire Damage",
+      "values": [
+        15,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+#% to Fire Resistance",
+      "text": "+7% to Fire Resistance",
+      "values": [
+        7,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "#% increased Melee Damage",
+      "text": "5% increased Melee Damage",
+      "values": [
+        5,
+      ],
+    },
+  ],
+  "name": "Grim Ichor",
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "rare",
+  "requirements": {},
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > rare-quarterstaff-runes matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Striking Quarterstaff",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Quarterstaves",
+  "itemLevel": 63,
+  "kind": "weapon",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "rune",
+      "template": "Adds # to # Fire Damage",
+      "text": "Adds 4 to 7 Fire Damage",
+      "values": [
+        4,
+        7,
+      ],
+    },
+    {
+      "kind": "rune",
+      "template": "Adds # to # Lightning Damage",
+      "text": "Adds 1 to 20 Lightning Damage",
+      "values": [
+        1,
+        20,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "#% increased Physical Damage",
+      "text": "67% increased Physical Damage",
+      "values": [
+        67,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "Adds # to # Physical Damage",
+      "text": "Adds 9 to 15 Physical Damage",
+      "values": [
+        9,
+        15,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+# to Accuracy Rating",
+      "text": "+82 to Accuracy Rating",
+      "values": [
+        82,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "#% increased Attack Speed",
+      "text": "10% increased Attack Speed",
+      "values": [
+        10,
+      ],
+    },
+  ],
+  "name": "Golem Pillar",
+  "properties": {
+    "attacksPerSecond": 1.4,
+    "augmented": [
+      "Quality",
+      "Physical Damage",
+    ],
+    "critChance": 10,
+    "other": {},
+    "physicalDamage": {
+      "max": 140,
+      "min": 72,
+    },
+    "quality": 20,
+  },
+  "rarity": "rare",
+  "requirements": {
+    "dex": 54,
+    "int": 54,
+    "level": 45,
+  },
+  "sanctified": false,
+  "sockets": {
+    "count": 2,
+    "text": "S S",
+  },
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > rare-wand-advanced matches its snapshot 1`] = `
+{
+  "advanced": true,
+  "baseType": "Attuned Wand",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Wands",
+  "itemLevel": 82,
+  "kind": "weapon",
+  "mirrored": false,
+  "mods": [
+    {
+      "affix": {
+        "name": "Electrocuting",
+        "tags": [
+          "Damage",
+          "Elemental",
+          "Lightning",
+        ],
+        "tier": 2,
+        "type": "prefix",
+      },
+      "group": 1,
+      "kind": "explicit",
+      "ranges": [
+        [
+          65,
+          74,
+        ],
+      ],
+      "template": "#% increased Lightning Damage",
+      "text": "72% increased Lightning Damage",
+      "values": [
+        72,
+      ],
+    },
+    {
+      "affix": {
+        "name": "Scholar's",
+        "tags": [
+          "Mana",
+        ],
+        "tier": 2,
+        "type": "prefix",
+      },
+      "group": 2,
+      "kind": "explicit",
+      "ranges": [
+        [
+          130,
+          149,
+        ],
+      ],
+      "template": "+# to maximum Mana",
+      "text": "+146 to maximum Mana",
+      "values": [
+        146,
+      ],
+    },
+    {
+      "affix": {
+        "name": "of Invocation",
+        "tags": [
+          "Caster",
+          "Speed",
+        ],
+        "tier": 2,
+        "type": "suffix",
+      },
+      "group": 3,
+      "kind": "explicit",
+      "ranges": [
+        [
+          20,
+          23,
+        ],
+      ],
+      "template": "#% increased Cast Speed",
+      "text": "22% increased Cast Speed",
+      "values": [
+        22,
+      ],
+    },
+    {
+      "affix": {
+        "name": "of the Storm",
+        "tags": [
+          "Lightning",
+          "Gem",
+        ],
+        "tier": 2,
+        "type": "suffix",
+      },
+      "group": 4,
+      "kind": "explicit",
+      "template": "+# to Level of all Lightning Spell Skills",
+      "text": "+3 to Level of all Lightning Spell Skills",
+      "values": [
+        3,
+      ],
+    },
+  ],
+  "name": "Storm Chant",
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "rare",
+  "requirements": {
+    "int": 155,
+    "level": 78,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > relic matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Fortifying Seal Relic of Honour",
+  "corrupted": false,
+  "description": [
+    "Place this item on the Relic Altar at the start of the Trial of the Sekhemas",
+  ],
+  "itemClass": "Relics",
+  "itemLevel": 72,
+  "kind": "relic",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "explicit",
+      "template": "+#% to Maximum Honour Resistance",
+      "text": "+14% to Maximum Honour Resistance",
+      "values": [
+        14,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "#% increased Honour restored",
+      "text": "6% increased Honour restored",
+      "values": [
+        6,
+      ],
+    },
+  ],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "magic",
+  "requirements": {},
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > requirements-block matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Garment",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Body Armours",
+  "itemLevel": 12,
+  "kind": "armour",
+  "mirrored": false,
+  "mods": [],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "energyShield": 30,
+    "other": {},
+  },
+  "rarity": "normal",
+  "requirements": {
+    "int": 21,
+    "level": 11,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > rune matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Greater Desert Rune",
+  "corrupted": false,
+  "description": [
+    "Place into an empty Rune Socket in a Martial Weapon or Armour to apply its effect to that item. Once Socketed it cannot be retrieved, but can be replaced by another Rune.",
+  ],
+  "itemClass": "Socketable",
+  "kind": "socketable",
+  "mirrored": false,
+  "mods": [],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "currency",
+  "requirements": {},
+  "sanctified": false,
+  "socketEffects": [
+    {
+      "target": "Martial Weapons",
+      "text": "Adds 13 to 16 Fire Damage",
+    },
+    {
+      "target": "Armour",
+      "text": "+14% to Fire Resistance",
+    },
+  ],
+  "stack": {
+    "max": 10,
+    "size": 3,
+  },
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > sceptre-spirit matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Omen Sceptre",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Sceptres",
+  "itemLevel": 70,
+  "kind": "weapon",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "explicit",
+      "template": "#% increased Spirit",
+      "text": "30% increased Spirit",
+      "values": [
+        30,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "Minions have #% increased maximum Life",
+      "text": "Minions have 20% increased maximum Life",
+      "values": [
+        20,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "+# to Level of all Minion Skills",
+      "text": "+2 to Level of all Minion Skills",
+      "values": [
+        2,
+      ],
+    },
+  ],
+  "name": "Spirit Chant",
+  "properties": {
+    "augmented": [],
+    "other": {
+      "Grants Skill": "Level 15 Malice",
+    },
+    "spirit": 100,
+  },
+  "rarity": "rare",
+  "requirements": {
+    "int": 49,
+    "level": 52,
+    "str": 49,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > skill-gem matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Lightning Arrow",
+  "corrupted": false,
+  "description": [
+    "Fires an arrow which causes a lightning burst",
+    "Place into an allocated Skill Slot in the Skills Panel to gain this skill. Right click to remove from an allocated Skill Slot.",
+  ],
+  "gemLevel": 18,
+  "itemClass": "Skill Gems",
+  "kind": "gem",
+  "mirrored": false,
+  "mods": [],
+  "name": null,
+  "properties": {
+    "augmented": [
+      "Quality",
+    ],
+    "gemTags": [
+      "Bow",
+      "Attack",
+      "AoE",
+      "Projectile",
+      "Lightning",
+      "Chaining",
+    ],
+    "other": {
+      "Cost": "22 Mana",
+    },
+    "quality": 20,
+  },
+  "rarity": "gem",
+  "requirements": {
+    "dex": 113,
+    "level": 72,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > soul-core matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Soul Core of Tacati",
+  "corrupted": false,
+  "description": [
+    "Place into an empty Rune Socket in a Martial Weapon or Armour to apply its effect to that item.",
+  ],
+  "itemClass": "Socketable",
+  "kind": "socketable",
+  "mirrored": false,
+  "mods": [],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "currency",
+  "requirements": {},
+  "sanctified": false,
+  "socketEffects": [
+    {
+      "target": "Martial Weapons",
+      "text": "15% chance to Poison on Hit with this weapon",
+    },
+    {
+      "target": "Armour",
+      "text": "+11% to Chaos Resistance",
+    },
+  ],
+  "stack": {
+    "max": 10,
+    "size": 1,
+  },
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > support-gem matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Martial Tempo",
+  "corrupted": false,
+  "description": [
+    "Supports Melee Attacks, causing them to Attack faster.",
+    "This is a Support Gem. It does not grant a bonus to your character, but to skills in sockets connected to it.",
+  ],
+  "gemLevel": 1,
+  "itemClass": "Support Gems",
+  "kind": "gem",
+  "mirrored": false,
+  "mods": [],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "gemTags": [
+      "Support",
+      "Attack",
+      "Melee",
+    ],
+    "other": {
+      "Cost Multiplier": "120%",
+    },
+  },
+  "rarity": "gem",
+  "requirements": {
+    "level": 18,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > tablet matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Expedition Precursor Tablet of Remnants",
+  "corrupted": false,
+  "description": [
+    "Can be used in a completed Tower to influence surrounding Maps. Tablets are consumed once placed into a Tower.",
+  ],
+  "itemClass": "Tablet",
+  "itemLevel": 78,
+  "kind": "tablet",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "implicit",
+      "template": "Adds an Expedition Encounter to Maps within the Tower's range",
+      "text": "Adds an Expedition Encounter to Maps within the Tower's range",
+      "values": [],
+    },
+    {
+      "kind": "explicit",
+      "template": "Expeditions in Map have +# Remnant",
+      "text": "Expeditions in Map have +1 Remnant",
+      "values": [
+        1,
+      ],
+    },
+  ],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "magic",
+  "requirements": {},
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+  "usesRemaining": 10,
+}
+`;
+
+exports[`fixtures > trial-coin matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Djinn Barya",
+  "corrupted": false,
+  "description": [
+    "Take this item to the Relic Altar in the Trial of the Sekhemas",
+  ],
+  "itemClass": "Trial Coins",
+  "itemLevel": 70,
+  "kind": "fragment",
+  "mirrored": false,
+  "mods": [],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "other": {
+      "Area Level": "70",
+      "Number of Trials": "6",
+    },
+  },
+  "rarity": "normal",
+  "requirements": {},
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > uncut-gem matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Uncut Skill Gem (Level 19)",
+  "corrupted": false,
+  "description": [
+    "Creates a Skill Gem or Level an existing gem to level 19",
+    "Right Click to engrave a Skill Gem.",
+  ],
+  "gemLevel": 19,
+  "itemClass": "Uncut Skill Gems",
+  "kind": "gem",
+  "mirrored": false,
+  "mods": [],
+  "name": null,
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "currency",
+  "requirements": {},
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > unidentified-rare matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Plated Gauntlets",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "Gloves",
+  "itemLevel": 74,
+  "kind": "armour",
+  "mirrored": false,
+  "mods": [],
+  "name": null,
+  "properties": {
+    "armour": 128,
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "rare",
+  "requirements": {
+    "level": 51,
+    "str": 87,
+  },
+  "sanctified": false,
+  "unidentified": true,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > unique-charm matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Silver Charm",
+  "corrupted": false,
+  "description": [
+    ""Steel bent to the will of the faithful."",
+    "Used automatically when condition is met. Can only hold charges while in belt. Refill at Wells or by killing monsters.",
+  ],
+  "itemClass": "Charms",
+  "itemLevel": 78,
+  "kind": "charm",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "unique",
+      "template": "Grants Onslaught during effect",
+      "text": "Grants Onslaught during effect",
+      "values": [],
+    },
+    {
+      "kind": "unique",
+      "template": "#% increased Charm Effect Duration",
+      "text": "20% increased Charm Effect Duration",
+      "values": [
+        20,
+      ],
+    },
+  ],
+  "name": "The Fall of the Axe",
+  "properties": {
+    "augmented": [],
+    "charges": {
+      "current": 80,
+      "max": 80,
+      "perUse": 40,
+    },
+    "durationSeconds": 3,
+    "effects": [
+      "Grants Immunity to Freeze",
+    ],
+    "other": {},
+  },
+  "rarity": "unique",
+  "requirements": {
+    "level": 30,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > unique-helmet-corrupted matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Crude Helm",
+  "corrupted": true,
+  "description": [
+    ""Wear the pain proudly."",
+  ],
+  "itemClass": "Helmets",
+  "itemLevel": 50,
+  "kind": "armour",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "unique",
+      "template": "+# to Armour",
+      "text": "+20 to Armour",
+      "values": [
+        20,
+      ],
+    },
+    {
+      "kind": "unique",
+      "template": "Gain # Rage on Melee Hit",
+      "text": "Gain 2 Rage on Melee Hit",
+      "values": [
+        2,
+      ],
+    },
+    {
+      "kind": "unique",
+      "template": "#% of Melee Physical Damage taken reflected to Attacker",
+      "text": "10% of Melee Physical Damage taken reflected to Attacker",
+      "values": [
+        10,
+      ],
+    },
+    {
+      "kind": "unique",
+      "template": "Other Monsters cannot take their own Damage",
+      "text": "Other Monsters cannot take their own Damage",
+      "values": [],
+    },
+  ],
+  "name": "Crown of Thorns",
+  "properties": {
+    "armour": 47,
+    "augmented": [
+      "Armour",
+    ],
+    "other": {},
+  },
+  "rarity": "unique",
+  "requirements": {},
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > unique-jewel matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Diamond",
+  "corrupted": false,
+  "description": [
+    ""The world is mine to remake."",
+    "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+  ],
+  "itemClass": "Jewels",
+  "itemLevel": 84,
+  "kind": "jewel",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "unique",
+      "template": "Allocates Precise Point",
+      "text": "Allocates Precise Point",
+      "values": [],
+    },
+    {
+      "kind": "unique",
+      "template": "Allocates Resolute Technique",
+      "text": "Allocates Resolute Technique",
+      "values": [],
+    },
+  ],
+  "name": "Megalomaniac",
+  "properties": {
+    "augmented": [],
+    "other": {},
+  },
+  "rarity": "unique",
+  "requirements": {},
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > unusable-warning matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Marauding Mace",
+  "corrupted": false,
+  "description": [],
+  "itemClass": "One Hand Maces",
+  "itemLevel": 40,
+  "kind": "weapon",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "explicit",
+      "template": "+# to Strength",
+      "text": "+8 to Strength",
+      "values": [
+        8,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "Adds # to # Physical Damage",
+      "text": "Adds 3 to 5 Physical Damage",
+      "values": [
+        3,
+        5,
+      ],
+    },
+  ],
+  "name": "Dire Club",
+  "properties": {
+    "attacksPerSecond": 1.45,
+    "augmented": [],
+    "critChance": 5,
+    "other": {},
+    "physicalDamage": {
+      "max": 31,
+      "min": 19,
+    },
+  },
+  "rarity": "rare",
+  "requirements": {
+    "level": 33,
+    "str": 62,
+  },
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;
+
+exports[`fixtures > waystone matches its snapshot 1`] = `
+{
+  "advanced": false,
+  "baseType": "Waystone (Tier 15)",
+  "corrupted": false,
+  "description": [
+    "Can be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.",
+  ],
+  "itemClass": "Waystones",
+  "itemLevel": 79,
+  "kind": "waystone",
+  "mirrored": false,
+  "mods": [
+    {
+      "kind": "explicit",
+      "template": "Area has patches of Burning Ground",
+      "text": "Area has patches of Burning Ground",
+      "values": [],
+    },
+    {
+      "kind": "explicit",
+      "template": "Monsters deal #% of Damage as Extra Fire",
+      "text": "Monsters deal 19% of Damage as Extra Fire",
+      "values": [
+        19,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "Monsters have #% increased Critical Hit Chance",
+      "text": "Monsters have 35% increased Critical Hit Chance",
+      "values": [
+        35,
+      ],
+    },
+    {
+      "kind": "explicit",
+      "template": "Players are Cursed with Enfeeble",
+      "text": "Players are Cursed with Enfeeble",
+      "values": [],
+    },
+  ],
+  "name": "Ominous Haven",
+  "properties": {
+    "augmented": [
+      "Revives Available",
+      "Item Quantity",
+      "Item Rarity",
+      "Monster Pack Size",
+      "Waystone Drop Chance",
+    ],
+    "other": {
+      "Item Quantity": "+38%",
+      "Item Rarity": "+27%",
+      "Monster Pack Size": "+17%",
+      "Revives Available": "4",
+      "Waystone Drop Chance": "+120%",
+    },
+    "waystoneTier": 15,
+  },
+  "rarity": "rare",
+  "requirements": {},
+  "sanctified": false,
+  "unidentified": false,
+  "unmodifiable": false,
+}
+`;

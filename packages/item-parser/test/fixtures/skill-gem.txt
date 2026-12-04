@@ -1,0 +1,14 @@
+Item Class: Skill Gems
+Rarity: Gem
+Lightning Arrow
+--------
+Bow, Attack, AoE, Projectile, Lightning, Chaining
+Level: 18
+Cost: 22 Mana
+Quality: +20% (augmented)
+--------
+Requires: Level 72, 113 Dex
+--------
+Fires an arrow which causes a lightning burst
+--------
+Place into an allocated Skill Slot in the Skills Panel to gain this skill. Right click to remove from an allocated Skill Slot.

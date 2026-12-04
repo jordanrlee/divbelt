@@ -1,0 +1,13 @@
+Item Class: Support Gems
+Rarity: Gem
+Martial Tempo
+--------
+Support, Attack, Melee
+Level: 1
+Cost Multiplier: 120%
+--------
+Requires: Level 18
+--------
+Supports Melee Attacks, causing them to Attack faster.
+--------
+This is a Support Gem. It does not grant a bonus to your character, but to skills in sockets connected to it.

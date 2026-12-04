@@ -1,0 +1,5097 @@
+{
+  "base_items": {
+    "Metadata/Items/Currency/CurrencyCorrupt": {
+      "domain": "undefined",
+      "drop_level": 35,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Currency/StackableCurrency",
+      "item_class": "StackableCurrency",
+      "name": "Vaal Orb",
+      "properties": {
+        "description": "Modifies an item unpredictably and [Corrupted|Corrupts] it",
+        "directions": "Right click this item then left click an item to corrupt it. Corrupted items cannot be modified again.",
+        "stack_size": 20,
+        "stack_size_currency_tab": 5000
+      },
+      "release_state": "released",
+      "tags": ["currency", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Currency/CurrencyVaal.dds",
+        "id": "CurrencyCorrupt"
+      }
+    },
+    "Metadata/Items/Currency/CurrencyIncursionDoubleCorrupt": {
+      "domain": "undefined",
+      "drop_level": 1,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Currency/StackableCurrency",
+      "item_class": "StackableCurrency",
+      "name": "Architect's Orb",
+      "properties": {
+        "description": "Modifies a [Corrupted] [Equipment] or [Jewel] item unpredictably or destroys it",
+        "directions": "Right click this item then left click on a corrupted item to apply it.",
+        "stack_size": 10,
+        "stack_size_currency_tab": 5000
+      },
+      "release_state": "released",
+      "tags": ["incursion_currency", "currency", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Currency/IncursionCraftingOrbs/IncursionGreaterVaalOrb.dds",
+        "id": "CurrencyIncursionDoubleCorrupt"
+      }
+    },
+    "Metadata/Items/Currency/CurrencyIncursionMutateUnique": {
+      "domain": "undefined",
+      "drop_level": 1,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Currency/StackableCurrency",
+      "item_class": "StackableCurrency",
+      "name": "Vaal Cultivation Orb",
+      "properties": {
+        "description": "Replaces up to 2 modifiers on a [Corrupted] [UniqueCulture|Vaal Unique]\nReplaces other [ItemRarity|Uniques] with a Corrupted Unique of the same Item Class",
+        "directions": "Right click this item then left click on a unique item to apply it.",
+        "stack_size": 10,
+        "stack_size_currency_tab": 5000
+      },
+      "release_state": "released",
+      "tags": ["incursion_currency", "currency", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Currency/IncursionCraftingOrbs/IncursionHistoricVaalOrb.dds",
+        "id": "CurrencyIncursionCorruptUnique_"
+      }
+    },
+    "Metadata/Items/Currency/CurrencyIncursionMutateCorruptionEnchantWeapon": {
+      "domain": "undefined",
+      "drop_level": 1,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Currency/StackableCurrency",
+      "item_class": "StackableCurrency",
+      "name": "Yaomac's Orb of Sacrifice",
+      "properties": {
+        "description": "Upgrades a [Corrupted|Corruption] Enchantment on a [ItemRarity|Rare] Weapon or Quiver\r\nand removes a random Modifier",
+        "directions": "Right click this item then left click on a corrupted item to apply it.",
+        "stack_size": 10,
+        "stack_size_currency_tab": 5000
+      },
+      "release_state": "released",
+      "tags": ["incursion_currency", "currency", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Currency/IncursionCraftingOrbs/IncursionCorruptionOrb1.dds",
+        "id": "CurrencyIncursionMutateCorruptionEnchantWeapon"
+      }
+    },
+    "Metadata/Items/Currency/CurrencyIncursionMutateCorruptionEnchantArmour": {
+      "domain": "undefined",
+      "drop_level": 1,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Currency/StackableCurrency",
+      "item_class": "StackableCurrency",
+      "name": "Kopec's Orb of Sacrifice",
+      "properties": {
+        "description": "Upgrades a [Corrupted|Corruption] Enchantment on a [ItemRarity|Rare] Armour\r\nand removes a random Modifier",
+        "directions": "Right click this item then left click on a corrupted item to apply it.",
+        "stack_size": 10,
+        "stack_size_currency_tab": 5000
+      },
+      "release_state": "released",
+      "tags": ["incursion_currency", "currency", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Currency/IncursionCraftingOrbs/IncursionCorruptionOrb2.dds",
+        "id": "CurrencyIncursionMutateCorruptionEnchantArmour"
+      }
+    },
+    "Metadata/Items/Currency/CurrencyIncursionMutateCorruptionEnchantJewellery": {
+      "domain": "undefined",
+      "drop_level": 1,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Currency/StackableCurrency",
+      "item_class": "StackableCurrency",
+      "name": "Kamasa's Orb of Sacrifice",
+      "properties": {
+        "description": "Upgrades a [Corrupted|Corruption] Enchantment on a [ItemRarity|Rare] Amulet, Ring or Belt\r\nand removes a random Modifier",
+        "directions": "Right click this item then left click on a corrupted item to apply it.",
+        "stack_size": 10,
+        "stack_size_currency_tab": 5000
+      },
+      "release_state": "released",
+      "tags": ["incursion_currency", "currency", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Currency/IncursionCraftingOrbs/IncursionCorruptionOrb3.dds",
+        "id": "CurrencyIncursionMutateCorruptionEnchantJewellery"
+      }
+    },
+    "Metadata/Items/Currency/CurrencyIncursionMutateCorruptionEnchantJewel": {
+      "domain": "undefined",
+      "drop_level": 1,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Currency/StackableCurrency",
+      "item_class": "StackableCurrency",
+      "name": "Yugul's Orb of Sacrifice",
+      "properties": {
+        "description": "Upgrades a [Corrupted|Corruption] Enchantment on a [ItemRarity|Rare] Jewel\r\nand removes a random Modifier",
+        "directions": "Right click this item then left click on a corrupted item to apply it.",
+        "stack_size": 10,
+        "stack_size_currency_tab": 5000
+      },
+      "release_state": "released",
+      "tags": ["incursion_currency", "currency", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Currency/IncursionCraftingOrbs/IncursionCorruptionOrb4.dds",
+        "id": "CurrencyIncursionMutateCorruptionEnchantJewel"
+      }
+    },
+    "Metadata/Items/Currency/CurrencyIncursionWeaponOrArmourQualityHigh": {
+      "domain": "undefined",
+      "drop_level": 1,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Currency/StackableCurrency",
+      "item_class": "StackableCurrency",
+      "name": "Vaal Armourer's Infuser",
+      "properties": {
+        "description": "Improves the [Quality|quality] of an [Armour],\nexceeding maximum quality by up to 10% with a chance of [Corrupted|Corrupting] it",
+        "directions": "Right click this item then left click an armour to apply it. Can only be used on items at or above maximum quality.",
+        "stack_size": 10,
+        "stack_size_currency_tab": 5000
+      },
+      "release_state": "released",
+      "tags": ["quality_currency", "incursion_currency", "currency", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Currency/IncursionCraftingOrbs/VaakArmourersScrap.dds",
+        "id": "CurrencyIncursionWeaponOrArmourQualityHigh"
+      }
+    },
+    "Metadata/Items/Currency/CurrencyIncursionMartialWeaponQuality": {
+      "domain": "undefined",
+      "drop_level": 1,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Currency/StackableCurrency",
+      "item_class": "StackableCurrency",
+      "name": "Vaal Blacksmith's Infuser",
+      "properties": {
+        "description": "Improves the [Quality|quality] of a [MartialWeapon|Martial Weapon],\nexceeding maximum quality by up to 10% with a chance of [Corrupted|Corrupting] it",
+        "directions": "Right click this item then left click a martial weapon to apply it. Can only be used on items at or above maximum quality.",
+        "stack_size": 10,
+        "stack_size_currency_tab": 5000
+      },
+      "release_state": "released",
+      "tags": ["quality_currency", "incursion_currency", "currency", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Currency/IncursionCraftingOrbs/VaalBlacksmithsWhetstone.dds",
+        "id": "CurrencyIncursionMartialWeaponQuality"
+      }
+    },
+    "Metadata/Items/Currency/CurrencyIncursionCasterWeaponQuality": {
+      "domain": "undefined",
+      "drop_level": 1,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Currency/StackableCurrency",
+      "item_class": "StackableCurrency",
+      "name": "Vaal Arcanist's Infuser",
+      "properties": {
+        "description": "Improves the [Quality|quality] of a wand, staff or sceptre,\nexceeding maximum quality by up to 10% with a chance of [Corrupted|Corrupting] it",
+        "directions": "Right click this item then left click a wand, staff or sceptre to apply it. Can only be used on items at or above maximum quality.",
+        "stack_size": 10,
+        "stack_size_currency_tab": 5000
+      },
+      "release_state": "released",
+      "tags": ["quality_currency", "incursion_currency", "currency", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Currency/IncursionCraftingOrbs/VaalArcanistsEtcher.dds",
+        "id": "CurrencyIncursionCasterWeaponQuality"
+      }
+    },
+    "Metadata/Items/Currency/CurrencyIncursionJewelleryQuality": {
+      "domain": "undefined",
+      "drop_level": 1,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Currency/StackableCurrency",
+      "item_class": "StackableCurrency",
+      "name": "Vaal Catalysing Infuser",
+      "properties": {
+        "description": "Improves the [Quality|quality] of a ring or amulet,\nexceeding maximum quality by up to 10% with a chance of [Corrupted|Corrupting] it",
+        "directions": "Right click this item then left click a ring or amulet to apply it. Can only be used on items at or above maximum quality.",
+        "stack_size": 10,
+        "stack_size_currency_tab": 5000
+      },
+      "release_state": "released",
+      "tags": ["quality_currency", "incursion_currency", "currency", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Currency/IncursionCraftingOrbs/VaalCatalyst.dds",
+        "id": "CurrencyIncursionJewelleryQuality___"
+      }
+    },
+    "Metadata/Items/Currency/CurrencyIncursionVaalIncubator": {
+      "domain": "undefined",
+      "drop_level": 1,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Legion/IncubatorStackable",
+      "item_class": "IncubatorStackable",
+      "name": "Vaal Siphoner",
+      "properties": {
+        "description": "Adds a kill threshold to a [Corrupted] [ItemRarity|Rare] [Jewellery] item, when threshold is met\n[VaalSiphoner|Siphons] a random modifier and improves the numeric values of other modifiers",
+        "directions": "Right click this item then left click on a corrupted rare jewellery item to apply it.",
+        "stack_size": 10,
+        "stack_size_currency_tab": 5000
+      },
+      "release_state": "released",
+      "tags": ["incursion_currency", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Currency/IncursionCraftingOrbs/IncursionVaalSiphoner.dds",
+        "id": "CurrencyIncursionVaalIncubator_"
+      }
+    },
+    "Metadata/Items/Jewels/JewelTimeless": {
+      "domain": "misc",
+      "drop_level": 20,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Jewels/AbstractJewel",
+      "item_class": "Jewel",
+      "name": "Timeless Jewel",
+      "properties": {},
+      "release_state": "unique_only",
+      "tags": ["jewel", "intjewel", "dexjewel", "strjewel", "not_for_sale", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Jewels/Timeless.dds",
+        "id": "JewelTimeless"
+      }
+    },
+    "Metadata/Items/Jewels/JewelDex": {
+      "domain": "misc",
+      "drop_level": 20,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Jewels/AbstractJewel",
+      "item_class": "Jewel",
+      "name": "Emerald",
+      "properties": {},
+      "release_state": "released",
+      "tags": ["jewel", "dexjewel", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Jewels/EmeraldJewel.dds",
+        "id": "JewelDex"
+      }
+    },
+    "Metadata/Items/Jewels/JewelDiamond": {
+      "domain": "misc",
+      "drop_level": 20,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Jewels/AbstractJewel",
+      "item_class": "Jewel",
+      "name": "Diamond",
+      "properties": {},
+      "release_state": "released",
+      "tags": ["jewel", "not_for_sale", "strjewel", "dexjewel", "intjewel", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Jewels/DiamondJewel.dds",
+        "id": "JewelDiamond"
+      }
+    },
+    "Metadata/Items/Currency/CurrencyHellscapeRerollRare": {
+      "domain": "undefined",
+      "drop_level": 12,
+      "implicits": [],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Currency/StackableCurrency",
+      "item_class": "StackableCurrency",
+      "name": "Tainted Chaos Orb",
+      "properties": {
+        "description": "Unpredictably either reforges a corrupted rare item with new random modifiers or removes all of its modifiers",
+        "directions": "Right click this item then left click a corrupted rare item to apply it.",
+        "stack_size": 20,
+        "stack_size_currency_tab": 5000
+      },
+      "release_state": "released",
+      "tags": ["currency", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Currency/Hellscape/HellscapeChaosOrb.dds",
+        "id": "CurrencyHellscapeRerollRare"
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2": {
+      "domain": "item",
+      "drop_level": 5,
+      "implicits": [],
+      "inventory_height": 4,
+      "inventory_width": 2,
+      "inherits_from": "Metadata/Items/Weapons/TwoHandWeapons/Bows/AbstractBow",
+      "item_class": "Bow",
+      "name": "Shortbow",
+      "properties": {
+        "attack_time": 800,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 14,
+        "physical_damage_min": 7,
+        "range": 120
+      },
+      "release_state": "released",
+      "tags": ["ezomyte_basetype", "bow", "ranged", "two_hand_weapon", "twohand", "weapon", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow02.dds",
+        "id": "FourBow2"
+      },
+      "requirements": {
+        "dexterity": 12,
+        "intelligence": 0,
+        "level": 5,
+        "strength": 0
+      }
+    },
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr1": {
+      "domain": "item",
+      "drop_level": 1,
+      "implicits": [],
+      "inventory_height": 3,
+      "inventory_width": 2,
+      "inherits_from": "Metadata/Items/Armours/BodyArmours/AbstractBodyArmour",
+      "item_class": "Body Armour",
+      "name": "Rusted Cuirass",
+      "properties": {
+        "armour": {
+          "max": 45,
+          "min": 45
+        },
+        "movement_speed": -500
+      },
+      "release_state": "released",
+      "tags": ["str_armour", "ezomyte_basetype", "body_armour", "armour", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01.dds",
+        "id": "FourBodyStr1"
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      }
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr9": {
+      "domain": "item",
+      "drop_level": 45,
+      "implicits": [],
+      "inventory_height": 4,
+      "inventory_width": 2,
+      "inherits_from": "Metadata/Items/Armours/Shields/AbstractShield",
+      "item_class": "Shield",
+      "name": "Crucible Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 145,
+          "min": 145
+        },
+        "movement_speed": -300,
+        "block": 26
+      },
+      "release_state": "released",
+      "tags": ["str_armour", "str_shield", "karui_basetype", "shield", "armour", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Offhand/Shields/Tower09.dds",
+        "id": "FourShieldStr9_"
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 64
+      },
+      "skills_granted": ["Metadata/Items/Gem/SkillGemShieldBlock"]
+    },
+    "Metadata/Items/Rings/FourRing1": {
+      "domain": "item",
+      "drop_level": 1,
+      "implicits": ["RingImplicitPhysicalDamage1"],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Rings/AbstractRing",
+      "item_class": "Ring",
+      "name": "Iron Ring",
+      "properties": {},
+      "release_state": "released",
+      "tags": ["ring", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Rings/Basetypes/IronRing.dds",
+        "id": "FourRing1"
+      }
+    },
+    "Metadata/Items/Flasks/FourFlaskLife9": {
+      "domain": "flask",
+      "drop_level": 60,
+      "implicits": [],
+      "inventory_height": 2,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Flasks/AbstractLifeFlask",
+      "item_class": "LifeFlask",
+      "name": "Ultimate Life Flask",
+      "properties": {
+        "charges_max": 75,
+        "charges_per_use": 10,
+        "duration": 30,
+        "life_per_use": 920
+      },
+      "release_state": "released",
+      "tags": ["life_flask", "flask", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Flasks/Basetypes/FlaskLife09.dds",
+        "id": "FourFlaskLife9"
+      }
+    },
+    "Metadata/Items/Flasks/FourCharm6": {
+      "domain": "flask",
+      "drop_level": 8,
+      "implicits": ["CharmImplicitUseOnStun1"],
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "inherits_from": "Metadata/Items/Flasks/AbstractUtilityFlask",
+      "item_class": "UtilityFlask",
+      "name": "Stone Charm",
+      "properties": {
+        "charges_max": 40,
+        "charges_per_use": 20,
+        "duration": 30
+      },
+      "release_state": "released",
+      "tags": ["utility_flask", "flask", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Charms/Basetypes/StoneCharm.dds",
+        "id": "FourCharm6"
+      }
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDexInt1": {
+      "domain": "item",
+      "drop_level": 65,
+      "implicits": [],
+      "inventory_height": 2,
+      "inventory_width": 2,
+      "inherits_from": "Metadata/Items/Armours/Gloves/AbstractGloves",
+      "item_class": "Gloves",
+      "name": "Grand Manchettes",
+      "properties": {
+        "armour": {
+          "max": 60,
+          "min": 60
+        },
+        "energy_shield": {
+          "max": 17,
+          "min": 17
+        },
+        "evasion": {
+          "max": 54,
+          "min": 54
+        }
+      },
+      "release_state": "released",
+      "tags": ["str_dex_int_armour", "gloves", "armour", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr01.dds",
+        "id": "FourGlovesStrDexInt1"
+      },
+      "requirements": {
+        "dexterity": 32,
+        "intelligence": 32,
+        "level": 65,
+        "strength": 32
+      }
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDexInt1VerisiumUnique1": {
+      "domain": "item",
+      "drop_level": 65,
+      "implicits": [],
+      "inventory_height": 2,
+      "inventory_width": 2,
+      "inherits_from": "Metadata/Items/Armours/Gloves/AbstractGloves",
+      "item_class": "Gloves",
+      "name": "Runemastered Grand Manchettes",
+      "properties": {
+        "armour": {
+          "max": 30,
+          "min": 30
+        },
+        "energy_shield": {
+          "max": 8,
+          "min": 8
+        },
+        "evasion": {
+          "max": 27,
+          "min": 27
+        },
+        "ward": {
+          "max": 70,
+          "min": 70
+        }
+      },
+      "release_state": "released",
+      "tags": ["str_dex_int_armour", "runeforged", "gloves", "armour", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr01.dds",
+        "id": "FourGlovesStrDexInt1"
+      },
+      "requirements": {
+        "dexterity": 32,
+        "intelligence": 32,
+        "level": 65,
+        "strength": 32
+      }
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique1": {
+      "domain": "item",
+      "drop_level": 65,
+      "implicits": [],
+      "inventory_height": 4,
+      "inventory_width": 2,
+      "inherits_from": "Metadata/Items/Armours/Shields/AbstractShield",
+      "item_class": "Shield",
+      "name": "Runemastered Crucible Tower Shield",
+      "properties": {
+        "ward": {
+          "max": 250,
+          "min": 250
+        },
+        "movement_speed": -300,
+        "block": 26
+      },
+      "release_state": "released",
+      "tags": ["str_armour", "str_shield", "karui_basetype", "runeforged", "shield", "armour", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Offhand/Shields/Tower09.dds",
+        "id": "FourShieldStr9_"
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "skills_granted": ["Metadata/Items/Gem/SkillGemShieldBlock"]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique2": {
+      "domain": "item",
+      "drop_level": 65,
+      "implicits": ["SvalinnVerisiumImplicitRunicWardOnBlock1"],
+      "inventory_height": 4,
+      "inventory_width": 2,
+      "inherits_from": "Metadata/Items/Armours/Shields/AbstractShield",
+      "item_class": "Shield",
+      "name": "Runemastered Crucible Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 100,
+          "min": 100
+        },
+        "ward": {
+          "max": 100,
+          "min": 100
+        },
+        "movement_speed": -300,
+        "block": 26
+      },
+      "release_state": "released",
+      "tags": ["str_armour", "str_shield", "karui_basetype", "runeforged", "shield", "armour", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Offhand/Shields/Tower09.dds",
+        "id": "FourShieldStr9_"
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "skills_granted": ["Metadata/Items/Gem/SkillGemShieldBlock"]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique3": {
+      "domain": "item",
+      "drop_level": 65,
+      "implicits": [],
+      "inventory_height": 4,
+      "inventory_width": 2,
+      "inherits_from": "Metadata/Items/Armours/Shields/AbstractShield",
+      "item_class": "Shield",
+      "name": "Runemastered Crucible Tower Shield",
+      "properties": {
+        "evasion": {
+          "max": 148,
+          "min": 148
+        },
+        "ward": {
+          "max": 35,
+          "min": 35
+        },
+        "movement_speed": -300,
+        "block": 26
+      },
+      "release_state": "released",
+      "tags": ["str_armour", "str_shield", "karui_basetype", "runeforged", "shield", "armour", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Offhand/Shields/Tower09.dds",
+        "id": "FourShieldStr9_"
+      },
+      "requirements": {
+        "dexterity": 91,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "skills_granted": ["Metadata/Items/Gem/SkillGemParry"]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique4": {
+      "domain": "item",
+      "drop_level": 65,
+      "implicits": ["SvalinnVerisiumImplicitManaBeforeLife1"],
+      "inventory_height": 4,
+      "inventory_width": 2,
+      "inherits_from": "Metadata/Items/Armours/Shields/AbstractShield",
+      "item_class": "Shield",
+      "name": "Runemastered Crucible Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 162,
+          "min": 162
+        },
+        "ward": {
+          "max": 35,
+          "min": 35
+        },
+        "movement_speed": -300,
+        "block": 26
+      },
+      "release_state": "released",
+      "tags": ["str_armour", "str_shield", "karui_basetype", "runeforged", "shield", "armour", "default"],
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Offhand/Shields/Tower09.dds",
+        "id": "FourShieldStr9_"
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "skills_granted": ["Metadata/Items/Gem/SkillGemShieldBlock"]
+    }
+  },
+  "mods": {
+    "CorruptionLocalIncreasedPhysicalDamageReductionRatingPercent1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["DefencesPercent"],
+      "implicit_tags": ["defences", "armour"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_reduction_rating_+%",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "text": "(15-25)% increased [Armour|Armour]",
+      "type": "LocalPhysicalDamageReductionRatingPercent",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalIncreasedEvasionRatingPercent1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["DefencesPercent"],
+      "implicit_tags": ["defences", "evasion"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_evasion_rating_+%",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "text": "(15-25)% increased [Evasion|Evasion] Rating",
+      "type": "LocalEvasionRatingIncreasePercent",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalIncreasedEnergyShieldPercent1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["DefencesPercent"],
+      "implicit_tags": ["defences", "energy_shield"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "text": "(15-25)% increased [EnergyShield|Energy Shield]",
+      "type": "LocalEnergyShieldPercent",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalIncreasedArmourAndEvasion1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["DefencesPercent"],
+      "implicit_tags": ["defences", "armour", "evasion"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_armour_and_evasion_+%",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "text": "(15-25)% increased [Armour|Armour] and [Evasion|Evasion]",
+      "type": "LocalArmourAndEvasion",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalIncreasedArmourAndEnergyShield1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["DefencesPercent"],
+      "implicit_tags": ["defences", "armour", "energy_shield"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_armour_and_energy_shield_+%",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "text": "(15-25)% increased [Armour|Armour] and [EnergyShield|Energy Shield]",
+      "type": "LocalArmourAndEnergyShield",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalIncreasedEvasionAndEnergyShield1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["DefencesPercent"],
+      "implicit_tags": ["defences", "evasion", "energy_shield"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_evasion_and_energy_shield_+%",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "text": "(15-25)% increased [Evasion] and [EnergyShield|Energy Shield]",
+      "type": "LocalEvasionAndEnergyShield",
+      "grants_skill_gems": []
+    },
+    "CorruptionReducedLocalAttributeRequirements1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LocalAttributeRequirements"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -10,
+          "min": -20
+        }
+      ],
+      "text": "(20-10)% reduced [Attributes|Attribute] Requirements",
+      "type": "LocalAttributeRequirements",
+      "grants_skill_gems": []
+    },
+    "CorruptionAdditionalPhysicalDamageReduction1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ReducedPhysicalDamageTaken"],
+      "implicit_tags": ["physical"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_additional_physical_damage_reduction_%",
+          "max": 5,
+          "min": 3
+        }
+      ],
+      "text": "(3-5)% additional [Physical] Damage Reduction",
+      "type": "ReducedPhysicalDamageTaken",
+      "grants_skill_gems": []
+    },
+    "CorruptionDamageTakenGainedAsLife1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["DamageTakenGainedAsLife"],
+      "implicit_tags": ["resource", "life"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "damage_taken_goes_to_life_over_4_seconds_%",
+          "max": 20,
+          "min": 10
+        }
+      ],
+      "text": "(10-20)% of Damage taken [Recoup|Recouped] as Life",
+      "type": "DamageTakenGainedAsLife",
+      "grants_skill_gems": []
+    },
+    "CorruptionDamageTakenGainedAsMana1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["PercentDamageGoesToMana"],
+      "implicit_tags": ["resource", "life", "mana"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "damage_taken_goes_to_mana_%",
+          "max": 20,
+          "min": 10
+        }
+      ],
+      "text": "(10-20)% of Damage taken [Recoup|Recouped] as Mana",
+      "type": "PercentDamageGoesToMana",
+      "grants_skill_gems": []
+    },
+    "CorruptionLifeLeech1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LifeLeech"],
+      "implicit_tags": ["resource", "life", "physical", "attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_leech_from_physical_attack_damage_permyriad",
+          "max": 300,
+          "min": 300
+        }
+      ],
+      "text": "[LifeLeech|Leech] 3% of [Physical] [Attack] Damage as Life",
+      "type": "LifeLeechPermyriad",
+      "grants_skill_gems": []
+    },
+    "CorruptionManaLeech1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ManaLeech"],
+      "implicit_tags": ["resource", "mana", "physical", "attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_leech_from_physical_attack_damage_permyriad",
+          "max": 200,
+          "min": 200
+        }
+      ],
+      "text": "[ManaLeech|Leech] 2% of [Physical] [Attack] Damage as Mana",
+      "type": "ManaLeechPermyriad",
+      "grants_skill_gems": []
+    },
+    "CorruptionMaximumElementalResistance1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["MaximumResistances"],
+      "implicit_tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "fire_resistance",
+        "lightning_resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "resistance"
+      ],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_maximum_all_elemental_resistances_%",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "+1% to all [MaximumResistances|Maximum Elemental Resistances]",
+      "type": "MaximumElementalResistance",
+      "grants_skill_gems": []
+    },
+    "CorruptionIncreasedLife1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreasedLife"],
+      "implicit_tags": ["resource", "life"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "max": 40,
+          "min": 30
+        }
+      ],
+      "text": "+(30-40) to maximum Life",
+      "type": "IncreasedLife",
+      "grants_skill_gems": []
+    },
+    "CorruptionIncreasedMana1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreasedMana"],
+      "implicit_tags": ["resource", "mana"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 25,
+          "min": 20
+        }
+      ],
+      "text": "+(20-25) to maximum Mana",
+      "type": "IncreasedMana",
+      "grants_skill_gems": []
+    },
+    "CorruptionIncreasedPhysicalDamageReductionRatingPercent1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreasedPhysicalDamageReductionRatingPercent"],
+      "implicit_tags": ["defences", "armour"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "physical_damage_reduction_rating_+%",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "text": "(15-25)% increased [Armour]",
+      "type": "GlobalPhysicalDamageReductionRatingPercent",
+      "grants_skill_gems": []
+    },
+    "CorruptionIncreasedEvasionRatingPercent1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["EvasionRatingPercent"],
+      "implicit_tags": ["defences", "evasion"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "evasion_rating_+%",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "text": "(15-25)% increased [Evasion|Evasion Rating]",
+      "type": "GlobalEvasionRatingPercent",
+      "grants_skill_gems": []
+    },
+    "CorruptionIncreasedEnergyShieldPercent1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["EnergyShieldPercent"],
+      "implicit_tags": ["defences", "energy_shield"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "maximum_energy_shield_+%",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "text": "(15-25)% increased maximum [EnergyShield|Energy Shield]",
+      "type": "GlobalEnergyShieldPercent",
+      "grants_skill_gems": []
+    },
+    "CorruptionThornsDamageIncrease1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["Thorns"],
+      "implicit_tags": ["damage"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "thorns_damage_+%",
+          "max": 50,
+          "min": 40
+        }
+      ],
+      "text": "(40-50)% increased [Thorns|Thorns] damage",
+      "type": "ThornsDamageIncrease",
+      "grants_skill_gems": []
+    },
+    "CorruptionChaosResistance1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ChaosResistance"],
+      "implicit_tags": ["chaos_resistance", "chaos", "resistance"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "max": 19,
+          "min": 13
+        }
+      ],
+      "text": "+(13-19)% to [Resistances|Chaos Resistance]",
+      "type": "ChaosResistance",
+      "grants_skill_gems": []
+    },
+    "CorruptionFireResistance1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["FireResistance"],
+      "implicit_tags": ["elemental_resistance", "fire_resistance", "elemental", "fire", "resistance"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "max": 25,
+          "min": 20
+        }
+      ],
+      "text": "+(20-25)% to [Resistances|Fire Resistance]",
+      "type": "FireResistance",
+      "grants_skill_gems": []
+    },
+    "CorruptionColdResistance1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ColdResistance"],
+      "implicit_tags": ["cold_resistance", "elemental_resistance", "elemental", "cold", "resistance"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "max": 25,
+          "min": 20
+        }
+      ],
+      "text": "+(20-25)% to [Resistances|Cold Resistance]",
+      "type": "ColdResistance",
+      "grants_skill_gems": []
+    },
+    "CorruptionLightningResistance1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LightningResistance"],
+      "implicit_tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "max": 25,
+          "min": 20
+        }
+      ],
+      "text": "+(20-25)% to [Resistances|Lightning Resistance]",
+      "type": "LightningResistance",
+      "grants_skill_gems": []
+    },
+    "CorruptionMaximumFireResistance1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["MaximumFireResist"],
+      "implicit_tags": ["elemental_resistance", "fire_resistance", "elemental", "fire", "resistance"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_fire_damage_resistance_%",
+          "max": 3,
+          "min": 1
+        }
+      ],
+      "text": "+(1-3)% to [MaximumResistances|Maximum Fire Resistance]",
+      "type": "MaximumFireResist",
+      "grants_skill_gems": []
+    },
+    "CorruptionMaximumColdResistance1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["MaximumColdResist"],
+      "implicit_tags": ["cold_resistance", "elemental_resistance", "elemental", "cold", "resistance"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_cold_damage_resistance_%",
+          "max": 3,
+          "min": 1
+        }
+      ],
+      "text": "+(1-3)% to [MaximumResistances|Maximum Cold Resistance]",
+      "type": "MaximumColdResist",
+      "grants_skill_gems": []
+    },
+    "CorruptionMaximumLightningResistance1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["MaximumLightningResistance"],
+      "implicit_tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_lightning_damage_resistance_%",
+          "max": 3,
+          "min": 1
+        }
+      ],
+      "text": "+(1-3)% to [MaximumResistances|Maximum Lightning Resistance]",
+      "type": "MaximumLightningResistance",
+      "grants_skill_gems": []
+    },
+    "CorruptionIncreasedSpirit1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["BaseSpirit"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_spirit_from_equipment",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "+(20-30) to [Spirit|Spirit]",
+      "type": "BaseSpirit",
+      "grants_skill_gems": []
+    },
+    "CorruptionFirePenetration1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["FireResistancePenetration"],
+      "implicit_tags": ["elemental_damage", "damage", "elemental", "fire"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_reduce_enemy_fire_resistance_%",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "Damage [Penetration|Penetrates] (10-15)% [Resistances|Fire Resistance]",
+      "type": "FireResistancePenetration",
+      "grants_skill_gems": []
+    },
+    "CorruptionColdPenetration1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ColdResistancePenetration"],
+      "implicit_tags": ["elemental_damage", "damage", "elemental", "cold"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_reduce_enemy_cold_resistance_%",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "Damage [Penetration|Penetrates] (10-15)% [Resistances|Cold Resistance]",
+      "type": "ColdResistancePenetration",
+      "grants_skill_gems": []
+    },
+    "CorruptionLightningPenetration1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LightningResistancePenetration"],
+      "implicit_tags": ["elemental_damage", "damage", "elemental", "lightning"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_reduce_enemy_lightning_resistance_%",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "Damage [Penetration|Penetrates] (10-15)% [Resistances|Lightning Resistance]",
+      "type": "LightningResistancePenetration",
+      "grants_skill_gems": []
+    },
+    "CorruptionArmourBreak1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ArmourBreak"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "armour_break_amount_+%",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "[ArmourBreak|Break] (10-15)% increased [Armour|Armour]",
+      "type": "ArmourBreak",
+      "grants_skill_gems": []
+    },
+    "CorruptionGoldFoundIncrease1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ItemFoundRarityIncrease"],
+      "implicit_tags": ["drop"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "gold_+%_from_enemies",
+          "max": 10,
+          "min": 5
+        }
+      ],
+      "text": "(5-10)% increased Quantity of Gold Dropped by Slain Enemies",
+      "type": "GoldFoundIncrease",
+      "grants_skill_gems": []
+    },
+    "CorruptionMaximumEnduranceCharges1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["MaximumEnduranceCharges"],
+      "implicit_tags": ["endurance_charge"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "max_endurance_charges",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "+1 to Maximum [Charges|Endurance Charges]",
+      "type": "MaximumEnduranceCharges",
+      "grants_skill_gems": []
+    },
+    "CorruptionMaximumFrenzyCharges1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["MaximumFrenzyCharges"],
+      "implicit_tags": ["frenzy_charge"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "max_frenzy_charges",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "+1 to Maximum [Charges|Frenzy Charges]",
+      "type": "MaximumFrenzyCharges",
+      "grants_skill_gems": []
+    },
+    "CorruptionMaximumPowerCharges1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreasedMaximumPowerCharges"],
+      "implicit_tags": ["power_charge"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "max_power_charges",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "+1 to Maximum [Charges|Power Charges]",
+      "type": "MaximumPowerCharges",
+      "grants_skill_gems": []
+    },
+    "CorruptionIncreasedAccuracy1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreasedAccuracy"],
+      "implicit_tags": ["attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "max": 100,
+          "min": 50
+        }
+      ],
+      "text": "+(50-100) to [Accuracy|Accuracy] Rating",
+      "type": "IncreasedAccuracy",
+      "grants_skill_gems": []
+    },
+    "CorruptionMovementVelocity1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["MovementVelocity"],
+      "implicit_tags": ["speed"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_movement_velocity_+%",
+          "max": 5,
+          "min": 3
+        }
+      ],
+      "text": "(3-5)% increased Movement Speed",
+      "type": "MovementVelocity",
+      "grants_skill_gems": []
+    },
+    "CorruptionIncreasedStunThreshold1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreasedStunThreshold"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "stun_threshold_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "(20-30)% increased [StunThreshold|Stun Threshold]",
+      "type": "IncreasedStunThreshold",
+      "grants_skill_gems": []
+    },
+    "CorruptionIncreasedFreezeThreshold1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["FreezeThreshold"],
+      "implicit_tags": ["elemental", "cold", "ailment"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "freeze_threshold_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "(20-30)% increased [FreezeThreshold|Freeze Threshold]",
+      "type": "FreezeThreshold",
+      "grants_skill_gems": []
+    },
+    "CorruptionSlowPotency1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["SlowPotency"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_slow_potency_+%",
+          "max": -20,
+          "min": -30
+        }
+      ],
+      "text": "(30-20)% reduced [Slow|Slowing] Potency of [Debuff|Debuffs] on You",
+      "type": "SlowPotency",
+      "grants_skill_gems": []
+    },
+    "CorruptionLifeRegenerationPercent1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LifeRegenerationRatePercentage"],
+      "implicit_tags": ["resource", "life"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "life_regeneration_rate_per_minute_%",
+          "max": 120,
+          "min": 60
+        }
+      ],
+      "text": "Regenerate (1-2)% of maximum Life per second",
+      "type": "LifeRegenerationRatePercentage",
+      "grants_skill_gems": []
+    },
+    "CorruptionLifeRegenerationRate1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LifeRegenerationRate"],
+      "implicit_tags": ["resource", "life"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "life_regeneration_rate_+%",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "text": "(15-25)% increased Life Regeneration rate",
+      "type": "LifeRegenerationRate",
+      "grants_skill_gems": []
+    },
+    "CorruptionManaRegeneration1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ManaRegeneration"],
+      "implicit_tags": ["resource", "mana"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "(20-30)% increased Mana Regeneration Rate",
+      "type": "ManaRegeneration",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalBlockChance1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreasedShieldBlockPercentage"],
+      "implicit_tags": ["block"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_block_chance_+%",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "(10-15)% increased [Block] chance",
+      "type": "LocalIncreasedBlockPercentage",
+      "grants_skill_gems": []
+    },
+    "CorruptionMaximumBlockChance1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["MaximumBlockChance"],
+      "implicit_tags": ["block"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_maximum_block_%",
+          "max": 3,
+          "min": 3
+        }
+      ],
+      "text": "+3% to maximum [Block] chance",
+      "type": "MaximumBlockChance",
+      "grants_skill_gems": []
+    },
+    "CorruptionGainLifeOnBlock1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["GainLifeOnBlock"],
+      "implicit_tags": ["block", "resource", "life"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "life_gained_on_block",
+          "max": 25,
+          "min": 20
+        }
+      ],
+      "text": "(20-25) Life gained when you [Block|Block]",
+      "type": "GainLifeOnBlock",
+      "grants_skill_gems": []
+    },
+    "CorruptionGainManaOnBlock1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["GainManaOnBlock"],
+      "implicit_tags": ["block", "resource", "mana"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "mana_gained_on_block",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "(10-15) Mana gained when you [Block|Block]",
+      "type": "GainManaOnBlock",
+      "grants_skill_gems": []
+    },
+    "CorruptionAllResistances1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["AllResistances"],
+      "implicit_tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "fire_resistance",
+        "lightning_resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "resistance"
+      ],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_resist_all_elements_%",
+          "max": 10,
+          "min": 5
+        }
+      ],
+      "text": "+(5-10)% to all [ElementalDamage|Elemental] [Resistances]",
+      "type": "AllResistances",
+      "grants_skill_gems": []
+    },
+    "CorruptionGlobalFireSpellGemsLevel1": {
+      "adds_tags": [
+        "no_cold_spell_mods",
+        "no_lightning_spell_mods",
+        "no_chaos_spell_mods",
+        "no_physical_spell_mods"
+      ],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreaseSocketedGemLevel"],
+      "implicit_tags": ["elemental", "fire", "caster", "gem"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "+1 to Level of all [Fire|Fire] [Spell|Spell] Skills",
+      "type": "GlobalIncreaseFireSpellSkillGemLevel",
+      "grants_skill_gems": []
+    },
+    "CorruptionGlobalColdSpellGemsLevel1": {
+      "adds_tags": [
+        "no_fire_spell_mods",
+        "no_lightning_spell_mods",
+        "no_chaos_spell_mods",
+        "no_physical_spell_mods"
+      ],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreaseSocketedGemLevel"],
+      "implicit_tags": ["elemental", "cold", "caster", "gem"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "+1 to Level of all [Cold|Cold] [Spell|Spell] Skills",
+      "type": "GlobalIncreaseColdSpellSkillGemLevel",
+      "grants_skill_gems": []
+    },
+    "CorruptionGlobalLightningSpellGemsLevel1": {
+      "adds_tags": [
+        "no_fire_spell_mods",
+        "no_cold_spell_mods",
+        "no_chaos_spell_mods",
+        "no_physical_spell_mods"
+      ],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreaseSocketedGemLevel"],
+      "implicit_tags": ["elemental", "lightning", "caster", "gem"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "+1 to Level of all [Lightning|Lightning] [Spell|Spell] Skills",
+      "type": "GlobalIncreaseLightningSpellSkillGemLevel",
+      "grants_skill_gems": []
+    },
+    "CorruptionGlobalChaosSpellGemsLevel1": {
+      "adds_tags": [
+        "no_fire_spell_mods",
+        "no_cold_spell_mods",
+        "no_lightning_spell_mods",
+        "no_physical_spell_mods"
+      ],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreaseSocketedGemLevel"],
+      "implicit_tags": ["chaos", "caster", "gem"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "+1 to Level of all [Chaos|Chaos] [Spell|Spell] Skills",
+      "type": "GlobalIncreaseChaosSpellSkillGemLevel",
+      "grants_skill_gems": []
+    },
+    "CorruptionGlobalPhysicalSpellGemsLevel1": {
+      "adds_tags": [
+        "no_fire_spell_mods",
+        "no_cold_spell_mods",
+        "no_lightning_spell_mods",
+        "no_chaos_spell_mods"
+      ],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreaseSocketedGemLevel"],
+      "implicit_tags": ["physical", "caster", "gem"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "physical_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "+1 to Level of all [Physical|Physical] [Spell|Spell] Skills",
+      "type": "GlobalIncreasePhysicalSpellSkillGemLevel",
+      "grants_skill_gems": []
+    },
+    "CorruptionGlobalMinionSkillGemsLevel1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreaseSocketedGemLevel"],
+      "implicit_tags": ["minion", "gem"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "minion_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "+1 to Level of all [Minion|Minion] Skills",
+      "type": "GlobalIncreaseMinionSpellSkillGemLevel",
+      "grants_skill_gems": []
+    },
+    "CorruptionGlobalMeleeSkillGemsLevel1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreaseSocketedGemLevel"],
+      "implicit_tags": ["attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "melee_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "+1 to Level of all [Melee|Melee] Skills",
+      "type": "GlobalIncreaseMeleeSkillGemLevel",
+      "grants_skill_gems": []
+    },
+    "CorruptionGlobalTrapSkillGemsLevel1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreaseSocketedGemLevel"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "belt",
+          "weight": 0
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "trap_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "+1 to Level of all Trap Skill Gems",
+      "type": "GlobalIncreaseTrapSkillGemLevel",
+      "grants_skill_gems": []
+    },
+    "CorruptionItemFoundRarityIncrease1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ItemFoundRarityIncrease"],
+      "implicit_tags": ["drop"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_item_found_rarity_+%",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "(10-15)% increased [ItemRarity|Rarity of Items] found",
+      "type": "ItemFoundRarityIncrease",
+      "grants_skill_gems": []
+    },
+    "CorruptionAllDamage1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["AllDamage"],
+      "implicit_tags": ["damage"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "damage_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "(20-30)% increased Damage",
+      "type": "AllDamage",
+      "grants_skill_gems": []
+    },
+    "CorruptionIncreasedSkillSpeed1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreasedSpeed"],
+      "implicit_tags": ["speed"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "skill_speed_+%",
+          "max": 6,
+          "min": 4
+        }
+      ],
+      "text": "(4-6)% increased [SkillSpeed|Skill Speed]",
+      "type": "IncreasedSkillSpeed",
+      "grants_skill_gems": []
+    },
+    "CorruptionCriticalStrikeMultiplier1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["CriticalStrikeMultiplier"],
+      "implicit_tags": ["damage", "critical"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_critical_strike_multiplier_+",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "text": "(15-20)% increased [CriticalDamageBonus|Critical Damage Bonus]",
+      "type": "CriticalStrikeMultiplier",
+      "grants_skill_gems": []
+    },
+    "CorruptionGlobalSkillGemLevel1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreaseSocketedGemLevel"],
+      "implicit_tags": ["gem"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "all_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "+1 to Level of all Skills",
+      "type": "GlobalSkillGemLevel",
+      "grants_skill_gems": []
+    },
+    "CorruptionStrength1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["Strength"],
+      "implicit_tags": ["attribute"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "+(10-15) to [Strength|Strength]",
+      "type": "Strength",
+      "grants_skill_gems": []
+    },
+    "CorruptionDexterity1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["Dexterity"],
+      "implicit_tags": ["attribute"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "+(10-15) to [Dexterity|Dexterity]",
+      "type": "Dexterity",
+      "grants_skill_gems": []
+    },
+    "CorruptionIntelligence1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["Intelligence"],
+      "implicit_tags": ["attribute"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "+(10-15) to [Intelligence|Intelligence]",
+      "type": "Intelligence",
+      "grants_skill_gems": []
+    },
+    "CorruptionIncreasedSlowEffect1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["SlowEffect"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_debuff_slow_magnitude_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "[Debuff|Debuffs] you inflict have (20-30)% increased [SlowMagnitudeModifier|Slow Magnitude]",
+      "type": "SlowEffect",
+      "grants_skill_gems": []
+    },
+    "CorruptionWeaponSwapSpeed1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["WeaponSwapSpeed"],
+      "implicit_tags": ["attack", "speed"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "weapon_swap_speed_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "(20-30)% increased Weapon Swap Speed",
+      "type": "WeaponSwapSpeed",
+      "grants_skill_gems": []
+    },
+    "CorruptionLifeFlaskChargeGeneration1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["FlaskChargeGeneration"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "generate_x_charges_for_life_flasks_per_minute",
+          "max": 10,
+          "min": 5
+        }
+      ],
+      "text": "Life [Flask|Flasks] gain (0.08-0.17) charges per Second",
+      "type": "LifeFlaskChargeGeneration",
+      "grants_skill_gems": []
+    },
+    "CorruptionManaFlaskChargeGeneration1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["FlaskChargeGeneration"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "generate_x_charges_for_mana_flasks_per_minute",
+          "max": 10,
+          "min": 5
+        }
+      ],
+      "text": "Mana [Flask|Flasks] gain (0.08-0.17) charges per Second",
+      "type": "ManaFlaskChargeGeneration",
+      "grants_skill_gems": []
+    },
+    "CorruptionCharmChargeGeneration1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["FlaskChargeGeneration"],
+      "implicit_tags": ["charm"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "generate_x_charges_for_charms_per_minute",
+          "max": 10,
+          "min": 5
+        }
+      ],
+      "text": "[Charm|Charms] gain (0.08-0.17) charges per Second",
+      "type": "CharmChargeGeneration",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalIncreasedPhysicalDamagePercent1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LocalPhysicalDamagePercent"],
+      "implicit_tags": ["physical_damage", "damage", "physical", "attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "text": "(15-25)% increased [Physical] Damage",
+      "type": "LocalPhysicalDamagePercent",
+      "grants_skill_gems": []
+    },
+    "CorruptionSpellDamageOnWeapon1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["WeaponCasterDamagePrefix"],
+      "implicit_tags": ["caster_damage", "damage", "caster"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "(20-30)% increased [Spell] Damage",
+      "type": "WeaponSpellDamage",
+      "grants_skill_gems": []
+    },
+    "CorruptionSpellDamageOnTwoHandWeapon1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["WeaponCasterDamagePrefix"],
+      "implicit_tags": ["caster_damage", "damage", "caster"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 60,
+          "min": 40
+        }
+      ],
+      "text": "(40-60)% increased [Spell] Damage",
+      "type": "WeaponSpellDamage",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalIncreasedSpiritPercent1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LocalIncreasedSpiritPercent"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_spirit_+%",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "text": "(15-25)% increased [Spirit|Spirit]",
+      "type": "LocalIncreasedSpiritPercent",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalAddedFireDamage1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["FireDamage"],
+      "implicit_tags": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "one_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "max": 14,
+          "min": 9
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "max": 22,
+          "min": 15
+        }
+      ],
+      "text": "Adds (9-14) to (15-22) [Fire|Fire] Damage",
+      "type": "LocalFireDamage",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalAddedFireDamageTwoHand1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["FireDamage"],
+      "implicit_tags": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "max": 20,
+          "min": 13
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "max": 31,
+          "min": 21
+        }
+      ],
+      "text": "Adds (13-20) to (21-31) [Fire|Fire] Damage",
+      "type": "LocalFireDamage",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalAddedColdDamage1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ColdDamage"],
+      "implicit_tags": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "one_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "max": 12,
+          "min": 8
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "max": 19,
+          "min": 13
+        }
+      ],
+      "text": "Adds (8-12) to (13-19) [Cold|Cold] Damage",
+      "type": "LocalColdDamage",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalAddedColdDamageTwoHand1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ColdDamage"],
+      "implicit_tags": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "max": 17,
+          "min": 11
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "max": 26,
+          "min": 18
+        }
+      ],
+      "text": "Adds (11-17) to (18-26) [Cold|Cold] Damage",
+      "type": "LocalColdDamage",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalAddedLightningDamage1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LightningDamage"],
+      "implicit_tags": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "one_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "max": 2,
+          "min": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "max": 43,
+          "min": 29
+        }
+      ],
+      "text": "Adds (1-2) to (29-43) [Lightning|Lightning] Damage",
+      "type": "LocalLightningDamage",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalAddedLightningDamageTwoHand1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LightningDamage"],
+      "implicit_tags": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "max": 3,
+          "min": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "max": 61,
+          "min": 41
+        }
+      ],
+      "text": "Adds (1-3) to (41-61) [Lightning|Lightning] Damage",
+      "type": "LocalLightningDamage",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalAddedChaosDamage1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LocalChaosDamage"],
+      "implicit_tags": ["chaos_damage", "damage", "chaos", "attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "one_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_chaos_damage",
+          "max": 11,
+          "min": 7
+        },
+        {
+          "id": "local_maximum_added_chaos_damage",
+          "max": 18,
+          "min": 12
+        }
+      ],
+      "text": "Adds (7-11) to (12-18) [Chaos] damage",
+      "type": "LocalChaosDamage",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalAddedChaosDamageTwoHand1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LocalChaosDamage"],
+      "implicit_tags": ["chaos_damage", "damage", "chaos", "attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_chaos_damage",
+          "max": 16,
+          "min": 10
+        },
+        {
+          "id": "local_maximum_added_chaos_damage",
+          "max": 25,
+          "min": 17
+        }
+      ],
+      "text": "Adds (10-16) to (17-25) [Chaos] damage",
+      "type": "LocalChaosDamage",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalIncreasedAttackSpeed1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreasedAttackSpeed"],
+      "implicit_tags": ["attack", "speed"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "max": 8,
+          "min": 6
+        }
+      ],
+      "text": "(6-8)% increased [Attack] Speed",
+      "type": "LocalIncreasedAttackSpeed",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalCriticalStrikeMultiplier1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["CriticalStrikeMultiplier"],
+      "implicit_tags": ["damage", "attack", "critical"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "max": 10,
+          "min": 5
+        }
+      ],
+      "text": "+(5-10)% to [CriticalDamageBonus|Critical Damage Bonus]",
+      "type": "LocalCriticalStrikeMultiplier",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalStunDamageIncrease1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["StunDamageIncrease"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "Causes (20-30)% increased [Stun|Stun] Buildup",
+      "type": "LocalStunDamageIncrease",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalWeaponRangeIncrease1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["MeleeWeaponAndUnarmedRange"],
+      "implicit_tags": ["attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_+%_weapon_range",
+          "max": 20,
+          "min": 10
+        }
+      ],
+      "text": "(10-20)% increased [Melee] [Strike] Range with this weapon",
+      "type": "LocalWeaponRangeIncrease",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalChanceToBleed1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LocalChanceToBleed"],
+      "implicit_tags": ["bleed", "physical", "attack", "ailment"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_chance_to_bleed_on_hit_%",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "(10-15)% chance to cause [Bleeding|Bleeding] on [Hit]",
+      "type": "LocalChanceToBleed",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalChanceToPoison1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LocalChanceToPoisonOnHit"],
+      "implicit_tags": ["poison", "chaos", "attack", "ailment"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_poison_on_hit_%",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "(10-15)% chance to [Poison] on [Hit] with this weapon",
+      "type": "LocalChanceToPoisonOnHit",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalRageOnHit1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["RageOnHit"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_gain_X_rage_on_hit",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "Grants 1 [Rage|Rage] on [Hit]",
+      "type": "LocalRageOnHit",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalChanceToMaim1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LocalMaimOnHit"],
+      "implicit_tags": ["attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_maim_on_hit_%",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "(10-15)% chance to [Maim|Maim] on [Hit]",
+      "type": "LocalChanceToMaim",
+      "grants_skill_gems": []
+    },
+    "CorruptionLocalChanceToBlind1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["BlindingHit"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_chance_to_blind_on_hit_%",
+          "max": 10,
+          "min": 5
+        }
+      ],
+      "text": "(5-10)% chance to Blind Enemies on hit",
+      "type": "BlindingHit",
+      "grants_skill_gems": []
+    },
+    "CorruptionWeaponElementalDamage1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreasedWeaponElementalDamagePercent"],
+      "implicit_tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "one_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "(20-30)% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]",
+      "type": "IncreasedWeaponElementalDamagePercent",
+      "grants_skill_gems": []
+    },
+    "CorruptionWeaponElementalDamageTwoHand1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreasedWeaponElementalDamagePercent"],
+      "implicit_tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "max": 50,
+          "min": 40
+        }
+      ],
+      "text": "(40-50)% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]",
+      "type": "IncreasedWeaponElementalDamagePercent",
+      "grants_skill_gems": []
+    },
+    "CorruptionAdditionalArrows1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["AdditionalArrows"],
+      "implicit_tags": ["attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "number_of_additional_arrows",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "Bow [Attack|Attacks] fire an additional Arrow",
+      "type": "AdditionalArrows",
+      "grants_skill_gems": []
+    },
+    "CorruptionAdditionalAmmo1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["AdditionalAmmo"],
+      "implicit_tags": ["attack"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_number_of_crossbow_bolts",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "Loads an additional bolt",
+      "type": "AdditionalAmmo",
+      "grants_skill_gems": []
+    },
+    "CorruptionIgniteChanceIncrease1": {
+      "adds_tags": ["no_cold_spell_mods", "no_lightning_spell_mods", "no_chaos_spell_mods"],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IgniteChanceIncrease"],
+      "implicit_tags": ["elemental", "fire", "ailment"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "ignite_chance_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "(20-30)% increased [Flammability] [BuffMagnitude|Magnitude]",
+      "type": "IgniteChanceIncrease",
+      "grants_skill_gems": []
+    },
+    "CorruptionFreezeDamageIncrease1": {
+      "adds_tags": ["no_fire_spell_mods", "no_lightning_spell_mods", "no_chaos_spell_mods"],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["FreezeDamageIncrease"],
+      "implicit_tags": ["elemental", "cold", "ailment"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "hit_damage_freeze_multiplier_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "(20-30)% increased [Freeze|Freeze] Buildup",
+      "type": "FreezeDamageIncrease",
+      "grants_skill_gems": []
+    },
+    "CorruptionShockChanceIncrease1": {
+      "adds_tags": ["no_fire_spell_mods", "no_cold_spell_mods", "no_chaos_spell_mods"],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ShockChanceIncrease"],
+      "implicit_tags": ["elemental", "lightning", "ailment"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "shock_chance_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "(20-30)% increased chance to [Shock]",
+      "type": "ShockChanceIncrease",
+      "grants_skill_gems": []
+    },
+    "CorruptionSpellCriticalStrikeChance1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["SpellCriticalStrikeChanceIncrease"],
+      "implicit_tags": ["caster_critical", "caster", "critical"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "(20-30)% increased [Critical|Critical Hit Chance] for [Spell|Spells]",
+      "type": "SpellCriticalStrikeChance",
+      "grants_skill_gems": []
+    },
+    "CorruptionLifeGainedFromEnemyDeath1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LifeGainedFromEnemyDeath"],
+      "implicit_tags": ["resource", "life"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 25,
+          "min": 20
+        }
+      ],
+      "text": "Gain (20-25) Life per enemy killed",
+      "type": "LifeGainedFromEnemyDeath",
+      "grants_skill_gems": []
+    },
+    "CorruptionManaGainedFromEnemyDeath1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ManaGainedFromEnemyDeath"],
+      "implicit_tags": ["resource", "mana"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "Gain (10-15) Mana per enemy killed",
+      "type": "ManaGainedFromEnemyDeath",
+      "grants_skill_gems": []
+    },
+    "CorruptionIncreasedCastSpeed1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreasedCastSpeed"],
+      "implicit_tags": ["caster_speed", "caster", "speed"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "(10-15)% increased Cast Speed",
+      "type": "IncreasedCastSpeed",
+      "grants_skill_gems": []
+    },
+    "CorruptionEnergyShieldDelay1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["EnergyShieldDelay"],
+      "implicit_tags": ["defences", "energy_shield"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 0
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "energy_shield_delay_-%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "(20-30)% [FasterESRechargeStart|faster start of Energy Shield Recharge]",
+      "type": "EnergyShieldDelay",
+      "grants_skill_gems": []
+    },
+    "CorruptionAlliesInPresenceAllDamage1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["AllDamage"],
+      "implicit_tags": ["damage"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "allies_in_presence_damage_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "[Allies|Allies] in your [Presence|Presence] deal (20-30)% increased Damage",
+      "type": "AlliesInPresenceAllDamage",
+      "grants_skill_gems": []
+    },
+    "CorruptionAlliesInPresenceIncreasedAttackSpeed1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreasedAttackSpeed"],
+      "implicit_tags": ["attack", "speed"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "allies_in_presence_attack_speed_+%",
+          "max": 10,
+          "min": 5
+        }
+      ],
+      "text": "[Allies|Allies] in your [Presence|Presence] have (5-10)% increased [Attack|Attack] Speed",
+      "type": "AlliesInPresenceIncreasedAttackSpeed",
+      "grants_skill_gems": []
+    },
+    "CorruptionAlliesInPresenceIncreasedCastSpeed1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["IncreasedCastSpeed"],
+      "implicit_tags": ["caster_speed", "caster", "speed"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "allies_in_presence_cast_speed_+%",
+          "max": 10,
+          "min": 5
+        }
+      ],
+      "text": "[Allies|Allies] in your [Presence|Presence] have (5-10)% increased Cast Speed",
+      "type": "AlliesInPresenceIncreasedCastSpeed",
+      "grants_skill_gems": []
+    },
+    "CorruptionAlliesInPresenceCriticalStrikeMultiplier1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["CriticalStrikeMultiplier"],
+      "implicit_tags": ["damage", "critical"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "allies_in_presence_critical_strike_multiplier_+",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "text": "[Allies] in your [Presence] have (10-15)% increased [CriticalDamageBonus|Critical Damage Bonus]",
+      "type": "AlliesInPresenceCriticalStrikeMultiplier",
+      "grants_skill_gems": []
+    },
+    "CorruptionChanceToPierce1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ChanceToPierce"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chance_to_pierce_%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "text": "(20-30)% chance to [Pierce|Pierce] an Enemy",
+      "type": "ChanceToPierce",
+      "grants_skill_gems": []
+    },
+    "CorruptionChainFromTerrain1": {
+      "adds_tags": [],
+      "domain": "item",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ChainFromTerrain"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "projectile_chance_to_chain_1_extra_time_from_terrain_%",
+          "max": 20,
+          "min": 10
+        }
+      ],
+      "text": "[Projectile|Projectiles] have (10-20)% chance to [Chain] an additional time from terrain",
+      "type": "ChainFromTerrain",
+      "grants_skill_gems": []
+    },
+    "CorruptionJewelStrength1": {
+      "adds_tags": [],
+      "domain": "misc",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["Strength"],
+      "implicit_tags": ["attribute"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "max": 6,
+          "min": 4
+        }
+      ],
+      "text": "+(4-6) to [Strength|Strength]",
+      "type": "Strength",
+      "grants_skill_gems": []
+    },
+    "CorruptionJewelDexterity1": {
+      "adds_tags": [],
+      "domain": "misc",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["Dexterity"],
+      "implicit_tags": ["attribute"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "max": 6,
+          "min": 4
+        }
+      ],
+      "text": "+(4-6) to [Dexterity|Dexterity]",
+      "type": "Dexterity",
+      "grants_skill_gems": []
+    },
+    "CorruptionJewelIntelligence1": {
+      "adds_tags": [],
+      "domain": "misc",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["Intelligence"],
+      "implicit_tags": ["attribute"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 6,
+          "min": 4
+        }
+      ],
+      "text": "+(4-6) to [Intelligence|Intelligence]",
+      "type": "Intelligence",
+      "grants_skill_gems": []
+    },
+    "CorruptionJewelFireResist1": {
+      "adds_tags": [],
+      "domain": "misc",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["FireResistance"],
+      "implicit_tags": ["elemental_resistance", "fire_resistance", "elemental", "fire", "resistance"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "max": 10,
+          "min": 5
+        }
+      ],
+      "text": "+(5-10)% to [Resistances|Fire Resistance]",
+      "type": "FireResistance",
+      "grants_skill_gems": []
+    },
+    "CorruptionJewelColdResist1": {
+      "adds_tags": [],
+      "domain": "misc",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ColdResistance"],
+      "implicit_tags": ["cold_resistance", "elemental_resistance", "elemental", "cold", "resistance"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "max": 10,
+          "min": 5
+        }
+      ],
+      "text": "+(5-10)% to [Resistances|Cold Resistance]",
+      "type": "ColdResistance",
+      "grants_skill_gems": []
+    },
+    "CorruptionJewelLightningResist1": {
+      "adds_tags": [],
+      "domain": "misc",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["LightningResistance"],
+      "implicit_tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "max": 10,
+          "min": 5
+        }
+      ],
+      "text": "+(5-10)% to [Resistances|Lightning Resistance]",
+      "type": "LightningResistance",
+      "grants_skill_gems": []
+    },
+    "CorruptionJewelChaosResist1": {
+      "adds_tags": [],
+      "domain": "misc",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ChaosResistance"],
+      "implicit_tags": ["chaos_resistance", "chaos", "resistance"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "max": 7,
+          "min": 3
+        }
+      ],
+      "text": "+(3-7)% to [Resistances|Chaos Resistance]",
+      "type": "ChaosResistance",
+      "grants_skill_gems": []
+    },
+    "CorruptionJewelMaimImmunity1": {
+      "adds_tags": [],
+      "domain": "misc",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ImmuneToMaim"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "immune_to_maim",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "Immune to [Maim]",
+      "type": "ImmuneToMaim",
+      "grants_skill_gems": []
+    },
+    "CorruptionJewelHinderImmunity1": {
+      "adds_tags": [],
+      "domain": "misc",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["YouCannotBeHindered"],
+      "implicit_tags": ["blue_herring"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "you_cannot_be_hindered",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "You cannot be Hindered",
+      "type": "YouCannotBeHindered",
+      "grants_skill_gems": []
+    },
+    "CorruptionJewelCorruptedBloodImmunity1": {
+      "adds_tags": [],
+      "domain": "misc",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["CorruptedBlood"],
+      "implicit_tags": ["bleed", "physical", "ailment"],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "cannot_be_inflicted_by_corrupted_blood",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "[CorruptedBlood|Corrupted Blood] cannot be inflicted on you",
+      "type": "CorruptedBloodImmunity",
+      "grants_skill_gems": []
+    },
+    "CorruptionJewelBlindImmunity1": {
+      "adds_tags": [],
+      "domain": "misc",
+      "generation_type": "corrupted",
+      "generation_weights": [],
+      "grants_effects": [],
+      "groups": ["ImmunityToBlind"],
+      "implicit_tags": [],
+      "is_essence_only": false,
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "cannot_be_blinded",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "text": "Cannot be [Blind|Blinded]",
+      "type": "ImmunityToBlind",
+      "grants_skill_gems": []
+    }
+  },
+  "item_classes": {
+    "LifeFlask": {
+      "category": "[Flask]",
+      "category_id": "Flask",
+      "name": "Life Flasks"
+    },
+    "Ring": {
+      "category": "Ring",
+      "category_id": "Ring",
+      "name": "Rings"
+    },
+    "Bow": {
+      "category": "[Bow]",
+      "category_id": "Bow",
+      "name": "Bows"
+    },
+    "Gloves": {
+      "category": "Gloves",
+      "category_id": "Gloves",
+      "name": "Gloves"
+    },
+    "Body Armour": {
+      "category": "Body Armour",
+      "category_id": "Body Armour",
+      "name": "Body Armours"
+    },
+    "Shield": {
+      "category": "[Shield]",
+      "category_id": "Shield",
+      "name": "Shields"
+    },
+    "StackableCurrency": {
+      "category": "Currency",
+      "category_id": "Currency",
+      "name": "Stackable Currency"
+    },
+    "UtilityFlask": {
+      "category": "Charm",
+      "category_id": "Charm",
+      "name": "Charms"
+    },
+    "Jewel": {
+      "category": "[Jewel]",
+      "category_id": "Jewel",
+      "name": "Jewels"
+    },
+    "IncubatorStackable": {
+      "category": "Incubator",
+      "category_id": "Incubator",
+      "name": "Incubators"
+    }
+  },
+  "uniques": {
+    "0": {
+      "id": "Bramblejack",
+      "inventory_height": 3,
+      "inventory_width": 2,
+      "is_alternate_art": false,
+      "item_class": "Body Armour",
+      "name": "Bramblejack",
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Armours/BodyArmours/Uniques/Bramblejack.dds",
+        "id": "FourUniqueBodyStr1"
+      }
+    },
+    "122": {
+      "id": "The Wailing Wall",
+      "inventory_height": 4,
+      "inventory_width": 2,
+      "is_alternate_art": false,
+      "item_class": "Shield",
+      "name": "The Wailing Wall",
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Offhand/Shields/Uniques/TheWailingWall.dds",
+        "id": "FourUniqueShieldStr5_"
+      }
+    },
+    "157": {
+      "id": "Blackheart",
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "is_alternate_art": false,
+      "item_class": "Ring",
+      "name": "Blackheart",
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Rings/Uniques/Blackheart.dds",
+        "id": "FourUniqueRing1_"
+      }
+    },
+    "215": {
+      "id": "Quill Rain",
+      "inventory_height": 4,
+      "inventory_width": 2,
+      "is_alternate_art": false,
+      "item_class": "Bow",
+      "name": "Quill Rain",
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/QuillRain.dds",
+        "id": "FourUniqueBow2"
+      }
+    },
+    "227": {
+      "id": "Sine Aequo",
+      "inventory_height": 2,
+      "inventory_width": 2,
+      "is_alternate_art": false,
+      "item_class": "Gloves",
+      "name": "Sine Aequo",
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Armours/Gloves/Uniques/SineAequo.dds",
+        "id": "FourUniquePinnacle3_"
+      }
+    },
+    "240": {
+      "id": "Svalinn",
+      "inventory_height": 4,
+      "inventory_width": 2,
+      "is_alternate_art": false,
+      "item_class": "Shield",
+      "name": "Svalinn",
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Offhand/Shields/Uniques/Svalinn.dds",
+        "id": "FourUniqueExpedition1"
+      }
+    },
+    "242": {
+      "id": "Olroth's Resolve",
+      "inventory_height": 2,
+      "inventory_width": 1,
+      "is_alternate_art": false,
+      "item_class": "Flask",
+      "name": "Olroth's Resolve",
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Flasks/Uniques/OlrothsResolve.dds",
+        "id": "FourUniqueExpedition3_"
+      }
+    },
+    "258": {
+      "id": "Grand Spectrum",
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "is_alternate_art": false,
+      "item_class": "Jewel",
+      "name": "Grand Spectrum",
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Jewels/Uniques/GrandSpectrum_Ruby.dds",
+        "id": "FourUniqueJewel1"
+      }
+    },
+    "259": {
+      "id": "Grand Spectrum",
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "is_alternate_art": false,
+      "item_class": "Jewel",
+      "name": "Grand Spectrum",
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Jewels/Uniques/GrandSpectrum_Emerald.dds",
+        "id": "FourUniqueJewel2"
+      }
+    },
+    "260": {
+      "id": "Grand Spectrum",
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "is_alternate_art": false,
+      "item_class": "Jewel",
+      "name": "Grand Spectrum",
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Jewels/Uniques/GrandSpectrum_Sapphire.dds",
+        "id": "FourUniqueJewel3_"
+      }
+    },
+    "263": {
+      "id": "From Nothing",
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "is_alternate_art": false,
+      "item_class": "Jewel",
+      "name": "From Nothing",
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Jewels/RitualJewel.dds",
+        "id": "FourUniqueJewel6"
+      }
+    },
+    "352": {
+      "id": "For Utopia",
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "is_alternate_art": false,
+      "item_class": "Charm",
+      "name": "For Utopia",
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Charms/Uniques/StoneUniqueCharm.dds",
+        "id": "FourUniqueCharm6_"
+      }
+    },
+    "389": {
+      "id": "Undying Hate",
+      "inventory_height": 1,
+      "inventory_width": 1,
+      "is_alternate_art": false,
+      "item_class": "Jewel",
+      "name": "Undying Hate",
+      "visual_identity": {
+        "dds_file": "Art/2DItems/Jewels/Uniques/UndyingHatred.dds",
+        "id": "FourUniqueJewel11"
+      }
+    }
+  }
+}

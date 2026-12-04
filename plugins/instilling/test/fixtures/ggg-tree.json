@@ -1,0 +1,1149 @@
+{
+  "classes": [],
+  "nodes": {
+    "675": {
+      "skill": 675,
+      "name": "Armour and Slow Effect on You",
+      "icon": "Art/2DArt/SkillIcons/passives/dmgreduction.png",
+      "stats": ["10% increased [Armour]", "5% reduced [Slow|Slowing] Potency of [Debuff|Debuffs] on You"],
+      "x": -9942.25,
+      "y": 1675.28,
+      "out": ["13489"],
+      "in": ["32836"]
+    },
+    "750": {
+      "skill": 750,
+      "name": "Tribal Fury",
+      "icon": "Art/2DArt/SkillIcons/passives/AreaDmgNode.png",
+      "stats": ["[Strike|Strikes] deal [MeleeSplash|Splash Damage]"],
+      "x": -10736.4,
+      "y": 1905.27,
+      "out": ["6952"],
+      "in": [],
+      "isNotable": true,
+      "recipe": ["ConcentratedLiquidIsolation", "DilutedLiquidIre", "ConcentratedLiquidIsolation"]
+    },
+    "1200": {
+      "skill": 1200,
+      "name": "Attribute",
+      "icon": "Art/2DArt/SkillIcons/passives/plusattribute.png",
+      "stats": ["+5 to any [Attributes|Attribute]"],
+      "x": -10682.8,
+      "y": 933.305,
+      "out": ["53822", "62313", "18353"],
+      "in": ["30300", "2617", "59785"]
+    },
+    "1214": {
+      "skill": 1214,
+      "name": "Block and Shield Defences",
+      "icon": "Art/2DArt/SkillIcons/passives/blockstr.png",
+      "stats": [
+        "4% increased [Block] chance",
+        "15% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] from Equipped [Shield]"
+      ],
+      "x": -9121.78,
+      "y": 1777.23,
+      "out": ["53823"],
+      "in": []
+    },
+    "2617": {
+      "skill": 2617,
+      "name": "Fire Damage",
+      "icon": "Art/2DArt/SkillIcons/passives/firedamageint.png",
+      "stats": ["12% increased [Fire] Damage"],
+      "x": -10463.6,
+      "y": 671.215,
+      "out": ["1200"],
+      "in": ["13326"]
+    },
+    "3188": {
+      "skill": 3188,
+      "name": "Revenge",
+      "icon": "Art/2DArt/SkillIcons/passives/ThornsNotable1.png",
+      "stats": [
+        "Gain [Physical|Physical] [Thorns|Thorns] damage equal to 10% of [ItemArmour|Item Armour] on [Equipped] Body Armour"
+      ],
+      "x": -11406.2,
+      "y": 1430.79,
+      "out": ["38670", "46051"],
+      "in": ["30007"],
+      "isNotable": true,
+      "recipe": ["DilutedLiquidIre", "LiquidDisgust", "ConcentratedLiquidIsolation"]
+    },
+    "3245": {
+      "skill": 3245,
+      "name": "Thorns and Block",
+      "icon": "Art/2DArt/SkillIcons/passives/ThornsNode1.png",
+      "stats": ["4% increased [Block] chance", "10% increased [Thorns|Thorns] damage"],
+      "x": -10913.8,
+      "y": 1473.23,
+      "out": ["7395"],
+      "in": ["12565"]
+    },
+    "3544": {
+      "skill": 3544,
+      "name": "Lightning Damage",
+      "icon": "Art/2DArt/SkillIcons/passives/LightningDamagenode.png",
+      "stats": ["15% increased [Lightning] Damage"],
+      "x": -11626.9,
+      "y": 941.545,
+      "out": ["19953"],
+      "in": ["18353"]
+    },
+    "3949": {
+      "skill": 3949,
+      "name": "Empowered Attack Damage and Power Counted",
+      "icon": "Art/2DArt/SkillIcons/passives/WarCryEffect.png",
+      "stats": [
+        "[Empowered|Empowered Attacks] deal 8% increased Damage",
+        "5% increased total Power counted by Warcries"
+      ],
+      "x": -9769.18,
+      "y": 3137.95,
+      "out": ["27296", "15247"],
+      "in": ["39598"]
+    },
+    "4139": {
+      "skill": 4139,
+      "name": "Life Mastery",
+      "icon": "Art/2DArt/SkillIcons/passives/MasteryGroupLife.png",
+      "stats": [],
+      "x": -9927.8,
+      "y": 2362.11,
+      "out": [],
+      "in": ["18397"],
+      "isMastery": true
+    },
+    "4442": {
+      "skill": 4442,
+      "name": "Armour Applies to Lightning Damage Hits",
+      "icon": "Art/2DArt/SkillIcons/passives/lightningstr.png",
+      "stats": ["+15% of [Armour] also applies to [Lightning|Lightning Damage]"],
+      "x": -9598.33,
+      "y": 999.917,
+      "out": ["62034"],
+      "in": []
+    },
+    "6952": {
+      "skill": 6952,
+      "name": "Attack Area",
+      "icon": "Art/2DArt/SkillIcons/passives/AreaDmgNode.png",
+      "stats": ["6% increased Area of Effect for [Attack|Attacks]"],
+      "x": -10818.4,
+      "y": 2047.3,
+      "out": [],
+      "in": ["64489", "750"]
+    },
+    "7395": {
+      "skill": 7395,
+      "name": "Retaliation",
+      "icon": "Art/2DArt/SkillIcons/passives/ThornsNotable1.png",
+      "stats": ["75% increased [Thorns|Thorns] damage if you've [Block|Blocked] [Recently|Recently]"],
+      "x": -10905.2,
+      "y": 1720.04,
+      "out": ["30007", "46051"],
+      "in": ["3245"],
+      "isNotable": true,
+      "recipe": ["DilutedLiquidIre", "ConcentratedLiquidFear", "ConcentratedLiquidSuffering"]
+    },
+    "8852": {
+      "skill": 8852,
+      "name": "Life Leech and Slower Leech",
+      "icon": "Art/2DArt/SkillIcons/passives/lifeleech.png",
+      "stats": ["12% increased amount of Life [LifeLeech|Leeched]", "[LifeLeech|Leech] Life 5% slower"],
+      "x": -10086.2,
+      "y": 2404.56,
+      "out": [],
+      "in": ["59785", "51535"]
+    },
+    "9106": {
+      "skill": 9106,
+      "name": "Rage when Hit",
+      "icon": "Art/2DArt/SkillIcons/passives/Rage.png",
+      "stats": ["Gain 2 [Rage] when [Hit] by an Enemy"],
+      "x": -9964.33,
+      "y": 984.989,
+      "out": ["54937"],
+      "in": ["11656"]
+    },
+    "10508": {
+      "skill": 10508,
+      "name": "Shield Attack Speed",
+      "icon": "Art/2DArt/SkillIcons/passives/blockstr.png",
+      "stats": ["3% increased [Attack] Speed while holding a Shield"],
+      "x": -9121.78,
+      "y": 2130.78,
+      "out": [],
+      "in": ["53823"]
+    },
+    "11275": {
+      "skill": 11275,
+      "name": "Fire Penetration",
+      "icon": "Art/2DArt/SkillIcons/passives/FireDamagenode.png",
+      "stats": ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],
+      "x": -10615.2,
+      "y": 3301.94,
+      "out": ["13893"],
+      "in": ["17348", "27296"]
+    },
+    "11433": {
+      "skill": 11433,
+      "name": "Fire Damage",
+      "icon": "Art/2DArt/SkillIcons/passives/firedamageint.png",
+      "stats": ["12% increased [Fire] Damage"],
+      "x": -10615.2,
+      "y": 2801.94,
+      "out": ["24630", "44753"],
+      "in": ["42390"]
+    },
+    "11656": {
+      "skill": 11656,
+      "name": "Rage when Hit",
+      "icon": "Art/2DArt/SkillIcons/passives/Rage.png",
+      "stats": ["Gain 2 [Rage] when [Hit] by an Enemy"],
+      "x": -9872.82,
+      "y": 1326.49,
+      "out": ["53822", "9106"],
+      "in": []
+    },
+    "11984": {
+      "skill": 11984,
+      "name": "Physical Damage",
+      "icon": "Art/2DArt/SkillIcons/passives/PhysicalDamageNode.png",
+      "stats": ["15% increased [Physical] Damage"],
+      "x": -11563.5,
+      "y": 416.799,
+      "out": [],
+      "in": ["20496"]
+    },
+    "12276": {
+      "skill": 12276,
+      "name": "Mace Aftershock Chance",
+      "icon": "Art/2DArt/SkillIcons/passives/macedmg.png",
+      "stats": ["8% chance for [Mace] [Slam] Skills you use yourself to cause an additional [Aftershock]"],
+      "x": -10366.4,
+      "y": 5105.13,
+      "out": ["13980"],
+      "in": []
+    },
+    "12565": {
+      "skill": 12565,
+      "name": "Thorns and Block",
+      "icon": "Art/2DArt/SkillIcons/passives/ThornsNode1.png",
+      "stats": ["4% increased [Block] chance", "10% increased [Thorns|Thorns] damage"],
+      "x": -10749.6,
+      "y": 1344.34,
+      "out": ["3245"],
+      "in": ["30300"]
+    },
+    "13326": {
+      "skill": 13326,
+      "name": "Fire Damage",
+      "icon": "Art/2DArt/SkillIcons/passives/firedamageint.png",
+      "stats": ["12% increased [Fire] Damage"],
+      "x": -10676.8,
+      "y": 493.755,
+      "out": ["2617"],
+      "in": ["55188"]
+    },
+    "13489": {
+      "skill": 13489,
+      "name": "Unbreakable",
+      "icon": "Art/2DArt/SkillIcons/passives/dmgreduction.png",
+      "stats": [
+        "15% increased [Armour]",
+        "50% reduced [ArmourBreak|Armour Break] taken",
+        "10% reduced [Slow|Slowing] Potency of [Debuff|Debuffs] on You"
+      ],
+      "x": -9778.05,
+      "y": 1631.28,
+      "out": ["47517"],
+      "in": ["675"],
+      "isNotable": true,
+      "recipe": ["DilutedLiquidIre", "ConcentratedLiquidIsolation", "ConcentratedLiquidFear"]
+    },
+    "13893": {
+      "skill": 13893,
+      "name": "Fire Penetration and Stun Buildup",
+      "icon": "Art/2DArt/SkillIcons/passives/FireDamagenode.png",
+      "stats": [
+        "10% increased [Stun] Buildup",
+        "Damage [Penetration|Penetrates] 5% [Resistances|Fire Resistance]"
+      ],
+      "x": -10373.7,
+      "y": 2987.24,
+      "out": ["42390"],
+      "in": ["11275"]
+    },
+    "13980": {
+      "skill": 13980,
+      "name": "Split the Earth",
+      "icon": "Art/2DArt/SkillIcons/passives/macedmg.png",
+      "stats": [
+        "10% chance for [Mace] [Slam] Skills you use yourself to cause an additional [Aftershock]",
+        "[Strike] Skills you use yourself with [Mace|Maces] have 10% chance to deal [MeleeSplash|Splash Damage]"
+      ],
+      "x": -10113.8,
+      "y": 5105.13,
+      "out": ["14832", "14693"],
+      "in": ["12276"],
+      "isNotable": true,
+      "recipe": ["ConcentratedLiquidIsolation", "LiquidParanoia", "LiquidDisgust"]
+    },
+    "14693": {
+      "skill": 14693,
+      "name": "Mace Damage",
+      "icon": "Art/2DArt/SkillIcons/passives/macedmg.png",
+      "stats": ["14% increased Damage with [Mace|Maces]"],
+      "x": -9895.06,
+      "y": 4978.82,
+      "out": [],
+      "in": ["13980"]
+    },
+    "14832": {
+      "skill": 14832,
+      "name": "Mace Mastery",
+      "icon": "Art/2DArt/SkillIcons/passives/MasteryGroupMace.png",
+      "stats": [],
+      "x": -10240.1,
+      "y": 4633.75,
+      "out": [],
+      "in": ["13980"],
+      "isMastery": true
+    },
+    "15247": {
+      "skill": 15247,
+      "name": "Empowered Attack Damage",
+      "icon": "Art/2DArt/SkillIcons/passives/WarCryEffect.png",
+      "stats": ["[Empowered|Empowered Attacks] deal 16% increased Damage"],
+      "x": -9528.57,
+      "y": 3082.37,
+      "out": ["46683"],
+      "in": ["3949"]
+    },
+    "15522": {
+      "skill": 15522,
+      "name": "Ignite Magnitude",
+      "icon": "Art/2DArt/SkillIcons/passives/firedamagestr.png",
+      "stats": ["12% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]"],
+      "x": -10851.3,
+      "y": 2815.77,
+      "out": ["17348", "24630"],
+      "in": []
+    },
+    "17348": {
+      "skill": 17348,
+      "name": "Ignite Magnitude",
+      "icon": "Art/2DArt/SkillIcons/passives/firedamagestr.png",
+      "stats": ["12% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]"],
+      "x": -10856.7,
+      "y": 3116.65,
+      "out": ["11275"],
+      "in": ["15522"]
+    },
+    "18353": {
+      "skill": 18353,
+      "name": "Physical and Lightning Damage",
+      "icon": "Art/2DArt/SkillIcons/passives/LightningDamagenode.png",
+      "stats": ["12% increased [Lightning] Damage", "12% increased [Physical] Damage"],
+      "x": -11017.2,
+      "y": 962.236,
+      "out": ["20496", "3544"],
+      "in": ["1200"]
+    },
+    "18397": {
+      "skill": 18397,
+      "name": "Savoured Blood",
+      "icon": "Art/2DArt/SkillIcons/passives/lifeleech.png",
+      "stats": ["35% increased amount of Life [LifeLeech|Leeched]", "[LifeLeech|Leech] Life 20% slower"],
+      "x": -9605.19,
+      "y": 2275.67,
+      "out": ["55063", "4139"],
+      "in": [],
+      "isNotable": true,
+      "recipe": ["LiquidDespair", "DilutedLiquidIre", "DilutedLiquidIre"]
+    },
+    "19953": {
+      "skill": 19953,
+      "name": "Lightning Damage",
+      "icon": "Art/2DArt/SkillIcons/passives/LightningDamagenode.png",
+      "stats": ["15% increased [Lightning] Damage"],
+      "x": -11718.4,
+      "y": 600.039,
+      "out": [],
+      "in": ["3544"]
+    },
+    "20496": {
+      "skill": 20496,
+      "name": "Physical Damage",
+      "icon": "Art/2DArt/SkillIcons/passives/PhysicalDamageNode.png",
+      "stats": ["15% increased [Physical] Damage"],
+      "x": -11509.4,
+      "y": 816.545,
+      "out": ["11984"],
+      "in": ["18353"]
+    },
+    "21291": {
+      "skill": 21291,
+      "name": "Armour and Slow Effect on You",
+      "icon": "Art/2DArt/SkillIcons/passives/dmgreduction.png",
+      "stats": ["10% increased [Armour]", "5% reduced [Slow|Slowing] Potency of [Debuff|Debuffs] on You"],
+      "x": -10259.1,
+      "y": 1760.17,
+      "out": ["59785", "32836"],
+      "in": []
+    },
+    "23192": {
+      "skill": 23192,
+      "name": "Block",
+      "icon": "Art/2DArt/SkillIcons/passives/blockstr.png",
+      "stats": ["5% increased [Block] chance"],
+      "x": -9189,
+      "y": 2376.63,
+      "out": [],
+      "in": ["33452"]
+    },
+    "24630": {
+      "skill": 24630,
+      "name": "Fulmination",
+      "icon": "Art/2DArt/SkillIcons/passives/firedamageint.png",
+      "stats": [
+        "80% increased [Flammability] [BuffMagnitude|Magnitude]",
+        "40% increased Damage with [Hit|Hits] against [Ignite|Ignited] Enemies"
+      ],
+      "x": -10708.8,
+      "y": 2443.13,
+      "out": ["63608"],
+      "in": ["11433", "15522"],
+      "isNotable": true,
+      "recipe": ["ConcentratedLiquidSuffering", "ConcentratedLiquidSuffering", "DilutedLiquidGreed"]
+    },
+    "25162": {
+      "skill": 25162,
+      "name": "Attack Area",
+      "icon": "Art/2DArt/SkillIcons/passives/AreaDmgNode.png",
+      "stats": ["6% increased Area of Effect for [Attack|Attacks]"],
+      "x": -10572.4,
+      "y": 2189.32,
+      "out": ["59785"],
+      "in": ["64489"]
+    },
+    "27296": {
+      "skill": 27296,
+      "name": "Attribute",
+      "icon": "Art/2DArt/SkillIcons/passives/plusattribute.png",
+      "stats": ["+5 to any [Attributes|Attribute]"],
+      "x": -10009.8,
+      "y": 3405.64,
+      "out": ["11275"],
+      "in": ["59785", "3949"]
+    },
+    "28589": {
+      "skill": 28589,
+      "name": "Armour if Hit",
+      "icon": "Art/2DArt/SkillIcons/passives/dmgreduction.png",
+      "stats": ["20% increased [Armour] if you have been [Hit] [Recently]"],
+      "x": -11158.6,
+      "y": 1108.17,
+      "out": ["30300"],
+      "in": ["38670"]
+    },
+    "28613": {
+      "skill": 28613,
+      "name": "Roaring Cries",
+      "icon": "Art/2DArt/SkillIcons/passives/WarCryEffect.png",
+      "stats": ["Warcries have a minimum of 10 Power"],
+      "x": -9769.18,
+      "y": 2853.9,
+      "out": ["39598", "30553"],
+      "in": [],
+      "isNotable": true,
+      "recipe": ["ConcentratedLiquidSuffering", "LiquidDespair", "DilutedLiquidGreed"]
+    },
+    "30007": {
+      "skill": 30007,
+      "name": "Thorns",
+      "icon": "Art/2DArt/SkillIcons/passives/ThornsNode1.png",
+      "stats": ["16% increased [Thorns|Thorns] damage"],
+      "x": -11113.2,
+      "y": 1501.8,
+      "out": ["3188"],
+      "in": ["7395"]
+    },
+    "30300": {
+      "skill": 30300,
+      "name": "Thorns",
+      "icon": "Art/2DArt/SkillIcons/passives/ThornsNode1.png",
+      "stats": ["16% increased [Thorns|Thorns] damage"],
+      "x": -10990.2,
+      "y": 1288.76,
+      "out": ["12565", "1200"],
+      "in": ["28589"]
+    },
+    "30553": {
+      "skill": 30553,
+      "name": "Warcry Mastery",
+      "icon": "Art/2DArt/SkillIcons/passives/WarcryMastery.png",
+      "stats": [],
+      "x": -9621.33,
+      "y": 3036.16,
+      "out": [],
+      "in": ["28613", "46683"],
+      "isMastery": true
+    },
+    "32836": {
+      "skill": 32836,
+      "name": "Armour and Slow Effect on You",
+      "icon": "Art/2DArt/SkillIcons/passives/dmgreduction.png",
+      "stats": ["10% increased [Armour]", "5% reduced [Slow|Slowing] Potency of [Debuff|Debuffs] on You"],
+      "x": -10216.6,
+      "y": 1601.76,
+      "out": ["675"],
+      "in": ["21291"]
+    },
+    "33452": {
+      "skill": 33452,
+      "name": "Block",
+      "icon": "Art/2DArt/SkillIcons/passives/blockstr.png",
+      "stats": ["5% increased [Block] chance"],
+      "x": -9602,
+      "y": 1954.01,
+      "out": ["23192", "52796"],
+      "in": ["59785"]
+    },
+    "35980": {
+      "skill": 35980,
+      "name": "Lightning Mastery",
+      "icon": "Art/2DArt/SkillIcons/passives/MasteryGroupLightning.png",
+      "stats": [],
+      "x": -11843.4,
+      "y": 816.545,
+      "out": [],
+      "in": [],
+      "isMastery": true
+    },
+    "38670": {
+      "skill": 38670,
+      "name": "Armour if Hit",
+      "icon": "Art/2DArt/SkillIcons/passives/dmgreduction.png",
+      "stats": ["20% increased [Armour] if you have been [Hit] [Recently]"],
+      "x": -11188.1,
+      "y": 1314.82,
+      "out": ["28589"],
+      "in": ["3188"]
+    },
+    "39598": {
+      "skill": 39598,
+      "name": "Empowered Attack Damage and Power Counted",
+      "icon": "Art/2DArt/SkillIcons/passives/WarCryEffect.png",
+      "stats": [
+        "[Empowered|Empowered Attacks] deal 8% increased Damage",
+        "5% increased total Power counted by Warcries"
+      ],
+      "x": -9687.18,
+      "y": 2995.92,
+      "out": ["3949"],
+      "in": ["28613"]
+    },
+    "42390": {
+      "skill": 42390,
+      "name": "Overheating Blow",
+      "icon": "Art/2DArt/SkillIcons/passives/FireDamagenode.png",
+      "stats": [
+        "[Gain] 25% of [Physical] Damage as Extra [Fire] Damage against [HeavyStun|Heavy Stunned] Enemies"
+      ],
+      "x": -10448.3,
+      "y": 2593.37,
+      "out": ["11433", "63608"],
+      "in": ["13893"],
+      "isNotable": true,
+      "recipe": ["LiquidDisgust", "ConcentratedLiquidSuffering", "DilutedLiquidGuilt"]
+    },
+    "44753": {
+      "skill": 44753,
+      "name": "One With Flame",
+      "icon": "Art/2DArt/SkillIcons/passives/firedamagestr.png",
+      "stats": ["50% reduced [BuffMagnitude|Magnitude] of [Ignite|Ignite] on you"],
+      "x": -10615.2,
+      "y": 3051.94,
+      "out": ["63608"],
+      "in": ["11433"],
+      "isNotable": true,
+      "recipe": ["DilutedLiquidGreed", "DilutedLiquidGreed", "ConcentratedLiquidIsolation"]
+    },
+    "46051": {
+      "skill": 46051,
+      "name": "Thorns Mastery",
+      "icon": "Art/2DArt/SkillIcons/passives/AttackBlindMastery.png",
+      "stats": [],
+      "x": -11072.2,
+      "y": 1430.79,
+      "out": [],
+      "in": ["7395", "3188"],
+      "isMastery": true
+    },
+    "46683": {
+      "skill": 46683,
+      "name": "Inherited Strength ",
+      "icon": "Art/2DArt/SkillIcons/passives/WarCryEffect.png",
+      "stats": ["[Warcry|Warcries] have 15% chance to [Empowered|Empower] 3 additional [Attack|Attacks]"],
+      "x": -9561.93,
+      "y": 2828.92,
+      "out": ["30553"],
+      "in": ["15247"],
+      "isNotable": true,
+      "recipe": ["LiquidEnvy", "ConcentratedLiquidSuffering", "LiquidDespair"]
+    },
+    "47469": {
+      "skill": 47469,
+      "name": "Fire Mastery",
+      "icon": "Art/2DArt/SkillIcons/passives/MasteryGroupFire.png",
+      "stats": [],
+      "x": -10695.4,
+      "y": 165.045,
+      "out": ["52669"],
+      "in": [],
+      "isMastery": true
+    },
+    "47517": {
+      "skill": 47517,
+      "name": "Armour Mastery",
+      "icon": "Art/2DArt/SkillIcons/passives/MasteryGroupArmour.png",
+      "stats": [],
+      "x": -10100.7,
+      "y": 1717.72,
+      "out": [],
+      "in": ["13489"],
+      "isMastery": true
+    },
+    "51535": {
+      "skill": 51535,
+      "name": "Life Leech and Slower Leech",
+      "icon": "Art/2DArt/SkillIcons/passives/lifeleech.png",
+      "stats": ["12% increased amount of Life [LifeLeech|Leeched]", "[LifeLeech|Leech] Life 5% slower"],
+      "x": -9970.25,
+      "y": 2520.53,
+      "out": ["8852"],
+      "in": ["55063"]
+    },
+    "51749": {
+      "skill": 51749,
+      "name": "Blood Magic",
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneBloodMagic.png",
+      "stats": ["You have no Mana\nSkill Mana Costs [StatConversion|Converted] to Life Costs"],
+      "x": -10158.4,
+      "y": 296.695,
+      "out": [],
+      "in": [],
+      "isKeystone": true
+    },
+    "52669": {
+      "skill": 52669,
+      "name": "Flamekeeper",
+      "icon": "Art/2DArt/SkillIcons/passives/firedamageint.png",
+      "stats": [
+        "20% increased [Fire] Damage",
+        "15% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]",
+        "30% reduced [BuffMagnitude|Magnitude] of [Ignite|Ignite] on you"
+      ],
+      "x": -10699.2,
+      "y": 174.465,
+      "out": ["55188"],
+      "in": ["47469"],
+      "isNotable": true,
+      "recipe": ["DilutedLiquidGuilt", "DilutedLiquidIre", "DilutedLiquidIre"]
+    },
+    "52796": {
+      "skill": 52796,
+      "name": "Shield Damage",
+      "icon": "Art/2DArt/SkillIcons/passives/shieldblock.png",
+      "stats": ["[Attack|Attack] Skills deal 10% increased Damage while holding a [Shield|Shield]"],
+      "x": -9189,
+      "y": 1531.38,
+      "out": [],
+      "in": ["33452"]
+    },
+    "53822": {
+      "skill": 53822,
+      "name": "Rage when Hit",
+      "icon": "Art/2DArt/SkillIcons/passives/Rage.png",
+      "stats": ["Gain 2 [Rage] when [Hit] by an Enemy"],
+      "x": -10214.3,
+      "y": 1418,
+      "out": [],
+      "in": ["1200", "11656"]
+    },
+    "53823": {
+      "skill": 53823,
+      "name": "Towering Shield",
+      "icon": "Art/2DArt/SkillIcons/passives/blockstr.png",
+      "stats": [
+        "25% increased Chance to [Block] if you've Blocked with a raised [Shield] [Recently]",
+        "50% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] from Equipped [Shield]"
+      ],
+      "x": -9279,
+      "y": 1954.01,
+      "out": ["10508"],
+      "in": ["1214"],
+      "isNotable": true,
+      "recipe": ["DilutedLiquidIre", "LiquidDespair", "DilutedLiquidGuilt"]
+    },
+    "54937": {
+      "skill": 54937,
+      "name": "Vengeful Fury",
+      "icon": "Art/2DArt/SkillIcons/passives/Rage.png",
+      "stats": ["Gain 5 [Rage] when [Hit] by an Enemy", "Every [Rage] also grants 1% increased [Armour]"],
+      "x": -10171.3,
+      "y": 1201.49,
+      "out": [],
+      "in": ["9106"],
+      "isNotable": true,
+      "recipe": ["ConcentratedLiquidSuffering", "DilutedLiquidIre", "LiquidDespair"]
+    },
+    "55063": {
+      "skill": 55063,
+      "name": "Life Leech and Slower Leech",
+      "icon": "Art/2DArt/SkillIcons/passives/lifeleech.png",
+      "stats": ["12% increased amount of Life [LifeLeech|Leeched]", "[LifeLeech|Leech] Life 5% slower"],
+      "x": -9769.39,
+      "y": 2319.67,
+      "out": ["51535"],
+      "in": ["18397"]
+    },
+    "55188": {
+      "skill": 55188,
+      "name": "Fire Damage",
+      "icon": "Art/2DArt/SkillIcons/passives/firedamageint.png",
+      "stats": ["12% increased [Fire] Damage"],
+      "x": -10390.8,
+      "y": 399.025,
+      "out": ["13326"],
+      "in": ["52669"]
+    },
+    "55931": {
+      "skill": 55931,
+      "name": "Armour Applies to Fire Damage Hits",
+      "icon": "Art/2DArt/SkillIcons/passives/fireresist.png",
+      "stats": ["+15% of [Armour] also applies to [Fire|Fire Damage]"],
+      "x": -10099.3,
+      "y": 710.665,
+      "out": ["62034", "62313"],
+      "in": []
+    },
+    "59785": {
+      "skill": 59785,
+      "name": "Attribute",
+      "icon": "Art/2DArt/SkillIcons/passives/plusattribute.png",
+      "stats": ["+5 to any [Attributes|Attribute]"],
+      "x": -10358.7,
+      "y": 2132.05,
+      "out": ["27296", "1200", "33452", "8852"],
+      "in": ["25162", "21291"]
+    },
+    "62034": {
+      "skill": 62034,
+      "name": "Prism Guard",
+      "icon": "Art/2DArt/SkillIcons/passives/ElementalResistance2.png",
+      "stats": ["+30% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]"],
+      "x": -9765.33,
+      "y": 710.665,
+      "out": [],
+      "in": ["4442", "55931"],
+      "isNotable": true,
+      "recipe": ["ConcentratedLiquidSuffering", "LiquidDespair", "DilutedLiquidIre"]
+    },
+    "62313": {
+      "skill": 62313,
+      "name": "Armour Applies to Fire Damage Hits",
+      "icon": "Art/2DArt/SkillIcons/passives/fireresist.png",
+      "stats": ["+15% of [Armour] also applies to [Fire|Fire Damage]"],
+      "x": -10412.3,
+      "y": 824.752,
+      "out": [],
+      "in": ["1200", "55931"]
+    },
+    "63608": {
+      "skill": 63608,
+      "name": "Fire Mastery",
+      "icon": "Art/2DArt/SkillIcons/passives/MasteryGroupFire.png",
+      "stats": [],
+      "x": -10615.2,
+      "y": 3051.94,
+      "out": [],
+      "in": ["24630", "42390", "44753"],
+      "isMastery": true
+    },
+    "64489": {
+      "skill": 64489,
+      "name": "Attack Area",
+      "icon": "Art/2DArt/SkillIcons/passives/AreaDmgNode.png",
+      "stats": ["6% increased Area of Effect for [Attack|Attacks]"],
+      "x": -10736.4,
+      "y": 2189.32,
+      "out": ["6952", "25162"],
+      "in": []
+    }
+  },
+  "edges": [
+    {
+      "from": 18353,
+      "to": 20496
+    },
+    {
+      "from": 18353,
+      "to": 3544
+    },
+    {
+      "from": 20496,
+      "to": 11984,
+      "orbit": 0
+    },
+    {
+      "from": 3544,
+      "to": 19953,
+      "orbit": 0
+    },
+    {
+      "from": 28589,
+      "to": 30300
+    },
+    {
+      "from": 7395,
+      "to": 30007
+    },
+    {
+      "from": 7395,
+      "to": 46051
+    },
+    {
+      "from": 38670,
+      "to": 28589
+    },
+    {
+      "from": 30007,
+      "to": 3188
+    },
+    {
+      "from": 12565,
+      "to": 3245
+    },
+    {
+      "from": 3245,
+      "to": 7395
+    },
+    {
+      "from": 30300,
+      "to": 12565
+    },
+    {
+      "from": 30300,
+      "to": 1200
+    },
+    {
+      "from": 3188,
+      "to": 38670
+    },
+    {
+      "from": 3188,
+      "to": 46051
+    },
+    {
+      "from": 24630,
+      "to": 63608
+    },
+    {
+      "from": 52669,
+      "to": 55188,
+      "orbit": 2,
+      "orbitX": -10706.4,
+      "orbitY": 508.386
+    },
+    {
+      "from": 47469,
+      "to": 52669
+    },
+    {
+      "from": 1200,
+      "to": 53822,
+      "orbit": 4,
+      "orbitX": -10854.1,
+      "orbitY": 1567.58
+    },
+    {
+      "from": 1200,
+      "to": 62313
+    },
+    {
+      "from": 1200,
+      "to": 18353
+    },
+    {
+      "from": 13326,
+      "to": 2617,
+      "orbit": 2,
+      "orbitX": -10764.5,
+      "orbitY": 816.032
+    },
+    {
+      "from": 64489,
+      "to": 6952
+    },
+    {
+      "from": 64489,
+      "to": 25162
+    },
+    {
+      "from": 25162,
+      "to": 59785
+    },
+    {
+      "from": 750,
+      "to": 6952
+    },
+    {
+      "from": 17348,
+      "to": 11275
+    },
+    {
+      "from": 11433,
+      "to": 24630,
+      "orbit": 5,
+      "orbitX": -9870.2,
+      "orbitY": 2416.02
+    },
+    {
+      "from": 11433,
+      "to": 44753
+    },
+    {
+      "from": 15522,
+      "to": 17348,
+      "orbit": 5,
+      "orbitX": -10028.7,
+      "orbitY": 2980.77
+    },
+    {
+      "from": 15522,
+      "to": 24630,
+      "orbit": 5,
+      "orbitX": -10018.9,
+      "orbitY": 2920.69
+    },
+    {
+      "from": 13893,
+      "to": 42390,
+      "orbit": 4,
+      "orbitX": -9796.22,
+      "orbitY": 2673.91
+    },
+    {
+      "from": 11275,
+      "to": 13893
+    },
+    {
+      "from": 42390,
+      "to": 11433,
+      "orbit": 2,
+      "orbitX": -10292.7,
+      "orbitY": 2888.93
+    },
+    {
+      "from": 42390,
+      "to": 63608
+    },
+    {
+      "from": 44753,
+      "to": 63608
+    },
+    {
+      "from": 2617,
+      "to": 1200,
+      "orbit": 6,
+      "orbitX": -10433.2,
+      "orbitY": 919.358
+    },
+    {
+      "from": 55188,
+      "to": 13326,
+      "orbit": 2,
+      "orbitX": -10440.1,
+      "orbitY": 729.371
+    },
+    {
+      "from": 59785,
+      "to": 27296
+    },
+    {
+      "from": 59785,
+      "to": 1200
+    },
+    {
+      "from": 59785,
+      "to": 33452
+    },
+    {
+      "from": 59785,
+      "to": 8852
+    },
+    {
+      "from": 12276,
+      "to": 13980
+    },
+    {
+      "from": 13980,
+      "to": 14832
+    },
+    {
+      "from": 13980,
+      "to": 14693
+    },
+    {
+      "from": 21291,
+      "to": 59785
+    },
+    {
+      "from": 21291,
+      "to": 32836,
+      "orbit": 6,
+      "orbitX": -10009.7,
+      "orbitY": 1742.09
+    },
+    {
+      "from": 32836,
+      "to": 675,
+      "orbit": 2,
+      "orbitX": -10001.2,
+      "orbitY": 1346.52
+    },
+    {
+      "from": 675,
+      "to": 13489,
+      "orbit": 8,
+      "orbitX": -9519.22,
+      "orbitY": 2925.65
+    },
+    {
+      "from": 13489,
+      "to": 47517
+    },
+    {
+      "from": 11656,
+      "to": 53822
+    },
+    {
+      "from": 11656,
+      "to": 9106,
+      "orbit": 2,
+      "orbitX": -9644.85,
+      "orbitY": 1082.4
+    },
+    {
+      "from": 9106,
+      "to": 54937,
+      "orbit": 6,
+      "orbitX": -9923.14,
+      "orbitY": 1231.57
+    },
+    {
+      "from": 27296,
+      "to": 11275,
+      "orbit": 8,
+      "orbitX": -10095.7,
+      "orbitY": 2088.45
+    },
+    {
+      "from": 51535,
+      "to": 8852
+    },
+    {
+      "from": 18397,
+      "to": 55063
+    },
+    {
+      "from": 18397,
+      "to": 4139
+    },
+    {
+      "from": 55063,
+      "to": 51535,
+      "orbit": 3,
+      "orbitX": -9539.69,
+      "orbitY": 2750.23
+    },
+    {
+      "from": 39598,
+      "to": 3949
+    },
+    {
+      "from": 3949,
+      "to": 27296
+    },
+    {
+      "from": 3949,
+      "to": 15247,
+      "orbit": 1,
+      "orbitX": -9673.17,
+      "orbitY": 3005
+    },
+    {
+      "from": 28613,
+      "to": 39598
+    },
+    {
+      "from": 28613,
+      "to": 30553
+    },
+    {
+      "from": 15247,
+      "to": 46683
+    },
+    {
+      "from": 46683,
+      "to": 30553
+    },
+    {
+      "from": 4442,
+      "to": 62034
+    },
+    {
+      "from": 55931,
+      "to": 62034
+    },
+    {
+      "from": 55931,
+      "to": 62313
+    },
+    {
+      "from": 33452,
+      "to": 23192,
+      "orbit": 5,
+      "orbitX": -9957.12,
+      "orbitY": 2714.15
+    },
+    {
+      "from": 33452,
+      "to": 52796,
+      "orbit": 8,
+      "orbitX": -10315.6,
+      "orbitY": 843.528
+    },
+    {
+      "from": 53823,
+      "to": 10508,
+      "orbit": 2,
+      "orbitX": -9433.79,
+      "orbitY": 2249.97
+    },
+    {
+      "from": 1214,
+      "to": 53823,
+      "orbit": 3,
+      "orbitX": -9554.16,
+      "orbitY": 1550.98
+    }
+  ],
+  "min_x": -22597,
+  "min_y": -18720,
+  "max_x": 21814,
+  "max_y": 20053
+}

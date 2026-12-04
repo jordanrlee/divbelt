@@ -1,0 +1,18 @@
+Item Class: Body Armours
+Rarity: Rare
+Tempest Cloak
+Falconer's Jacket
+--------
+Quality: +20% (augmented)
+Evasion Rating: 1669 (augmented)
+Energy Shield: 502 (augmented)
+--------
+Requires: Level 75, 67 Dex, 67 Int
+--------
+Item Level: 82
+--------
++122 to maximum Life
++38% to Fire Resistance
++41% to Cold Resistance
++29% to Lightning Resistance
+--------

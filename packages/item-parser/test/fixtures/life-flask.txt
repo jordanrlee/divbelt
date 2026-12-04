@@ -1,0 +1,16 @@
+Item Class: Life Flasks
+Rarity: Magic
+Concentrated Ultimate Life Flask of the Spark
+--------
+Recovers 1750 Life over 3 Seconds
+Consumes 10 of 75 Charges on use
+Currently has 75 Charges
+--------
+Requires: Level 60
+--------
+Item Level: 81
+--------
+42% increased Amount Recovered
+Gains 0.18 Charges per Second
+--------
+Right click to drink. Can only hold charges while in belt. Refill at Wells or by killing monsters.

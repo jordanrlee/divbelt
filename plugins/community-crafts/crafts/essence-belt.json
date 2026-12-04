@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "title": "Life belt from an essence",
+  "author": "DivBelt",
+  "gameVersion": "0.5",
+  "target": {
+    "base": "Heavy Belt",
+    "itemLevel": 60,
+    "mods": ["+# to maximum Life", "+#% to Chaos Resistance"]
+  },
+  "materials": [
+    { "name": "Orb of Transmutation", "count": 1 },
+    { "name": "Essence of the Body", "count": 1 },
+    { "name": "Exalted Orb", "count": 3 }
+  ],
+  "steps": [
+    {
+      "action": "Use an Orb of Transmutation on a normal Heavy Belt",
+      "currency": "Orb of Transmutation",
+      "result": "A magic belt with one mod",
+      "chance": null,
+      "note": "The essence needs a magic item, so the belt must be magic first."
+    },
+    {
+      "action": "Use an Essence of the Body on the belt",
+      "currency": "Essence of the Body",
+      "result": "A rare belt with a maximum life mod",
+      "chance": 100,
+      "note": "The essence always adds its life mod, so life is safe from the start."
+    },
+    {
+      "action": "Use an Exalted Orb until the belt has four or more mods",
+      "currency": "Exalted Orb",
+      "result": "A rare belt with life and more useful mods",
+      "chance": null,
+      "note": "Chaos resistance is a good suffix to hope for here."
+    }
+  ],
+  "tags": ["belt", "essence", "budget"],
+  "rating": null,
+  "created": "2026-12-01T00:00:00.000Z",
+  "updated": "2026-12-01T00:00:00.000Z"
+}

@@ -1,0 +1,255 @@
+[
+  {
+    "ids": ["cold_damage_+%"],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1
+          }
+        ],
+        "format": ["#"],
+        "index_handlers": [[]],
+        "string": "{0}% increased [Cold] Damage"
+      },
+      {
+        "condition": [
+          {
+            "max": -1
+          }
+        ],
+        "format": ["#"],
+        "index_handlers": [["negate"]],
+        "string": "{0}% reduced [Cold] Damage"
+      }
+    ]
+  },
+  {
+    "ids": ["all_skill_gem_quality_+"],
+    "English": [
+      {
+        "condition": [{}],
+        "format": ["+#"],
+        "index_handlers": [[]],
+        "string": "{0}% to [Quality] of all Skills"
+      }
+    ]
+  },
+  {
+    "ids": ["critical_strike_chance_+%"],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1
+          }
+        ],
+        "format": ["#"],
+        "index_handlers": [[]],
+        "string": "{0}% increased [Critical|Critical Hit] Chance"
+      },
+      {
+        "condition": [
+          {
+            "max": -1
+          }
+        ],
+        "format": ["#"],
+        "index_handlers": [["negate"]],
+        "string": "{0}% reduced [Critical|Critical Hit] Chance"
+      }
+    ]
+  },
+  {
+    "ids": ["additional_all_attributes"],
+    "English": [
+      {
+        "condition": [{}],
+        "format": ["+#"],
+        "index_handlers": [[]],
+        "string": "{0} to all [Attributes|Attributes]"
+      }
+    ]
+  },
+  {
+    "ids": ["shock_chance_+%"],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1
+          }
+        ],
+        "format": ["#"],
+        "index_handlers": [[]],
+        "string": "{0}% increased chance to [Shock]"
+      },
+      {
+        "condition": [
+          {
+            "max": -1
+          }
+        ],
+        "format": ["#"],
+        "index_handlers": [["negate"]],
+        "string": "{0}% reduced chance to [Shock]"
+      }
+    ]
+  },
+  {
+    "ids": ["base_stun_recovery_+%"],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1
+          }
+        ],
+        "format": ["#"],
+        "index_handlers": [[]],
+        "string": "{0}% increased [StunRecovery|Stun Recovery]"
+      },
+      {
+        "condition": [
+          {
+            "max": -1
+          }
+        ],
+        "format": ["#"],
+        "index_handlers": [["negate"]],
+        "string": "{0}% reduced [StunRecovery|Stun Recovery]"
+      }
+    ]
+  },
+  {
+    "ids": ["skill_effect_duration_+%"],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1
+          }
+        ],
+        "format": ["#"],
+        "index_handlers": [[]],
+        "string": "{0}% increased Skill Effect Duration"
+      },
+      {
+        "condition": [
+          {
+            "max": -1
+          }
+        ],
+        "format": ["#"],
+        "index_handlers": [["negate"]],
+        "string": "{0}% reduced Skill Effect Duration"
+      }
+    ]
+  },
+  {
+    "ids": ["base_body_armour_permyriad_to_gain_as_physical_thorns_damage"],
+    "English": [
+      {
+        "condition": [{}],
+        "format": ["#"],
+        "index_handlers": [["divide_by_one_hundred"]],
+        "string": "Gain [Physical|Physical] [Thorns|Thorns] damage equal to {0}% of [ItemArmour|Item Armour] on [Equipped] Body Armour"
+      }
+    ]
+  },
+  {
+    "ids": ["base_debuff_slow_magnitude_+%"],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1
+          }
+        ],
+        "format": ["#"],
+        "index_handlers": [[]],
+        "string": "[Debuff|Debuffs] you inflict have {0}% increased [SlowMagnitudeModifier|Slow Magnitude]"
+      },
+      {
+        "condition": [
+          {
+            "max": -1
+          }
+        ],
+        "format": ["#"],
+        "index_handlers": [["negate"]],
+        "string": "[Debuff|Debuffs] you inflict have {0}% reduced [SlowMagnitudeModifier|Slow Magnitude]"
+      }
+    ]
+  },
+  {
+    "ids": ["freeze_applies_cold_resistance_+"],
+    "English": [
+      {
+        "condition": [{}],
+        "format": ["+#"],
+        "index_handlers": [[]],
+        "string": "Enemies [Freeze|Frozen] by you have {0}% to Cold Resistance"
+      }
+    ]
+  },
+  {
+    "ids": ["gain_tailwind_stack_on_skill_use"],
+    "English": [
+      {
+        "condition": [{}],
+        "format": ["ignore"],
+        "index_handlers": [[]],
+        "string": "Gain [Tailwind] on Skill use"
+      }
+    ]
+  },
+  {
+    "ids": ["lose_all_tailwind_when_hit"],
+    "English": [
+      {
+        "condition": [{}],
+        "format": ["ignore"],
+        "index_handlers": [[]],
+        "string": "Lose all [Tailwind] when [Hit]"
+      }
+    ]
+  },
+  {
+    "ids": ["regenerate_%_life_over_1_second_when_stunned"],
+    "English": [
+      {
+        "condition": [{}],
+        "format": ["#"],
+        "index_handlers": [[]],
+        "string": "Regenerate {0}% of maximum Life over 1 second when [Stun|Stunned]"
+      }
+    ]
+  },
+  {
+    "ids": ["stun_threshold_+_from_%_maximum_energy_shield"],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1
+          }
+        ],
+        "format": ["#"],
+        "index_handlers": [[]],
+        "string": "Gain additional [StunThreshold|Stun Threshold] equal to {0}% of maximum [EnergyShield|Energy Shield]"
+      }
+    ]
+  },
+  {
+    "ids": ["keystone_zealots_oath"],
+    "English": [
+      {
+        "condition": [{}],
+        "format": ["ignore"],
+        "index_handlers": [[]],
+        "string": "[ZealotsOath|Zealot's Oath]"
+      }
+    ]
+  }
+]

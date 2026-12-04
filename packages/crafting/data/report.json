@@ -1,0 +1,88 @@
+{
+  "unmapped": [],
+  "ambiguous": [],
+  "missing": {
+    "Amulet": [
+      "CastSpeedJewellery1",
+      "CastSpeedJewellery2",
+      "CastSpeedJewellery3",
+      "CastSpeedJewellery4",
+      "CastSpeedJewellery5",
+      "CastSpeedJewellery6"
+    ],
+    "Body Armour|dex_int_armour": [
+      "EnergyShieldRechargeRate4",
+      "EnergyShieldRechargeRate5______",
+      "EnergyShieldRechargeRate6"
+    ],
+    "Body Armour|int_armour": [
+      "EnergyShieldRechargeRate4",
+      "EnergyShieldRechargeRate5______",
+      "EnergyShieldRechargeRate6"
+    ],
+    "Body Armour|str_int_armour": [
+      "EnergyShieldRechargeRate4",
+      "EnergyShieldRechargeRate5______",
+      "EnergyShieldRechargeRate6"
+    ],
+    "Bow": ["LifeLeechLocal5", "ManaLeechLocal5"],
+    "Buckler": [
+      "ArmourAppliesToElementalDamage1",
+      "ArmourAppliesToElementalDamage2",
+      "ArmourAppliesToElementalDamage3",
+      "ArmourAppliesToElementalDamage4",
+      "ArmourAppliesToElementalDamage5",
+      "ArmourAppliesToElementalDamage6",
+      "LocalArmourAndEvasionAndStunThreshold1",
+      "LocalArmourAndEvasionAndStunThreshold2",
+      "LocalArmourAndEvasionAndStunThreshold3",
+      "LocalArmourAndEvasionAndStunThreshold4",
+      "LocalArmourAndEvasionAndStunThreshold5",
+      "LocalArmourAndEvasionAndStunThreshold6",
+      "LocalBaseArmourAndEvasionRating1",
+      "LocalBaseArmourAndEvasionRating2",
+      "LocalBaseArmourAndEvasionRating3",
+      "LocalBaseArmourAndEvasionRating4",
+      "LocalBaseArmourAndEvasionRating5",
+      "LocalBaseArmourAndEvasionRating6_",
+      "LocalBaseArmourAndEvasionRating7",
+      "LocalIncreasedArmourAndEvasion1",
+      "LocalIncreasedArmourAndEvasion2",
+      "LocalIncreasedArmourAndEvasion3",
+      "LocalIncreasedArmourAndEvasion4",
+      "LocalIncreasedArmourAndEvasion5",
+      "LocalIncreasedArmourAndEvasion6",
+      "LocalIncreasedArmourAndEvasion7",
+      "LocalIncreasedArmourAndEvasion8",
+      "ReducedExtraDamageFromCrits1___",
+      "ReducedExtraDamageFromCrits2__",
+      "ReducedExtraDamageFromCrits3",
+      "ReducedExtraDamageFromCrits4__",
+      "ReducedExtraDamageFromCrits5",
+      "Strength1",
+      "Strength2",
+      "Strength3",
+      "Strength4",
+      "Strength5",
+      "Strength6",
+      "Strength7",
+      "Strength8"
+    ],
+    "Crossbow": [
+      "GrenadeSkillAdditionalCooldownUse1",
+      "GrenadeSkillAdditionalCooldownUse2",
+      "GrenadeSkillAdditionalProjectile1",
+      "GrenadeSkillAdditionalProjectile2",
+      "GrenadeSkillCooldownRecovery1",
+      "GrenadeSkillCooldownRecovery2",
+      "GrenadeSkillCooldownRecovery3",
+      "GrenadeSkillCooldownRecovery4",
+      "GrenadeSkillCooldownRecovery5",
+      "GrenadeSkillCooldownRecovery6",
+      "LifeLeechLocal5",
+      "ManaLeechLocal5"
+    ],
+    "Quiver": ["AdditionalArrowChanceQuiver1", "AdditionalArrowChanceQuiver2"]
+  },
+  "essenceUnmapped": []
+}

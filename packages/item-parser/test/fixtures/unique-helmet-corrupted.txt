@@ -1,0 +1,18 @@
+Item Class: Helmets
+Rarity: Unique
+Crown of Thorns
+Crude Helm
+--------
+Armour: 47 (augmented)
+--------
+Item Level: 50
+--------
++20 to Armour
+Gain 2 Rage on Melee Hit
+10% of Melee Physical Damage taken reflected to Attacker
+Other Monsters cannot take their own Damage
+--------
+"Wear the pain proudly."
+--------
+Corrupted
+--------

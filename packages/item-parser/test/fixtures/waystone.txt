@@ -1,0 +1,20 @@
+Item Class: Waystones
+Rarity: Rare
+Ominous Haven
+Waystone (Tier 15)
+--------
+Waystone Tier: 15
+Revives Available: 4 (augmented)
+Item Quantity: +38% (augmented)
+Item Rarity: +27% (augmented)
+Monster Pack Size: +17% (augmented)
+Waystone Drop Chance: +120% (augmented)
+--------
+Item Level: 79
+--------
+Area has patches of Burning Ground
+Monsters deal 19% of Damage as Extra Fire
+Monsters have 35% increased Critical Hit Chance
+Players are Cursed with Enfeeble
+--------
+Can be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.

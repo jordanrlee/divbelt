@@ -1,0 +1,12 @@
+Item Class: Jewels
+Rarity: Rare
+Grim Ichor
+Ruby
+--------
+Item Level: 79
+--------
+15% increased Fire Damage
++7% to Fire Resistance
+5% increased Melee Damage
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.

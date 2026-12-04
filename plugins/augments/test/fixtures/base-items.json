@@ -1,0 +1,371 @@
+{
+  "Metadata/Items/SoulCores/RuneFire": {
+    "domain": "undefined",
+    "drop_level": 31,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Desert Rune",
+    "properties": {
+      "description": "",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["rune", "rune_normal", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Runes/FireRune.dds",
+      "id": "RuneFire"
+    }
+  },
+  "Metadata/Items/SoulCores/RuneFireGreater": {
+    "domain": "undefined",
+    "drop_level": 52,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Greater Desert Rune",
+    "properties": {
+      "description": "",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["rune", "rune_greater", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Runes/FireRuneTier2.dds",
+      "id": "RuneFireGreater__"
+    }
+  },
+  "Metadata/Items/SoulCores/RuneLightningLesser": {
+    "domain": "undefined",
+    "drop_level": 5,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Lesser Storm Rune",
+    "properties": {
+      "description": "",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["rune", "rune_lesser", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Runes/LightningRuneTier1.dds",
+      "id": "RuneLightningLesser"
+    }
+  },
+  "Metadata/Items/SoulCores/RuneLightning": {
+    "domain": "undefined",
+    "drop_level": 31,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Storm Rune",
+    "properties": {
+      "description": "",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["rune", "rune_normal", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Runes/LightningRune.dds",
+      "id": "RuneLightning_"
+    }
+  },
+  "Metadata/Items/SoulCores/RuneEnhanceLesser": {
+    "domain": "undefined",
+    "drop_level": 5,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Lesser Iron Rune",
+    "properties": {
+      "description": "",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["rune", "rune_lesser", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Runes/EnhanceRuneTier1.dds",
+      "id": "RuneEnhanceLesser"
+    }
+  },
+  "Metadata/Items/SoulCores/SoulCoreChaos": {
+    "domain": "undefined",
+    "drop_level": 35,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Soul Core of Tacati",
+    "properties": {
+      "description": "",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["soul_core", "soul_core_tier1", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/SoulCores/GreaterSoulCoreChaos.dds",
+      "id": "SoulCoreChaos"
+    }
+  },
+  "Metadata/Items/SoulCores/SoulCoreMaxLife": {
+    "domain": "undefined",
+    "drop_level": 35,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Soul Core of Jiquani",
+    "properties": {
+      "description": "Place into an empty [Augment] Socket in a Weapon or a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["soul_core", "soul_core_tier2", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/SoulCores/GreaterSoulCoreLife.dds",
+      "id": "SoulCoreMaxLife"
+    }
+  },
+  "Metadata/Items/SoulCores/TalismanBear": {
+    "domain": "undefined",
+    "drop_level": 35,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Bear Idol",
+    "properties": {
+      "description": "Place into an empty [Augment] Socket in a Helmet or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["idol", "wild_idol", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableBear.dds",
+      "id": "TalismanBear"
+    }
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyAshrend": {
+    "domain": "undefined",
+    "drop_level": 65,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Legacy of Ashrend",
+    "properties": {
+      "description": "Place into an empty [Augment] Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+      "directions": "",
+      "stack_size": 1,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["rune", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Expedition2/GameWarpRuneUniqueFragment.dds",
+      "id": "OlrothsLegacyAshrend"
+    }
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyBlackbraid": {
+    "domain": "undefined",
+    "drop_level": 65,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Legacy of Blackbraid",
+    "properties": {
+      "description": "Place into an empty [Augment] Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+      "directions": "",
+      "stack_size": 1,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["rune", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Expedition2/GameWarpRuneUniqueFragment.dds",
+      "id": "OlrothsLegacyBlackbraid"
+    }
+  },
+  "Metadata/Items/SoulCores/AmanamusGaze": {
+    "domain": "undefined",
+    "drop_level": 65,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Amanamu's Gaze",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["abyssal_eye", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/AbyssalEyeSocketables/AmanamusGaze.dds",
+      "id": "AbyssEyeSocketableAmanamu_Z_Z"
+    }
+  },
+  "Metadata/Items/SoulCores/CarvedCunning": {
+    "domain": "undefined",
+    "drop_level": 65,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Carved Cunning",
+    "properties": {},
+    "release_state": "released",
+    "tags": ["rune", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Ritual/RitualAmbushPredators.dds",
+      "id": "CarvedCunning"
+    }
+  },
+  "Metadata/Items/SoulCores/RuneWarpingAdditionalSuffix": {
+    "domain": "undefined",
+    "drop_level": 65,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Serle's Triumph",
+    "properties": {
+      "description": "Place into an empty [Augment] Socket in any Equipment to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["rune", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Expedition2/GameWarpRune2.dds",
+      "id": "WarpingRuneAdditionalSuffix"
+    }
+  },
+  "Metadata/Items/SoulCores/RuneOfTheAncients27": {
+    "domain": "undefined",
+    "drop_level": 15,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "[DNT-Unused] Rune of Wild Ferocity",
+    "properties": {
+      "description": "Place into an empty [Augment] Socket in a Martial Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["rune", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Expedition2/EarlyMythicRune14.dds",
+      "id": "AncientRune27"
+    }
+  },
+  "Metadata/Items/SoulCores/SoulCoreSpecial13": {
+    "domain": "undefined",
+    "drop_level": 65,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Cholotl's Soul Core of War",
+    "properties": {
+      "description": "Place into an empty [Augment] Socket in a Bow to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["soul_core", "soul_core_tier3", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/SoulCores/NewSoulCoreProjectile.dds",
+      "id": "SoulCoreSpecial13_"
+    }
+  },
+  "Metadata/Items/SoulCores/AugmentAnoint": {
+    "domain": "undefined",
+    "drop_level": 65,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Raven-Touched Shard",
+    "properties": {
+      "description": "Place into an empty [Augment] Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["rune", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Delirium/DeliriumEndgameSocketable.dds",
+      "id": "AugmentAnoint__"
+    }
+  },
+  "Metadata/Items/SoulCores/RuneWardSpecial1": {
+    "domain": "undefined",
+    "drop_level": 15,
+    "implicits": [],
+    "inventory_height": 1,
+    "inventory_width": 1,
+    "item_class": "SoulCore",
+    "name": "Warding Rune of Reinforcement",
+    "properties": {
+      "description": "",
+      "directions": "",
+      "stack_size": 10,
+      "stack_size_currency_tab": 5000
+    },
+    "release_state": "released",
+    "tags": ["rune", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Currency/Expedition2/RunicWard1.dds",
+      "id": "RuneWardSpecial1"
+    }
+  },
+  "Metadata/Items/Armours/BodyArmours/FourBodyStr1": {
+    "domain": "item",
+    "drop_level": 1,
+    "implicits": [],
+    "inventory_height": 3,
+    "inventory_width": 2,
+    "item_class": "Body Armour",
+    "name": "Rusted Cuirass",
+    "properties": {
+      "armour": {
+        "max": 45,
+        "min": 45
+      },
+      "movement_speed": -500
+    },
+    "release_state": "released",
+    "tags": ["str_armour", "ezomyte_basetype", "body_armour", "armour", "default"],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01.dds",
+      "id": "FourBodyStr1"
+    }
+  }
+}

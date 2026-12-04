@@ -1,0 +1,55 @@
+[
+  {
+    "file": "1920x1080-body-armour.jpg",
+    "expect": {
+      "item": "Body Armour",
+      "tiers": [2, 3, 3],
+      "choices": [
+        "(33-38)% increased Evasion Rating, +(33-41) to maximum Life",
+        "(40-60) to (61-92) Physical Thorns damage",
+        "+(51-53) to Spirit"
+      ]
+    }
+  },
+  {
+    "file": "2558x1442-windowed-body-armour.png",
+    "expect": {
+      "item": "Body Armour",
+      "tiers": [2, 3, 3],
+      "choices": [
+        "(33-38)% increased Evasion Rating, +(33-41) to maximum Life",
+        "(40-60) to (61-92) Physical Thorns damage",
+        "+(51-53) to Spirit"
+      ]
+    }
+  },
+  {
+    "file": "3832x2154-body-armour.png",
+    "expect": {
+      "item": "Body Armour",
+      "tiers": [2, 3, 3],
+      "choices": [
+        "(33-38)% increased Evasion Rating, +(33-41) to maximum Life",
+        "(40-60) to (61-92) Physical Thorns damage",
+        "+(51-53) to Spirit"
+      ]
+    }
+  },
+  {
+    "file": "3840x2160-body-armour.jpg",
+    "expect": {
+      "item": "Body Armour",
+      "tiers": [2, 3, 3],
+      "choices": [
+        "(33-38)% increased Evasion Rating, +(33-41) to maximum Life",
+        "(40-60) to (61-92) Physical Thorns damage",
+        "+(51-53) to Spirit"
+      ]
+    }
+  },
+  {
+    "file": "3840x2160-before-reveal.jpg",
+    "notFound": true,
+    "expect": { "choices": [] }
+  }
+]

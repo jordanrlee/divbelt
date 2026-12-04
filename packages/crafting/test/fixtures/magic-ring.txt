@@ -1,0 +1,13 @@
+Item Class: Rings
+Rarity: Magic
+Healthy Iron Ring of the Wrestler
+--------
+Requires: Level 11
+--------
+Item Level: 14
+--------
+Adds 1 to 4 Physical Damage to Attacks (implicit)
+--------
++22 to maximum Life
++11 to Strength
+--------

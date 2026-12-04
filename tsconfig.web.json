@@ -1,0 +1,21 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": { "lib": ["ES2023", "DOM", "DOM.Iterable"], "types": ["vite/client"] },
+  "include": [
+    "apps/desktop/src/renderer/**/*.ts",
+    "apps/desktop/src/renderer/**/*.tsx",
+    "apps/desktop/src/shared/**/*.ts",
+    "packages/ui/src/**/*.ts",
+    "packages/ui/src/**/*.tsx",
+    "packages/ui/test/**/*.tsx",
+    "packages/icons/src/**/*.ts",
+    "packages/icons/src/**/*.tsx",
+    "packages/icons/test/**/*.ts",
+    "packages/icons/test/**/*.tsx",
+    "plugins/*/test/**/*.tsx",
+    "apps/desktop/test/**/*.tsx",
+    "plugins/*/src/ui/**/*.ts",
+    "plugins/*/src/ui/**/*.tsx",
+    "plugins/*/src/shared/**/*.ts"
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "Metadata/Items/SoulCores/RuneFire": {
+    "categories": {
+      "Armour": {
+        "bonded_stat_text": ["+20 to maximum Life", "+20 to maximum Mana"],
+        "bonded_stats": [
+          {
+            "id": "base_maximum_life",
+            "local": false
+          },
+          {
+            "id": "base_maximum_mana",
+            "local": false
+          }
+        ],
+        "stat_text": ["+14% to [Resistances|Fire Resistance]"],
+        "stats": [
+          {
+            "id": "base_fire_damage_resistance_%",
+            "local": false
+          }
+        ],
+        "target": "Armour"
+      },
+      "Martial Weapon": {
+        "bonded_stat_text": ["30% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]"],
+        "bonded_stats": [
+          {
+            "id": "base_ignite_effect_+%",
+            "local": false
+          }
+        ],
+        "stat_text": ["Adds 7 to 11 [Fire|Fire] Damage"],
+        "stats": [
+          {
+            "id": "local_minimum_added_fire_damage",
+            "local": true
+          },
+          {
+            "id": "local_maximum_added_fire_damage",
+            "local": true
+          }
+        ],
+        "target": "[MartialWeapon|Martial Weapon]"
+      },
+      "Wand or Staff": {
+        "bonded_stat_text": ["30% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]"],
+        "bonded_stats": [
+          {
+            "id": "base_ignite_effect_+%",
+            "local": false
+          }
+        ],
+        "stat_text": ["[Gain] 8% of Damage as Extra [Fire] Damage"],
+        "stats": [
+          {
+            "id": "non_skill_base_all_damage_%_to_gain_as_fire",
+            "local": false
+          }
+        ],
+        "target": "Wand or Staff"
+      }
+    },
+    "required_level": 15,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/RuneFireGreater": {
+    "categories": {
+      "Armour": {
+        "bonded_stat_text": ["+20 to maximum Life", "+20 to maximum Mana"],
+        "bonded_stats": [
+          {
+            "id": "base_maximum_life",
+            "local": false
+          },
+          {
+            "id": "base_maximum_mana",
+            "local": false
+          }
+        ],
+        "stat_text": ["+18% to [Resistances|Fire Resistance]"],
+        "stats": [
+          {
+            "id": "base_fire_damage_resistance_%",
+            "local": false
+          }
+        ],
+        "target": "Armour"
+      },
+      "Martial Weapon": {
+        "bonded_stat_text": ["30% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]"],
+        "bonded_stats": [
+          {
+            "id": "base_ignite_effect_+%",
+            "local": false
+          }
+        ],
+        "stat_text": ["Adds 13 to 16 [Fire|Fire] Damage"],
+        "stats": [
+          {
+            "id": "local_minimum_added_fire_damage",
+            "local": true
+          },
+          {
+            "id": "local_maximum_added_fire_damage",
+            "local": true
+          }
+        ],
+        "target": "[MartialWeapon|Martial Weapon]"
+      },
+      "Wand or Staff": {
+        "bonded_stat_text": ["30% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]"],
+        "bonded_stats": [
+          {
+            "id": "base_ignite_effect_+%",
+            "local": false
+          }
+        ],
+        "stat_text": ["[Gain] 10% of Damage as Extra [Fire] Damage"],
+        "stats": [
+          {
+            "id": "non_skill_base_all_damage_%_to_gain_as_fire",
+            "local": false
+          }
+        ],
+        "target": "Wand or Staff"
+      }
+    },
+    "required_level": 30,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/RuneLightningLesser": {
+    "categories": {
+      "Armour": {
+        "bonded_stat_text": ["+20 to maximum Life", "+20 to maximum Mana"],
+        "bonded_stats": [
+          {
+            "id": "base_maximum_life",
+            "local": false
+          },
+          {
+            "id": "base_maximum_mana",
+            "local": false
+          }
+        ],
+        "stat_text": ["+10% to [Resistances|Lightning Resistance]"],
+        "stats": [
+          {
+            "id": "base_lightning_damage_resistance_%",
+            "local": false
+          }
+        ],
+        "target": "Armour"
+      },
+      "Martial Weapon": {
+        "bonded_stat_text": ["30% increased [BuffMagnitude|Magnitude] of [Shock|Shock] you inflict"],
+        "bonded_stats": [
+          {
+            "id": "shock_effect_+%",
+            "local": false
+          }
+        ],
+        "stat_text": ["Adds 1 to 10 [Lightning|Lightning] Damage"],
+        "stats": [
+          {
+            "id": "local_minimum_added_lightning_damage",
+            "local": true
+          },
+          {
+            "id": "local_maximum_added_lightning_damage",
+            "local": true
+          }
+        ],
+        "target": "[MartialWeapon|Martial Weapon]"
+      },
+      "Wand or Staff": {
+        "bonded_stat_text": ["30% increased [BuffMagnitude|Magnitude] of [Shock|Shock] you inflict"],
+        "bonded_stats": [
+          {
+            "id": "shock_effect_+%",
+            "local": false
+          }
+        ],
+        "stat_text": ["[Gain] 6% of Damage as Extra [Lightning] Damage"],
+        "stats": [
+          {
+            "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
+            "local": false
+          }
+        ],
+        "target": "Wand or Staff"
+      }
+    },
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/RuneLightning": {
+    "categories": {
+      "Armour": {
+        "bonded_stat_text": ["+20 to maximum Life", "+20 to maximum Mana"],
+        "bonded_stats": [
+          {
+            "id": "base_maximum_life",
+            "local": false
+          },
+          {
+            "id": "base_maximum_mana",
+            "local": false
+          }
+        ],
+        "stat_text": ["+14% to [Resistances|Lightning Resistance]"],
+        "stats": [
+          {
+            "id": "base_lightning_damage_resistance_%",
+            "local": false
+          }
+        ],
+        "target": "Armour"
+      },
+      "Martial Weapon": {
+        "bonded_stat_text": ["30% increased [BuffMagnitude|Magnitude] of [Shock|Shock] you inflict"],
+        "bonded_stats": [
+          {
+            "id": "shock_effect_+%",
+            "local": false
+          }
+        ],
+        "stat_text": ["Adds 1 to 20 [Lightning|Lightning] Damage"],
+        "stats": [
+          {
+            "id": "local_minimum_added_lightning_damage",
+            "local": true
+          },
+          {
+            "id": "local_maximum_added_lightning_damage",
+            "local": true
+          }
+        ],
+        "target": "[MartialWeapon|Martial Weapon]"
+      },
+      "Wand or Staff": {
+        "bonded_stat_text": ["30% increased [BuffMagnitude|Magnitude] of [Shock|Shock] you inflict"],
+        "bonded_stats": [
+          {
+            "id": "shock_effect_+%",
+            "local": false
+          }
+        ],
+        "stat_text": ["[Gain] 8% of Damage as Extra [Lightning] Damage"],
+        "stats": [
+          {
+            "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
+            "local": false
+          }
+        ],
+        "target": "Wand or Staff"
+      }
+    },
+    "required_level": 15,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/RuneEnhanceLesser": {
+    "categories": {
+      "Armour": {
+        "bonded_stat_text": ["+20 to maximum Life", "+20 to maximum Mana"],
+        "bonded_stats": [
+          {
+            "id": "base_maximum_life",
+            "local": false
+          },
+          {
+            "id": "base_maximum_mana",
+            "local": false
+          }
+        ],
+        "stat_text": ["14% increased [Armour|Armour], [Evasion|Evasion] and [EnergyShield|Energy Shield]"],
+        "stats": [
+          {
+            "id": "local_armour_and_evasion_and_energy_shield_+%",
+            "local": true
+          }
+        ],
+        "target": "Armour"
+      },
+      "Martial Weapon": {
+        "bonded_stat_text": ["20% increased effect of [ArmourBreak|Fully Broken Armour]"],
+        "bonded_stats": [
+          {
+            "id": "broken_armour_and_sundered_armour_debuff_effect_+%",
+            "local": false
+          }
+        ],
+        "stat_text": ["14% increased [Physical] Damage"],
+        "stats": [
+          {
+            "id": "local_physical_damage_+%",
+            "local": true
+          }
+        ],
+        "target": "[MartialWeapon|Martial Weapon]"
+      },
+      "Wand or Staff": {
+        "bonded_stat_text": [
+          "[ArmourBreak|Break] [Armour] on [Critical|Critical Hit] with [Spell|Spells] equal to 12% of [Physical|Physical] Damage dealt"
+        ],
+        "bonded_stats": [
+          {
+            "id": "armour_break_equal_to_%_physical_damage_dealt_on_critical_strike_with_spells",
+            "local": false
+          }
+        ],
+        "stat_text": ["20% increased [Spell] Damage"],
+        "stats": [
+          {
+            "id": "spell_damage_+%",
+            "local": false
+          }
+        ],
+        "target": "Wand or Staff"
+      }
+    },
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/SoulCoreChaos": {
+    "categories": {
+      "Armour": {
+        "stat_text": ["+13% to [Resistances|Chaos Resistance]"],
+        "stats": [
+          {
+            "id": "base_chaos_damage_resistance_%",
+            "local": false
+          }
+        ],
+        "target": "Armour"
+      },
+      "Martial Weapon": {
+        "stat_text": ["25% increased [BuffMagnitude|Magnitude] of [Poison] you inflict"],
+        "stats": [
+          {
+            "id": "base_poison_effect_+%",
+            "local": false
+          }
+        ],
+        "target": "[MartialWeapon|Martial Weapon]"
+      }
+    },
+    "type_id": "SoulCore",
+    "type_name": "[SoulCore|Soul Core]"
+  },
+  "Metadata/Items/SoulCores/SoulCoreMaxLife": {
+    "categories": {
+      "Body Armour": {
+        "stat_text": ["5% increased maximum Life"],
+        "stats": [
+          {
+            "id": "maximum_life_+%",
+            "local": false
+          }
+        ],
+        "target": ["Body Armours"]
+      },
+      "Martial Weapon": {
+        "stat_text": ["Recover 5% of maximum Life on Kill"],
+        "stats": [
+          {
+            "id": "recover_%_maximum_life_on_kill",
+            "local": false
+          }
+        ],
+        "target": "[MartialWeapon|Martial Weapon]"
+      }
+    },
+    "limit": "1",
+    "type_id": "SoulCore",
+    "type_name": "[SoulCore|Soul Core]"
+  },
+  "Metadata/Items/SoulCores/TalismanBear": {
+    "categories": {
+      "Helmet": {
+        "bonded_stat_text": ["12% increased [Reservation] [Efficiency] of [Companion] Skills"],
+        "bonded_stats": [
+          {
+            "id": "reservation_efficiency_+%_of_companion_skills",
+            "local": false
+          }
+        ],
+        "stat_text": ["10% increased Area of Effect"],
+        "stats": [
+          {
+            "id": "base_skill_area_of_effect_+%",
+            "local": false
+          }
+        ],
+        "target": ["Helmets"]
+      },
+      "Sceptre": {
+        "bonded_stat_text": ["40% increased [Attack] Damage while [Shapeshift|Shapeshifted]"],
+        "bonded_stats": [
+          {
+            "id": "attack_damage_+%_while_shapeshifted",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "[Allies|Allies] in your [Presence|Presence] deal 12 to 18 added [Attack|Attack] [Physical|Physical] Damage"
+        ],
+        "stats": [
+          {
+            "id": "allies_in_presence_attack_minimum_added_physical_damage",
+            "local": false
+          },
+          {
+            "id": "allies_in_presence_attack_maximum_added_physical_damage",
+            "local": false
+          }
+        ],
+        "target": ["Sceptres"]
+      }
+    },
+    "type_id": "Idol",
+    "type_name": "[Idol]"
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyAshrend": {
+    "categories": {
+      "Body Armour": {
+        "bonded_stat_text": ["+35% to [Resistances|Fire Resistance]"],
+        "bonded_stats": [
+          {
+            "id": "base_fire_damage_resistance_%",
+            "local": false
+          }
+        ],
+        "stat_text": ["Cannot be [Ignite|Ignited]", "-10 [Physical] Damage taken from [Attack] Hits"],
+        "stats": [
+          {
+            "id": "base_cannot_be_ignited",
+            "local": false
+          },
+          {
+            "id": "physical_attack_damage_taken_+",
+            "local": false
+          }
+        ],
+        "target": ["Body Armours"]
+      }
+    },
+    "limit": "1 [AldursLegacy|Aldur's Legacy]",
+    "required_level": 65,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyBlackbraid": {
+    "categories": {
+      "Body Armour": {
+        "bonded_stat_text": ["+15% to all [ElementalDamage|Elemental] [Resistances]"],
+        "bonded_stats": [
+          {
+            "id": "base_resist_all_elements_%",
+            "local": false
+          }
+        ],
+        "stat_text": ["+50% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]"],
+        "stats": [
+          {
+            "id": "armour_%_applies_to_fire_cold_lightning_damage",
+            "local": false
+          }
+        ],
+        "target": ["Body Armours"]
+      }
+    },
+    "limit": "1 [AldursLegacy|Aldur's Legacy]",
+    "required_level": 65,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/AmanamusGaze": {
+    "categories": {
+      "Body Armour": {
+        "stat_text": ["+2 to [Armour] per 1 [Spirit]"],
+        "stats": [
+          {
+            "id": "armour_+_per_1_spirit",
+            "local": false
+          }
+        ],
+        "target": ["Body Armours"]
+      },
+      "Boots": {
+        "stat_text": [
+          "1% increased Movement Speed per 15 [Spirit], up to a maximum of 40%\nOther Modifiers to Movement Speed except for Sprinting do not apply"
+        ],
+        "stats": [
+          {
+            "id": "abyss_socketable_movement_speed_is_only_base_+%_per_15_spirit_up_to_+40%",
+            "local": false
+          }
+        ],
+        "target": ["Boots"]
+      },
+      "Helmet": {
+        "stat_text": ["Remove a [DamagingAilments|Damaging Ailment] when you use a [Command] Skill"],
+        "stats": [
+          {
+            "id": "remove_damaging_ailment_on_using_command_skill",
+            "local": false
+          }
+        ],
+        "target": ["Helmets"]
+      }
+    },
+    "limit": "1 [Ancient|Ancient Augment]",
+    "required_level": 60,
+    "type_id": "AbyssalEye",
+    "type_name": "[AbyssalEye|Abyssal Eye]"
+  },
+  "Metadata/Items/SoulCores/CarvedCunning": {
+    "categories": {
+      "Body Armour": {
+        "bonded_stat_text": ["8% increased [Deflect|Deflection Rating]"],
+        "bonded_stats": [
+          {
+            "id": "deflection_rating_+%",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "Prevent +5% of Damage from [Deflect|Deflected] [Hit|Hits] if you've\n[Deflect|Deflected] no [Hit|Hits] [Recently]"
+        ],
+        "stats": [
+          {
+            "id": "base_damage_%_deflected_if_you_have_not_deflected_recently",
+            "local": false
+          }
+        ],
+        "target": ["Body Armours"]
+      },
+      "Boots": {
+        "bonded_stat_text": ["[Buff|Buffs] on you expire 10% slower"],
+        "bonded_stats": [
+          {
+            "id": "buff_time_passed_+%_only_buff_category",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "Gain [Onslaught|Onslaught] for 4 seconds when your [Mark|Marks] [MarkActivate|Activate]"
+        ],
+        "stats": [
+          {
+            "id": "gain_onslaught_for_x_seconds_when_your_marks_activate",
+            "local": false
+          }
+        ],
+        "target": ["Boots"]
+      },
+      "Helmet": {
+        "bonded_stat_text": ["30% increased [Accuracy] Rating"],
+        "bonded_stats": [
+          {
+            "id": "accuracy_rating_+%",
+            "local": false
+          }
+        ],
+        "stat_text": ["Enemies which are on Full Life cannot [Evasion|Evade] your [Hit|Hits]"],
+        "stats": [
+          {
+            "id": "cannot_miss_against_full_life_enemies",
+            "local": false
+          }
+        ],
+        "target": ["Helmets"]
+      }
+    },
+    "limit": "1 [Ancient|Ancient Augment]",
+    "required_level": 60,
+    "type_id": "Idol",
+    "type_name": "[Idol]"
+  },
+  "Metadata/Items/SoulCores/RuneWarpingAdditionalSuffix": {
+    "categories": {
+      "All": {
+        "stat_text": ["+1 Suffix Modifier allowed"],
+        "stats": [
+          {
+            "id": "local_maximum_suffixes_allowed_+",
+            "local": true
+          },
+          {
+            "id": "local_maximum_mods_allowed_+",
+            "local": true
+          }
+        ],
+        "target": "All Equipment"
+      }
+    },
+    "limit": "1",
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/RuneOfTheAncients27": {
+    "categories": {},
+    "limit": "1",
+    "required_level": 15,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/SoulCoreSpecial13": {
+    "categories": {
+      "Bow": {
+        "stat_text": ["[Projectile|Projectiles] have 20% chance to [Chain] an additional time from terrain"],
+        "stats": [
+          {
+            "id": "projectile_chance_to_chain_1_extra_time_from_terrain_%",
+            "local": false
+          }
+        ],
+        "target": ["Bows"]
+      }
+    },
+    "limit": "1",
+    "required_level": 50,
+    "type_id": "SoulCore",
+    "type_name": "[SoulCore|Soul Core]"
+  },
+  "Metadata/Items/SoulCores/AugmentAnoint": {
+    "categories": {
+      "Helmet": {
+        "stat_text": ["[RavenTouched|Raven-Touched]"],
+        "stats": [
+          {
+            "id": "local_item_can_be_instilled",
+            "local": true
+          }
+        ],
+        "target": ["Helmets"]
+      }
+    },
+    "limit": "1",
+    "required_level": 60,
+    "type_id": "CongealedMist",
+    "type_name": "[CongealedMist|Congealed Mist]"
+  },
+  "Metadata/Items/SoulCores/RuneWardSpecial1": {
+    "categories": {
+      "Armour": {
+        "bonded_stat_text": ["[StatGain|Gain] 2% of maximum Life as Extra maximum [Ward|Runic Ward]"],
+        "bonded_stats": [
+          {
+            "id": "base_maximum_life_%_to_gain_as_maximum_ward",
+            "local": false
+          }
+        ],
+        "stat_text": ["20% increased [Ward|Runic Ward]"],
+        "stats": [
+          {
+            "id": "local_ward_+%",
+            "local": true
+          }
+        ],
+        "target": "Armour"
+      }
+    },
+    "required_level": 15,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  }
+}

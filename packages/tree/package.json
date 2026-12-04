@@ -1,0 +1,13 @@
+{
+  "name": "@divbelt/tree",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/tree.ts",
+    "./node": "./src/source.ts"
+  },
+  "dependencies": {
+    "@divbelt/net": "workspace:*"
+  }
+}

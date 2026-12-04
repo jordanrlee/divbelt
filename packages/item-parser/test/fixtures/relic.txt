@@ -1,0 +1,10 @@
+Item Class: Relics
+Rarity: Magic
+Fortifying Seal Relic of Honour
+--------
+Item Level: 72
+--------
++14% to Maximum Honour Resistance
+6% increased Honour restored
+--------
+Place this item on the Relic Altar at the start of the Trial of the Sekhemas

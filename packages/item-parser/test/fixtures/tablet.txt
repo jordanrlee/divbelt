@@ -1,0 +1,13 @@
+Item Class: Tablet
+Rarity: Magic
+Expedition Precursor Tablet of Remnants
+--------
+Item Level: 78
+--------
+Adds an Expedition Encounter to Maps within the Tower's range (implicit)
+--------
+Expeditions in Map have +1 Remnant
+--------
+10 uses remaining
+--------
+Can be used in a completed Tower to influence surrounding Maps. Tablets are consumed once placed into a Tower.

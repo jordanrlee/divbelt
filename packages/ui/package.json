@@ -1,0 +1,38 @@
+{
+  "name": "@divbelt/ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./testing": "./src/testing.tsx"
+  },
+  "dependencies": {
+    "@divbelt/core": "workspace:*",
+    "@divbelt/economy": "workspace:*",
+    "@divbelt/item-parser": "workspace:*",
+    "@divbelt/plugin-api": "workspace:*",
+    "@divbelt/tree": "workspace:*"
+  },
+  "peerDependencies": {
+    "@emotion/react": "*",
+    "@emotion/styled": "*",
+    "@fontsource/nunito": "*",
+    "@mui/icons-material": "*",
+    "@mui/material": "*",
+    "react": "*"
+  },
+  "devDependencies": {
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.1",
+    "@fontsource/nunito": "5.3.0",
+    "@mui/icons-material": "9.6.0",
+    "@mui/material": "9.6.0",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/react": "16.3.3",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

@@ -1,0 +1,64 @@
+#=====================================================
+# DivBelt tier test filter: written for tests
+#=====================================================
+
+# [[0100]] Currency
+Show # $type->currency $tier->t1
+	Class == "Stackable Currency"
+	BaseType == "Divine Orb" "Mirror of Kalandra"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	CustomAlertSound "2currency.mp3" 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # $type->currency $tier->t2
+	Class == "Stackable Currency"
+	BaseType == "Exalted Orb" "Chaos Orb" # common but useful
+	SetFontSize 40
+	SetTextColor 255 207 132
+	PlayEffect Yellow
+
+Show # $type->currency $tier->t3
+	Class == "Stackable Currency"
+	BaseType == "Orb of Transmutation" "Orb of Augmentation"
+	SetFontSize 35
+
+# decorators
+Show # $type->decorators->rare
+	Rarity Rare
+	SetBorderColor 100 100 100 255
+	Continue
+
+Show # $type->waystones $tier->mid
+	WaystoneTier >= 6
+	WaystoneTier <= 11
+	Class == "Waystones"
+	SetFontSize 40
+
+Show # $type->uniques $tier->t1
+	Rarity Unique
+	BaseType == "Silk Robe" "Gold Ring"
+	SetFontSize 45
+
+Show # $type->uniques $tier->t2
+	Rarity Unique
+	BaseType == "Iron Ring"
+	SetFontSize 38
+
+Show
+	Rarity Rare
+	Class == "Rings" "Amulets"
+	ItemLevel >= 82
+	SetFontSize 38
+
+Hide
+	Rarity <= Magic
+	Class == "Rings"
+	AreaLevel >= 65
+
+Show
+	Class == "Body Armours"
+	SetFontSize 30

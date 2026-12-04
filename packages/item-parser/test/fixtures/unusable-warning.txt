@@ -1,0 +1,17 @@
+Item Class: One Hand Maces
+Rarity: Rare
+Dire Club
+You cannot use this item. Its stats will be ignored
+Marauding Mace
+--------
+Physical Damage: 19-31
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.45
+--------
+Requires: Level 33, 62 Str
+--------
+Item Level: 40
+--------
++8 to Strength
+Adds 3 to 5 Physical Damage
+--------

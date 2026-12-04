@@ -1,0 +1,48 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+      description: Which tool or part of the app, such as "Price check" or "Settings"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: What you did, one step per line
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Add a screenshot if it shows the problem
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: DivBelt version
+      description: Shown on the About page
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Windows version, game resolution and Windows display scaling
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or crash report
+      description: Copy the relevant lines from the Logs page, or attach a crash report from the About page. Remove account names first.
+      render: text

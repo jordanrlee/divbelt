@@ -1,0 +1,10 @@
+Item Class: Trial Coins
+Rarity: Normal
+Djinn Barya
+--------
+Area Level: 70
+Number of Trials: 6
+--------
+Item Level: 70
+--------
+Take this item to the Relic Altar in the Trial of the Sekhemas

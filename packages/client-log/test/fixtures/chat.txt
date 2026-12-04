@@ -1,0 +1,20 @@
+2026/12/02 10:00:00 1000 abc [INFO Client 100] [VULKAN] Supported device extension: VK_KHR_swapchain
+2026/12/02 10:00:01 1001 abc [INFO Client 100] [WINDOW] Gained focus
+2026/12/02 10:00:02 1002 abc [INFO Client 100] Connecting to instance server at 10.0.0.1:6112
+2026/12/02 10:00:03 1003 abc [DEBUG Client 100] Tile hash: 4213083321
+2026/12/02 10:00:04 1004 abc [INFO Client 100] Doodad hash: 2112259141
+2026/12/02 10:00:05 1005 abc [INFO Client 100] : You have entered Clearfell Encampment.
+2026/12/02 10:00:06 1006 abc [INFO Client 100] Davin, The Boss of the Docks: You there!
+2026/12/02 10:00:07 1007 abc [INFO Client 100] [SCENE] Set Source [Clearfell Encampment]
+2026/12/02 10:00:08 1008 abc [INFO Client 100] Successfully allocated passive skill id: strength5
+2026/12/02 10:01:00 1100 abc [INFO Client 100] @From Buyer_One: Hi, I would like to buy your Divine Orb listed for 1 exalted in Standard (stash tab "~price"; position: left 1, top 2)
+2026/12/02 10:01:05 1105 abc [INFO Client 100] @To Buyer_One: Sure, invite sent
+2026/12/02 10:01:10 1110 abc [INFO Client 100] @From <CARRY> Raider: wts boss kill?
+2026/12/02 10:02:00 1200 abc [INFO Client 100] %Partymate: ready when you are
+2026/12/02 10:02:05 1205 abc [INFO Client 100] &<CARRY> Guildie: anyone up for a map?
+2026/12/02 10:02:10 1210 abc [INFO Client 100] &Guildmate: gg
+2026/12/02 10:03:00 1300 abc [INFO Client 100] #Shouter: hello world: with a colon
+2026/12/02 10:03:05 1305 abc [INFO Client 100] $Seller: WTS Mirror of Kalandra
+2026/12/02 10:03:10 1310 abc [INFO Client 100] Neighbor: hi there
+2026/12/02 10:03:15 1315 abc [INFO Client 100] <CARRY> Tagged: local with a tag
+2026/12/02 10:03:20 1320 abc [DEBUG Client 100] %NotChat: debug lines are not chat

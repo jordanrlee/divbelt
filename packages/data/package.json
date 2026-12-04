@@ -1,0 +1,14 @@
+{
+  "name": "@divbelt/data",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./store": "./src/store.ts"
+  },
+  "dependencies": {
+    "@divbelt/item-parser": "workspace:*",
+    "@divbelt/net": "workspace:*"
+  }
+}

@@ -1,0 +1,16 @@
+Item Class: Amulets
+Rarity: Rare
+Arc Choker
+Gold Amulet
+--------
+Requires: Level 68
+--------
+Item Level: 82
+--------
+12% increased Rarity of Items found (implicit)
+--------
++46 to Spirit (fractured)
++164 to maximum Mana
++31 to Dexterity
+18% increased Rarity of Items found
+--------

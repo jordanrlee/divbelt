@@ -1,0 +1,24 @@
+Item Class: Quarterstaves
+Rarity: Rare
+Golem Pillar
+Striking Quarterstaff
+--------
+Quality: +20% (augmented)
+Physical Damage: 72-140 (augmented)
+Critical Hit Chance: 10.00%
+Attacks per Second: 1.40
+--------
+Requires: Level 45, 54 Dex, 54 Int
+--------
+Sockets: S S
+--------
+Item Level: 63
+--------
+Adds 4 to 7 Fire Damage (rune)
+Adds 1 to 20 Lightning Damage (rune)
+--------
+67% increased Physical Damage
+Adds 9 to 15 Physical Damage
++82 to Accuracy Rating
+10% increased Attack Speed
+--------

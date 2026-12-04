@@ -1,0 +1,1512 @@
+{
+  "source": "poe2db.tw",
+  "generatedAt": "2026-11-12",
+  "essences": [
+    {
+      "name": "Essence of Abrasion",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalAddedPhysicalDamage5",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "LocalAddedPhysicalDamageTwoHand5",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Alacrity",
+      "removes": false,
+      "mods": [
+        {
+          "id": "IncreasedCastSpeed3",
+          "classes": ["Focus", "Wand"]
+        },
+        {
+          "id": "IncreasedCastSpeedTwoHand3",
+          "classes": ["Staff"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Battle",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalIncreasedAccuracy5",
+          "classes": ["Bow", "Crossbow", "One Hand Mace", "Spear", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Command",
+      "removes": false,
+      "mods": [
+        {
+          "id": "NearbyAlliesAllDamage4",
+          "classes": ["Sceptre"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Delirium",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceGrantedPassive",
+          "classes": ["Body Armour"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Electricity",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalAddedLightningDamage5",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "LocalAddedLightningDamageTwoHand5",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Enhancement",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalIncreasedArmourAndEnergyShield4",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedArmourAndEvasion4",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedEnergyShieldPercent4",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedEvasionAndEnergyShield4",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedEvasionRatingPercent4",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedPhysicalDamageReductionRatingPercent4",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Flames",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalAddedFireDamage5",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "LocalAddedFireDamageTwoHand5",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Grounding",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LightningResist4",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Buckler",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "Ring",
+            "Shield"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Haste",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalIncreasedAttackSpeed3",
+          "classes": ["Bow", "Crossbow"]
+        },
+        {
+          "id": "LocalIncreasedAttackSpeed5",
+          "classes": ["One Hand Mace", "Spear", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Horror",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceLocalRuneAndSoulCoreEffect1",
+          "classes": ["Boots", "Gloves"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Hysteria",
+      "removes": true,
+      "mods": [
+        {
+          "id": "AttackerTakesDamage6",
+          "classes": ["Body Armour"]
+        },
+        {
+          "id": "CriticalMultiplier4",
+          "classes": ["Gloves"]
+        },
+        {
+          "id": "DamageTakenGainedAsLife4_",
+          "classes": ["Amulet"]
+        },
+        {
+          "id": "DamageWithBows5",
+          "classes": ["Quiver"]
+        },
+        {
+          "id": "EnergyShieldRechargeRate5______",
+          "classes": ["Focus"]
+        },
+        {
+          "id": "GlobalMinionSpellSkillGemLevel1",
+          "classes": ["Helmet"]
+        },
+        {
+          "id": "LocalBlockChance2",
+          "classes": ["Buckler", "Shield"]
+        },
+        {
+          "id": "ManaRegeneration5",
+          "classes": ["Ring"]
+        },
+        {
+          "id": "MovementVelocity5",
+          "classes": ["Boots"]
+        },
+        {
+          "id": "StunThreshold10",
+          "classes": ["Belt"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Ice",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalAddedColdDamage5",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "LocalAddedColdDamageTwoHand5",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Insanity",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceCorruptForTwoEnchantments1",
+          "classes": ["Belt"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Insulation",
+      "removes": false,
+      "mods": [
+        {
+          "id": "FireResist4",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Buckler",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "Ring",
+            "Shield"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Opulence",
+      "removes": false,
+      "mods": [
+        {
+          "id": "ItemFoundRarityIncrease2",
+          "classes": ["Amulet", "Boots", "Gloves", "Helmet", "Ring"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Ruin",
+      "removes": false,
+      "mods": [
+        {
+          "id": "ChaosResist2",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Buckler",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "Ring",
+            "Shield"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Seeking",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalCriticalStrikeChance3",
+          "classes": ["Bow", "Crossbow", "One Hand Mace", "Spear", "Talisman", "Two Hand Mace", "Warstaff"]
+        },
+        {
+          "id": "SpellCriticalStrikeChance3",
+          "classes": ["Focus", "Wand"]
+        },
+        {
+          "id": "SpellCriticalStrikeChanceTwoHand3",
+          "classes": ["Staff"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Sorcery",
+      "removes": false,
+      "mods": [
+        {
+          "id": "SpellDamageOnTwoHandWeapon4",
+          "classes": ["Staff"]
+        },
+        {
+          "id": "SpellDamageOnWeapon4",
+          "classes": ["Focus", "Wand"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of Thawing",
+      "removes": false,
+      "mods": [
+        {
+          "id": "ColdResist4",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Buckler",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "Ring",
+            "Shield"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Essence of the Abyss",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceAbyssPrefix",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Bow",
+            "Buckler",
+            "Crossbow",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "One Hand Mace",
+            "Quiver",
+            "Ring",
+            "Sceptre",
+            "Shield",
+            "Spear",
+            "Staff",
+            "Talisman",
+            "Two Hand Mace",
+            "Wand",
+            "Warstaff"
+          ]
+        },
+        {
+          "id": "EssenceAbyssSuffix",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Bow",
+            "Buckler",
+            "Crossbow",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "One Hand Mace",
+            "Quiver",
+            "Ring",
+            "Sceptre",
+            "Shield",
+            "Spear",
+            "Staff",
+            "Talisman",
+            "Two Hand Mace",
+            "Wand",
+            "Warstaff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Essence of the Body",
+      "removes": false,
+      "mods": [
+        {
+          "id": "IncreasedLife6",
+          "classes": ["Amulet", "Boots", "Gloves", "Ring"]
+        },
+        {
+          "id": "IncreasedLife7",
+          "classes": ["Belt", "Body Armour", "Buckler", "Helmet", "Shield"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of the Breach",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceBreach",
+          "classes": ["Amulet", "Ring"]
+        }
+      ]
+    },
+    {
+      "name": "Essence of the Infinite",
+      "removes": false,
+      "mods": [
+        {
+          "id": "Dexterity4",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Bow",
+            "Buckler",
+            "Crossbow",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "One Hand Mace",
+            "Quiver",
+            "Ring",
+            "Sceptre",
+            "Shield",
+            "Spear",
+            "Staff",
+            "Talisman",
+            "Two Hand Mace",
+            "Wand",
+            "Warstaff"
+          ]
+        },
+        {
+          "id": "Intelligence4",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Bow",
+            "Buckler",
+            "Crossbow",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "One Hand Mace",
+            "Quiver",
+            "Ring",
+            "Sceptre",
+            "Shield",
+            "Spear",
+            "Staff",
+            "Talisman",
+            "Two Hand Mace",
+            "Wand",
+            "Warstaff"
+          ]
+        },
+        {
+          "id": "Strength4",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Bow",
+            "Buckler",
+            "Crossbow",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "One Hand Mace",
+            "Quiver",
+            "Ring",
+            "Sceptre",
+            "Shield",
+            "Spear",
+            "Staff",
+            "Talisman",
+            "Two Hand Mace",
+            "Wand",
+            "Warstaff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Essence of the Mind",
+      "removes": false,
+      "mods": [
+        {
+          "id": "IncreasedMana6",
+          "classes": ["Belt", "Boots", "Gloves", "Helmet"]
+        },
+        {
+          "id": "IncreasedMana7",
+          "classes": ["Amulet", "Ring"]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Abrasion",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalAddedPhysicalDamage7",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "LocalAddedPhysicalDamageTwoHand7",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Alacrity",
+      "removes": false,
+      "mods": [
+        {
+          "id": "IncreasedCastSpeed5",
+          "classes": ["Focus", "Wand"]
+        },
+        {
+          "id": "IncreasedCastSpeedTwoHand5",
+          "classes": ["Staff"]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Battle",
+      "removes": false,
+      "mods": [
+        {
+          "id": "IncreasedAccuracy7",
+          "classes": [
+            "Bow",
+            "Crossbow",
+            "Gloves",
+            "One Hand Mace",
+            "Quiver",
+            "Spear",
+            "Talisman",
+            "Two Hand Mace",
+            "Warstaff"
+          ]
+        },
+        {
+          "id": "LocalIncreasedAccuracy7",
+          "classes": [
+            "Bow",
+            "Crossbow",
+            "Gloves",
+            "One Hand Mace",
+            "Quiver",
+            "Spear",
+            "Talisman",
+            "Two Hand Mace",
+            "Warstaff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Command",
+      "removes": false,
+      "mods": [
+        {
+          "id": "NearbyAlliesAllDamage6",
+          "classes": ["Sceptre"]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Electricity",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalAddedLightningDamage7",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "LocalAddedLightningDamageTwoHand7",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Enhancement",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalIncreasedArmourAndEnergyShield5",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedArmourAndEvasion5",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedEnergyShieldPercent5",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedEvasionAndEnergyShield5_",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedEvasionRatingPercent5",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedPhysicalDamageReductionRatingPercent5",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Flames",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalAddedFireDamage7",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "LocalAddedFireDamageTwoHand7",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Grounding",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LightningResist6",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Buckler",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "Ring",
+            "Shield"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Haste",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalIncreasedAttackSpeed4",
+          "classes": ["Bow", "Crossbow"]
+        },
+        {
+          "id": "LocalIncreasedAttackSpeed7",
+          "classes": ["One Hand Mace", "Spear", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Ice",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalAddedColdDamage7",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "LocalAddedColdDamageTwoHand7",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Insulation",
+      "removes": false,
+      "mods": [
+        {
+          "id": "FireResist6",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Buckler",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "Ring",
+            "Shield"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Opulence",
+      "removes": false,
+      "mods": [
+        {
+          "id": "ItemFoundRarityIncrease3",
+          "classes": ["Amulet", "Boots", "Gloves", "Helmet", "Ring"]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Ruin",
+      "removes": false,
+      "mods": [
+        {
+          "id": "ChaosResist4",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Buckler",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "Ring",
+            "Shield"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Seeking",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalCriticalStrikeChance4",
+          "classes": ["Bow", "Crossbow", "One Hand Mace", "Spear", "Talisman", "Two Hand Mace", "Warstaff"]
+        },
+        {
+          "id": "SpellCriticalStrikeChance4",
+          "classes": ["Focus", "Wand"]
+        },
+        {
+          "id": "SpellCriticalStrikeChanceTwoHand4",
+          "classes": ["Staff"]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Sorcery",
+      "removes": false,
+      "mods": [
+        {
+          "id": "SpellDamageOnTwoHandWeapon6",
+          "classes": ["Staff"]
+        },
+        {
+          "id": "SpellDamageOnWeapon6",
+          "classes": ["Focus", "Wand"]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Thawing",
+      "removes": false,
+      "mods": [
+        {
+          "id": "ColdResist6",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Buckler",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "Ring",
+            "Shield"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of the Body",
+      "removes": false,
+      "mods": [
+        {
+          "id": "IncreasedLife7",
+          "classes": ["Amulet", "Boots", "Gloves"]
+        },
+        {
+          "id": "IncreasedLife8",
+          "classes": ["Belt", "Body Armour", "Buckler", "Helmet", "Shield"]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of the Infinite",
+      "removes": false,
+      "mods": [
+        {
+          "id": "Dexterity6",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Bow",
+            "Buckler",
+            "Crossbow",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "One Hand Mace",
+            "Quiver",
+            "Ring",
+            "Sceptre",
+            "Shield",
+            "Spear",
+            "Staff",
+            "Talisman",
+            "Two Hand Mace",
+            "Wand",
+            "Warstaff"
+          ]
+        },
+        {
+          "id": "Intelligence6",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Bow",
+            "Buckler",
+            "Crossbow",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "One Hand Mace",
+            "Quiver",
+            "Ring",
+            "Sceptre",
+            "Shield",
+            "Spear",
+            "Staff",
+            "Talisman",
+            "Two Hand Mace",
+            "Wand",
+            "Warstaff"
+          ]
+        },
+        {
+          "id": "Strength6",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Bow",
+            "Buckler",
+            "Crossbow",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "One Hand Mace",
+            "Quiver",
+            "Ring",
+            "Sceptre",
+            "Shield",
+            "Spear",
+            "Staff",
+            "Talisman",
+            "Two Hand Mace",
+            "Wand",
+            "Warstaff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of the Mind",
+      "removes": false,
+      "mods": [
+        {
+          "id": "IncreasedMana7",
+          "classes": ["Belt", "Boots", "Gloves", "Helmet"]
+        },
+        {
+          "id": "IncreasedMana8",
+          "classes": ["Amulet", "Ring"]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Abrasion",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalAddedPhysicalDamage2",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "LocalAddedPhysicalDamageTwoHand2",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Alacrity",
+      "removes": false,
+      "mods": [
+        {
+          "id": "IncreasedCastSpeed2",
+          "classes": ["Focus", "Wand"]
+        },
+        {
+          "id": "IncreasedCastSpeedTwoHand2",
+          "classes": ["Staff"]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Battle",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalIncreasedAccuracy3",
+          "classes": ["Bow", "Crossbow", "One Hand Mace", "Spear", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Command",
+      "removes": false,
+      "mods": [
+        {
+          "id": "NearbyAlliesAllDamage2",
+          "classes": ["Sceptre"]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Electricity",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalAddedLightningDamage2",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "LocalAddedLightningDamageTwoHand2",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Enhancement",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalIncreasedArmourAndEnergyShield2",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedArmourAndEvasion2",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedEnergyShieldPercent2",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedEvasionAndEnergyShield2",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedEvasionRatingPercent2",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        },
+        {
+          "id": "LocalIncreasedPhysicalDamageReductionRatingPercent2",
+          "classes": ["Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Flames",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalAddedFireDamage2",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "LocalAddedFireDamageTwoHand2",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Grounding",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LightningResist2",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Buckler",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "Ring",
+            "Shield"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Haste",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalIncreasedAttackSpeed2",
+          "classes": ["Bow", "Crossbow"]
+        },
+        {
+          "id": "LocalIncreasedAttackSpeed3",
+          "classes": ["One Hand Mace", "Spear", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Ice",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalAddedColdDamage2",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "LocalAddedColdDamageTwoHand2",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Insulation",
+      "removes": false,
+      "mods": [
+        {
+          "id": "FireResist2",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Buckler",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "Ring",
+            "Shield"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Opulence",
+      "removes": false,
+      "mods": [
+        {
+          "id": "ItemFoundRarityIncrease1",
+          "classes": ["Amulet", "Boots", "Gloves", "Helmet", "Ring"]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Ruin",
+      "removes": false,
+      "mods": [
+        {
+          "id": "ChaosResist1",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Buckler",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "Ring",
+            "Shield"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Seeking",
+      "removes": false,
+      "mods": [
+        {
+          "id": "LocalCriticalStrikeChance2",
+          "classes": ["Bow", "Crossbow", "One Hand Mace", "Spear", "Talisman", "Two Hand Mace", "Warstaff"]
+        },
+        {
+          "id": "SpellCriticalStrikeChance2",
+          "classes": ["Focus", "Wand"]
+        },
+        {
+          "id": "SpellCriticalStrikeChanceTwoHand2",
+          "classes": ["Staff"]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Sorcery",
+      "removes": false,
+      "mods": [
+        {
+          "id": "SpellDamageOnTwoHandWeapon2",
+          "classes": ["Staff"]
+        },
+        {
+          "id": "SpellDamageOnWeapon2",
+          "classes": ["Focus", "Wand"]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Thawing",
+      "removes": false,
+      "mods": [
+        {
+          "id": "ColdResist2",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Buckler",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "Ring",
+            "Shield"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of the Body",
+      "removes": false,
+      "mods": [
+        {
+          "id": "IncreasedLife2",
+          "classes": ["Amulet", "Ring"]
+        },
+        {
+          "id": "IncreasedLife3",
+          "classes": ["Belt", "Body Armour", "Boots", "Buckler", "Focus", "Gloves", "Helmet", "Shield"]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of the Infinite",
+      "removes": false,
+      "mods": [
+        {
+          "id": "Dexterity2",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Bow",
+            "Buckler",
+            "Crossbow",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "One Hand Mace",
+            "Quiver",
+            "Ring",
+            "Sceptre",
+            "Shield",
+            "Spear",
+            "Staff",
+            "Talisman",
+            "Two Hand Mace",
+            "Wand",
+            "Warstaff"
+          ]
+        },
+        {
+          "id": "Intelligence2",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Bow",
+            "Buckler",
+            "Crossbow",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "One Hand Mace",
+            "Quiver",
+            "Ring",
+            "Sceptre",
+            "Shield",
+            "Spear",
+            "Staff",
+            "Talisman",
+            "Two Hand Mace",
+            "Wand",
+            "Warstaff"
+          ]
+        },
+        {
+          "id": "Strength2",
+          "classes": [
+            "Amulet",
+            "Belt",
+            "Body Armour",
+            "Boots",
+            "Bow",
+            "Buckler",
+            "Crossbow",
+            "Focus",
+            "Gloves",
+            "Helmet",
+            "One Hand Mace",
+            "Quiver",
+            "Ring",
+            "Sceptre",
+            "Shield",
+            "Spear",
+            "Staff",
+            "Talisman",
+            "Two Hand Mace",
+            "Wand",
+            "Warstaff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of the Mind",
+      "removes": false,
+      "mods": [
+        {
+          "id": "IncreasedMana3",
+          "classes": ["Amulet", "Belt", "Boots", "Gloves", "Helmet", "Ring"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Abrasion",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceDamageasExtraPhysical1",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "EssenceDamageasExtraPhysical2H",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Alacrity",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceManaCostReduction",
+          "classes": ["Focus", "Wand"]
+        },
+        {
+          "id": "EssenceManaCostReduction2H",
+          "classes": ["Staff"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Battle",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceAttackSkillLevel1H1",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "EssenceAttackSkillLevel2H1",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Command",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceAuraEffect1",
+          "classes": ["Sceptre"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Electricity",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceDamageasExtraLightning1",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "EssenceDamageasExtraLightning2H",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Enhancement",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceGlobalDefences1",
+          "classes": ["Amulet"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Flames",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceDamageasExtraFire1",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "EssenceDamageasExtraFire2H",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Grounding",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceLightningRecoupLife1",
+          "classes": ["Gloves"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Haste",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceOnslaughtonKill1",
+          "classes": ["Bow", "Crossbow", "One Hand Mace", "Spear", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Ice",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceDamageasExtraCold1",
+          "classes": ["Bow", "One Hand Mace", "Spear"]
+        },
+        {
+          "id": "EssenceDamageasExtraCold2H",
+          "classes": ["Crossbow", "Talisman", "Two Hand Mace", "Warstaff"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Insulation",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceFireRecoupLife1",
+          "classes": ["Belt"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Opulence",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceGoldDropped1",
+          "classes": ["Gloves"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Ruin",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssencePhysicalDamageTakenAsChaos1",
+          "classes": ["Body Armour"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Seeking",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceReducedCriticalDamageAgainstYou1",
+          "classes": ["Body Armour"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Sorcery",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceSpellSkillLevel1H1",
+          "classes": ["Wand"]
+        },
+        {
+          "id": "EssenceSpellSkillLevel2H1",
+          "classes": ["Staff"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Thawing",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceColdRecoupLife1",
+          "classes": ["Helmet"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of the Body",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceIncreasedLifePercent1",
+          "classes": ["Body Armour"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of the Infinite",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssencePercentDexterity1",
+          "classes": ["Amulet"]
+        },
+        {
+          "id": "EssencePercentIntelligence1",
+          "classes": ["Amulet"]
+        },
+        {
+          "id": "EssencePercentStrength1",
+          "classes": ["Amulet"]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of the Mind",
+      "removes": true,
+      "mods": [
+        {
+          "id": "EssenceIncreasedManaPercent1",
+          "classes": ["Ring"]
+        }
+      ]
+    }
+  ]
+}

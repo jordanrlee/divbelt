@@ -1,0 +1,13 @@
+Item Class: Rings
+Rarity: Magic
+Unlucky Ring
+--------
+Item Level: 60
+--------
+{ Implicit Modifier — Attack }
++120(80-180) to Accuracy Rating
+{ Prefix Modifier "Cursed" (Tier: 1) }
+-10(-15--5)% to Chaos Resistance
+{ Desecrated Suffix Modifier "of the Abyss" (Tier: 1) }
++15(12-16)% to Cold Resistance
+--------
