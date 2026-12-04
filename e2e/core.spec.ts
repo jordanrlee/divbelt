@@ -50,6 +50,10 @@ test('the overlay follows the game when it moves and resizes', async () => {
 });
 
 test('a game capture leaves the overlay out and OCR reads the game text', async () => {
+  // a capture holds only the part on screen, so the game must fit a small CI screen
+  await game.send({ move: { x: 20, y: 20 } });
+  const fit = await game.send({ resize: { width: 800, height: 500 } });
+  await waitForOverlay(L.app, game, fit);
   await focusGame(L.app, game);
   // the picker covers the middle of the game, where the fake game prints its text
   await hook(L.app, 'fireHotkey', 'ascendancy-picker/picker');
